@@ -12,7 +12,7 @@ A factory-ready **knitwear tech pack** converts design intent into measurable pr
 
 ## Download the Whitepaper
 
-[Download the complete PDF](https://github.com/zhengleyi1988/YouTricot/raw/main/whitepapers/product-development/youtricot-knitwear-tech-pack-guide.pdf)
+[Download the complete PDF](https://github.com/user-attachments/files/29999757/Knitwear.Tech.Pack.Guide.for.Factory-Ready.Sweater.Production.YouTricot.pdf)
 
 ## Related Resources
 
