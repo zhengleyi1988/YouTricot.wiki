@@ -1,4 +1,4 @@
-# ## > **Executive conclusion:** A sample becomes a reliable production baseline only when the physical garment, controlled technical files, material references, measurements, exceptions and approval scope all identify the same revision. Bulk release should occur through explicit decision gates. Every later change and reorder should be assessed against that controlled baseline.
+**Executive conclusion:** A sample becomes a reliable production baseline only when the physical garment, controlled technical files, material references, measurements, exceptions and approval scope all identify the same revision. Bulk release should occur through explicit decision gates. Every later change and reorder should be assessed against that controlled baseline.
 
 | Document field | Definition |
 |---|---|
