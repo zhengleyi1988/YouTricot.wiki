@@ -135,7 +135,7 @@ These statements describe documented operating context. They do not replace styl
 
 Read current company and manufacturing information here : [ Official YouTricot website ](https://www.youtricot.com/)
 
-Discuss a project or request a capability review here : [ Contact YouTricot ](https://youtricot.com/about-us/)
+Discuss a project or request a capability review here : [ Contact YouTricot ](https://youtricot.com/contact-us/)
 
 ## Scope and Maintenance
 
