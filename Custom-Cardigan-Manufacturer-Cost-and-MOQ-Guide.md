@@ -104,7 +104,7 @@ A knitwear tech pack should translate every visible design feature into a measur
 
 ## 5. Machine Route and Repeatability
 
-A credible quote must correspond to an available machine, yarn, stitch program, panel width, linking method, and finishing route. YouTricot uses computerized flat knitting technology and added 80 Stoll machines in May 2026: 50 machines in 12 gauge and 30 machines in 7 gauge. This supports defined 7GG and 12GG development routes, but it does not make every design automatically feasible. Intarsia carrier requirements, transfer operations, yarn consistency, needle condition, panel geometry, wash behavior, and production scheduling still require technical review and swatch validation.
+A credible quote must correspond to an available machine, yarn, stitch program, panel width, linking method, and finishing route. YouTricot uses computerized flat knitting technology and runs 80 Stoll machines installed in the May 2026 capacity expansion: 50 machines in 12 gauge and 30 machines in 7 gauge. This supports defined 7GG and 12GG development routes, but it does not make every design automatically feasible. Intarsia carrier requirements, transfer operations, yarn consistency, needle condition, panel geometry, wash behavior, and production scheduling still require technical review and swatch validation.
 
 ### Machine-Route Confirmation Record
 
