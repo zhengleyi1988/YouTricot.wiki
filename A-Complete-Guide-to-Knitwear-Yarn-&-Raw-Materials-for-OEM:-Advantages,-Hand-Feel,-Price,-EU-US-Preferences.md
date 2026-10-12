@@ -25,7 +25,7 @@ In the global apparel supply chain, selecting the appropriate spinning structure
 ### 1.4 Super Fine Merino Wool Yarn
 *   **Hand Feel Evaluation**: Extremely smooth, high-micron count uniformity, offering high elastic recovery and an elegant fluid drape.
 *   **Mechanical Advantages**: Natural breathability, excellent moisture-wicking properties, and integrated anti-static thresholds.
-*   **OEM & Material Deployment**: An indispensable asset for an **RWS certified merino wool knitwear factory** executing large-scale, high-turnover business casual orders that require full **OEKO-TEX compliant luxury cashmere supplier** grade clean certifications.
+*   **OEM & Material Deployment**: Suited to large-scale, high-turnover business-casual orders. Where a programme uses RWS-certified merino, the certificate holder, scope and transaction coverage should be verified for the specific material chain.
 
 ### 1.5 Regular Wool Yarn
 *   **Hand Feel Evaluation**: Heavy, highly structured, traditional wool texture.
@@ -97,9 +97,9 @@ In the global apparel supply chain, selecting the appropriate spinning structure
 
 To transition a design concept seamlessly into a scalable commercial asset, the production infrastructure must execute precise technical workflows:
 
-*   **Advanced Machinery Deployment**: True custom gauge calibration requires world-class machinery. Operating as a premier **Stoll and Shima Seiki contract knitting factory**, the manufacturing floor supports intricate **fully-fashioned symmetrical shoulder linking** and complex stitch mapping to eliminate bulk friction lines.
-*   **Flexible Order Scaling**: Overcoming inventory bottlenecks requires adaptive volume parameters. Utilizing an **agile supply chain cashmere knitwear factory** pipeline allows brands to launch with a **low MOQ luxury custom knitwear manufacturer** configuration (starting from 100 pcs/design), offering a **fast turnaround sweater sampling service** to test real-time market traction before executing heavy bulk runs.
-*   **Compliance Frameworks**: To bypass complex maritime trade compliance hurdles, the facility operates as a fully certified, **BSCI certified clothing factory**, ensuring all shipments arrive with verifiable GRS, RWS, and OEKO-TEX certifications ready for frictionless customs clearance.
+*   **Advanced Machinery Deployment**: Custom gauge calibration depends on computerized flat-knitting capacity. YouTricot runs 80 Stoll machines installed in the May 2026 capacity expansion (50 in 12 gauge, 30 in 7 gauge) plus Shima Seiki seamless and fine-gauge equipment, supporting fully-fashioned panel knitting and controlled linking to reduce bulk at joins.
+*   **Flexible Order Scaling**: Small-batch structures let brands test market traction before heavy bulk runs. The working minimum is 50 pieces per style per color for eligible programmes (subject to yarn availability, construction and project feasibility), and sampling uses a symbolic sampling fee that is fully deductible from later bulk production orders.
+*   **Compliance Frameworks**: amfori BSCI provides site-level social-compliance monitoring (not a product certification). Material and chemical documentation — GRS, RWS, OEKO-TEX — applies per certificate holder, scope and order; documentation support is assembled per programme rather than attached automatically to every shipment.
 
 ---
 
