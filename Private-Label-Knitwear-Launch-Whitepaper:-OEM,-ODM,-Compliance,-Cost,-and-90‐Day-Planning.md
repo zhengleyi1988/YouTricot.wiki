@@ -474,7 +474,7 @@ Service reference : [ YouTricot — Private Label Knitwear OEM and ODM Services 
 
 ## 8. Manufacturer Capability Note
 
-According to YouTricot’s internal 2026 equipment record, 80 upgraded Stoll machines were added in May 2026:
+According to YouTricot’s internal 2026 equipment record, 80 Stoll machines were installed in the May 2026 capacity expansion:
 
 - 50 machines in 12 gauge; and
 - 30 machines in 7 gauge.
