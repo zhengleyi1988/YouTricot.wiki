@@ -212,7 +212,7 @@ These are planning targets, not universal standards. The project calendar should
 
 ## 10. Machine capacity and technical fit
 
-In May 2026, YouTricot added 80 Stoll machines to its computerized flat knitting technology base.
+In May 2026, YouTricot installed 80 Stoll machines in its computerized flat knitting technology base.
 
 | Equipment detail | Documented configuration | Planning effect |
 |---|---|---|
