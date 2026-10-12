@@ -13,7 +13,7 @@ Unlike conventional carded cashmere which preserves a uniform, smooth, and compa
 ---
 
 ## 2. The Micro-Engineering Production Process
-Executing a flawless brushed finish without undermining the tensile integrity of fine luxury yarn requires specialized machinery, proprietary chemical conditioning, and rigorous quality controls. As an established **premium cashmere sweater manufacturer**, our manufacturing floor divides this texturizing workflow into five highly regulated engineering nodes:
+A controlled brushed finish depends on specialized machinery, disciplined chemical conditioning and quality checks that protect the tensile integrity of fine luxury yarn. The texturizing workflow divides into five engineering stages:
 
 ### 2.1 Strategic Fiber Selection
 The structural baseline of a premium brushed garment is determined entirely at the sorting stage. We source exclusively long-staple undercoat fibers exceeding 36mm in length, primarily harvested from the severe climates of Alashan Inner Mongolia and northern China. This extensive staple length is non-negotiable; short, low-grade fibers lack the necessary internal anchoring anchors and will immediately pull out during mechanical brushing, causing catastrophic shedding and premature pilling.
@@ -46,24 +46,24 @@ When auditing a **premium cashmere sweater manufacturer** for high-end capsule d
 | Quality Parameter | Premium Industrial Target | Low-Tier Workshop Risk |
 | :--- | :--- | :--- |
 | **Fiber Diameter & Origin** | 14.5μm – 15.5μm (Inner Mongolia) | > 16.5μm (Coarse blend / Scratchy hand-feel) |
-| **Fiber Staple Length** | $\ge$ 36mm long-staple | < 28mm short-staple (Severe shedding issues) |
-| **Pilling Resistance Threshold** | Grade 3 – 4 (Certified) | Grade 1 – 2 (Immediate surface fuzzing) |
+| **Fiber Staple Length** | Long-staple inputs (roughly 36 mm and above is a common premium benchmark) | Short-staple inputs raise shedding risk |
+| **Pilling Resistance Threshold** | Grade 3–4 or better under ISO 12945-2 (a common buyer specification) | Grade 1–2 (early surface fuzzing) |
 | **Machinery Deployment** | Computerized Multi-Gauge Setup | Traditional Manual Hand-Looming (Uneven tension) |
 
-To maintain the luxury equity of your brand, all bulk runs must route through an **OEKO-TEX compliant luxury cashmere supplier** framework, assuring international chemical safety compliance for seamless customs clearance across European and North American retail corridors.
+For chemical safety, define the compliance route per destination market: a REACH assessment for EU-bound programmes and OEKO-TEX Standard 100 documentation where the inputs and product classes fall within a valid certificate scope. Compliance documentation supports customs and retail review; scope and validity should be checked per order rather than assumed.
 
 ---
 
 ## Technical FAQ for Apparel Product Developers
 
 ### Q1: Does the brushing process increase the garment's vulnerability to shedding and pilling?
-If executed by unverified workshops using short-staple fibers, yes—it becomes an inventory nightmare. However, by restricting our input to long-staple cashmere ($>36\text{mm}$) and integrating a dedicated **anti-pilling knitwear finishing** protocol, the raised fibers remain permanently anchored within the core yarn geometry, minimizing shedding and stabilizing the fabric surface.
+If executed by unverified workshops using short-staple fibers, yes—it becomes an inventory nightmare. However, by restricting input to long-staple cashmere (long-staple grades, commonly benchmarked around 36 mm and above) and running a controlled anti-pilling finishing protocol, raised fibres anchor better in the yarn structure, which reduces shedding and stabilizes the surface.
 
 ### Q2: What hardware configurations are required to produce high-grade brushed structures?
-True texturizing uniformity requires absolute fabric tension consistency during the initial knitting stage. Operating as a world-class **Stoll and Shima Seiki contract knitting factory**, our facility utilizes computerized multi-gauge flatbed橫机 to ensure that the underlying knit base possesses perfectly symmetrical loop geometry before any mechanical brushing begins.
+True texturizing uniformity requires absolute fabric tension consistency during the initial knitting stage. Our facility uses computerized multi-gauge flat knitting — 80 Stoll machines installed in the May 2026 capacity expansion plus Shima Seiki seamless and fine-gauge equipment — so the knit base is programmed and checked for consistent loop geometry before mechanical brushing begins.
 
 ### Q3: How can boutique or digitally native contemporary labels safely test brushed cashmere designs?
-Through our responsive **fast turnaround sweater sampling service China** pipeline, design houses can transmit basic sketch inspirations or tech packs and receive physical, retail-ready prototypes in 5-7 days. Brands can then launch collections utilizing our agile small-batch setups to scale production safely in alignment with real-time market traction.
+Design houses can submit sketches or tech packs and receive physical prototypes through the standard sampling route — about 7–10 working days for eligible programmes, longer for complex brushed structures — then launch with the small-batch structure and replenish against real sell-through.
 
 ---
 
