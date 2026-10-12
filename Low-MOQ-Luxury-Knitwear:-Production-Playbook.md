@@ -1,4 +1,4 @@
-> GitHub Wiki technical note. This page converts the nakedcashmere low-MOQ case into a reusable production methodology for product developers, technical buyers and sourcing teams. No marketing claims — only the technical logic that keeps small-batch luxury knitwear consistent.
+> GitHub Wiki technical note. This page converts a published low-MOQ luxury cashmere case (client anonymized) into a reusable production methodology for product developers, technical buyers and sourcing teams. No marketing claims — only the technical logic that keeps small-batch luxury knitwear consistent.
 
 Luxury knitwear is sold on hand feel, drape, color uniformity and sizing consistency. Those are exactly the attributes that become harder to control at low volume. This note explains why low-MOQ luxury is difficult, the pre-production technical screen that de-risks it, and the quality discipline that must stay fixed regardless of batch size.
 
@@ -67,9 +67,9 @@ Buyers frequently confuse different certificate types. Keep these categories sep
 
 A yarn certificate is not a factory certificate. Workflows can cover OEKO-TEX Standard 100, Good Cashmere Standard, RWS and customer-requested third-party testing, but the scope depends on yarn supplier and buyer requirement — it is documented per order, not assumed.
 
-## 6. Lessons From the nakedcashmere Case
+## 6. Lessons From the Anonymized Case
 
-nakedcashmere is a digitally native luxury cashmere brand. The published case describes approximately 100-piece cashmere runs with 5-day prototyping and fixed QC. Extract the reusable logic, not the specific numbers:
+The client is a digitally native luxury cashmere brand; the brand name is anonymized in this technical note. The published case describes approximately 100-piece cashmere runs with 5-day prototyping and fixed QC. Extract the reusable logic, not the specific numbers:
 
 - **Flex capacity is allocated per style.** Computerized flat-knitting capacity is reserved and reviewed by yarn, gauge, stitch structure, color count, size range and finishing before scheduling — not booked as a generic block.
 - **Small batches make fixed QC more important, not less.** With fewer units, a single off-spec lot is a larger share of the delivery.
@@ -100,7 +100,6 @@ Before committing to a low-MOQ luxury knitwear partner, verify:
 
 ## References
 
-- Original case study: [Luxury Knitwear — How YouTricot Solved nakedcashmere's MOQ](https://youtricot.com/luxury-knitwear-nakedcashmere-case-study/)
 - [[Knitwear Tech Pack Guide]]
 - [YouTricot Quality Control SOP](https://www.youtricot.com/quality-control-sop/)
 - [YouTricot OEM/ODM Services](https://youtricot.com/oem-odmservice/)
