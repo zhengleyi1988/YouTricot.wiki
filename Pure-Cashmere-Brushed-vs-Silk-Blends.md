@@ -3,7 +3,7 @@
 ## Abstract
 When architecting premium collections for the competitive Western fashion landscapes, the optimization of raw material selection stands as the definitive axis of long-term retail profitability. As the 2026 Autumn-Winter procurement cycle intensifies across European and North American wholesale markets—spanning the boutique showrooms of the Marais District in Paris to the contemporary luxury corridors of SoHo, New York—the industry is witnessing a seismic paradigm shift toward "Tactile Luxury." This emerging macro-trend transitions away from flat, compressed surfaces in favor of voluminous, hyper-soft, brushed fabric textures that forge an immediate emotional connection with consumers. 
 
-This comparative analysis delivers a granular, engineering-grade deep dive into two of the season's most strategically vital fiber matrix selections: 100% Grade-A Brushed Cashmere and the premium 90/5/5 Merino Wool-Cashmere-Silk Blend. Operating as a world-class **premium private label knitwear manufacturer**, our technical team breaks down these compositions to help global buyers balance prestige positioning with inventory velocity.
+This comparative analysis examines two frequently specified yarn routes for brushed knitwear: 100% pure brushed cashmere and the 90/5/5 merino wool-cashmere-silk blend. It sets out how the two compositions differ in fibre specification, surface behaviour, durability and positioning, so buyers can match the route to price tier and intended use.
 
 ---
 
@@ -18,12 +18,12 @@ Crucially, in strict alignment with the latest *EU Strategy for Sustainable and 
 
 To stabilize these sophisticated yarn fibers during high-speed fabrication without causing structural fiber stress, our fully integrated **Stoll and Shima Seiki contract knitting factory** utilizes the following precise material parameters:
 
-| Performance Metric | 100% Grade-A Pure Cashmere (Bespoke Brushed) | 90% Merino Wool / 5% Cashmere / 5% Mulberry Silk Blend | Strategic Sourcing Insight |
+| Performance Metric | 100% Pure Cashmere (Bespoke Brushed) | 90% Merino Wool / 5% Cashmere / 5% Mulberry Silk Blend | Strategic Sourcing Insight |
 | :--- | :--- | :--- | :--- |
-| **Fiber Specifications** | $\le$ 15.5μm micron diameter superfine long-staple | 17.5μm–19μm superfine Merino wool + core silk alignment | Long-staple inputs radically suppress shedding and friction pilling |
+| **Fiber Specifications** | Superfine long-staple cashmere (premium dehaired grades commonly in the mid-teens of microns) | Superfine merino (roughly 17.5-19 microns) with mulberry silk | Long-staple inputs reduce shedding and friction pilling |
 | **Natural Luster Profile** | Deeply matte, light-absorbing understated luxury finish | Vivid natural "Pearl Luster" with an active mulberry silk glow | Blends yield higher initial visual shelf appeal across retail floors |
 | **Structural Integrity** | Fluid, cloud-like liquid drape parameters | High dimensional stability, elastic memory, and recovery | Blends are highly superior for heavy oversized luxury overcoats |
-| **Global Compliance** | The Good Cashmere Standard (GCS) Tracking | Responsible Wool Standard (RWS) Certification | Mandatory structural verification for seamless Western customs clearance |
+| **Material documentation** | GCS documentation may apply to eligible cashmere chains | RWS documentation may apply to eligible wool chains | Documentation attaches to certificate holder and scope — verify per order; it is not a customs mandate |
 | **Commercial Positioning** | Absolute Heritage Luxury Pricing | Attainable Luxury / Contemporary Premium Category | Blend captures 80% of pure luxury hand-feel at 40% of the raw material cost |
 
 ---
@@ -52,7 +52,7 @@ Achieving an elite, cloud-like surface nap while simultaneously passing strict *
 ## Technical FAQ for Global Wholesale Buyers
 
 ### Q1: How does your factory mitigate excessive shedding on highly visual brushed cashmere surfaces?
-We utilize specialized high-twist core base yarns combined with micro-shearing calibrations. By ensuring that we source raw materials exclusively from a verified, compliant **eco-friendly yarn supplier / sustainable knitwear** matrix, the long-staple fibers remain securely anchored within the loop structures, successfully passing standard ISO industrial friction tests.
+Shedding control starts at the yarn: high-twist core yarns and calibrated micro-shearing keep long-staple fibres anchored in the loop structure. Surface performance is then verified against the agreed test scope — pilling under ISO 12945-2 and any additional friction tests written into the programme.
 
 ### Q2: What exact documentation is required to clear these luxury shipments into EU and US ports?
 To maintain complete compliance with the Western Green Claims Directive and REACH standardizations, all shipments are accompanied by authenticated OEKO-TEX Standard 100 declarations, RWS material transaction certificates, and comprehensive raw fiber provenance traceability metrics.
