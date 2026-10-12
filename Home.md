@@ -31,7 +31,7 @@ Use the documentation in this order when building a new program.
 
 ## Complete Documentation Index
 
-The index below covers all 45 technical articles currently published in this Wiki. Each document appears once so that its primary decision role is clear.
+The index below covers all 48 technical articles currently published in this Wiki. Each document appears once so that its primary decision role is clear.
 
 ### 1. Program Architecture and Technical Handoff
 
@@ -39,6 +39,7 @@ The index below covers all 45 technical articles currently published in this Wik
 |---|---|
 | [Knitwear for Startup Brands: A Seven-Stage Development Framework](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-for-Startup-Brands%3A-A-Seven%E2%80%90Stage-Development-Framework) | Define the first collection, quantity structure, supplier criteria, sample sequence, and test launch. |
 | [OEM vs ODM Knitwear: Which Manufacturing Model Should Your Brand Choose?](https://github.com/zhengleyi1988/YouTricot/wiki/OEM-vs-ODM-Knitwear%3A-Which-Manufacturing-Model-Should-Your-Brand-Choose%3F) | Allocate design, development, file ownership, and approval responsibility. |
+| [Knitwear ODM Development: Responsibilities and Approval Control Whitepaper](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-ODM-Development%3A-Responsibilities-and-Approval-Control-Whitepaper) | Allocate ODM development responsibility, approval gates, design rights, and costing controls. |
 | [Knitwear OEM Manufacturing Guide](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-OEM-Manufacturing-Guide) | Understand the basic OEM production route, machinery, material, and quality decisions. |
 | [Private Label Knitwear Launch Whitepaper](https://github.com/zhengleyi1988/YouTricot/wiki/Private-Label-Knitwear-Launch-Whitepaper%3A-OEM%2C-ODM%2C-Compliance%2C-Cost%2C-and-90%E2%80%90Day-Planning) | Plan OEM, ODM, compliance, cost, and a 90-day launch sequence. |
 | [Private Label Knitwear Manufacturer Guide](https://github.com/zhengleyi1988/YouTricot/wiki/Private-Label-Knitwear-Manufacturer-Guide) | Review full-package development, sampling, stitch, gauge, fibre, and commercial controls. |
@@ -55,6 +56,7 @@ The index below covers all 45 technical articles currently published in this Wik
 | [Knitwear Factory Evaluation Criteria: A Practical 64-Point OEM Checklist](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Factory-Evaluation-Criteria%3A-A-Practical-64%E2%80%90Point-OEM-Checklist) | Audit yarn control, production repeatability, quality records, capacity, and shipment release. |
 | [Reliable Low-MOQ Sweater Factory Verification Framework](https://github.com/zhengleyi1988/YouTricot/wiki/Reliable-Low%E2%80%90MOQ-Sweater-Factory-Verification-Framework) | Separate a stated MOQ from verified technical and repeat-order capability. |
 | [Cashmere Sweater Manufacturer Verification for DTC Brands](https://github.com/zhengleyi1988/YouTricot/wiki/Cashmere-Sweater-Manufacturer-Verification-for-DTC-Brands) | Apply a nine-gate check to fibre identity, yarn, gauge, finishing, testing, costing, and bulk control. |
+| [What to Ask a Sweater Factory Before Ordering](https://github.com/zhengleyi1988/YouTricot/wiki/What-to-Ask-a-Sweater-Factory-Before-Ordering) | Run a pre-order decision review through ten evidence gates before committing to a supplier. |
 | [Low MOQ Knitwear Manufacturer: 2026 Guide for Premium Brands](https://github.com/zhengleyi1988/YouTricot/wiki/Low-MOQ-Sourcing-Guide) | Review the operational conditions behind small-batch production and fast response. |
 | [Low-MOQ Luxury Knitwear: Production Playbook](https://github.com/zhengleyi1988/YouTricot/wiki/Low-MOQ-Luxury-Knitwear%3A-Production-Playbook) | Protect hand feel, shade, fit, and finishing consistency when volume is low. |
 | [Knitwear OEM Small-Batch Fast Response](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-OEM-Small-Batch-Fast-Reaction) | Assess small-batch economics, working-capital exposure, and replenishment speed. |
@@ -106,6 +108,7 @@ The index below covers all 45 technical articles currently published in this Wik
 | [Knitwear EXW, FOB, CIF, and Landed-Cost Whitepaper](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear%E2%80%90EXW%E2%80%90FOB%E2%80%90CIF%E2%80%90Landed%E2%80%90Cost%E2%80%90Whitepaper) | Normalize quotation scope, risk transfer, named place, freight, duty, and sellable-unit cost. |
 | [Sampling Costs and German Market Guide](https://github.com/zhengleyi1988/YouTricot/wiki/Sampling-Costs-and-German-Market-Guide) | Review sample types, development cost, lead time, revision scope, and supplier checks. |
 | [Knitwear Production Lead Time](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Production-Lead-Time%3A-Technical-Planning-Whitepaper-for-Buyers) | Define Day 0, separate factory and buyer time, calculate the critical path, and set approval service levels. |
+| [Knitwear Bulk Order Release Control: Capacity, Yarn Booking and Approval Gates](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Bulk-Order-Release-Control%3A-Capacity%2C-Yarn-Booking-and-Approval-Gates) | Hold or release a bulk order against capacity, yarn booking, and documented approval gates. |
 
 ### 7. Seasonal and Range Planning
 
