@@ -16,7 +16,7 @@
 
 Author profile : [ Frank — Founder, YouTricot ](https://www.linkedin.com/in/youtricot/)
 
-Original source : [ Knitwear EXW, FOB and CIF Pricing Guide ](https://youtricot.com/knitwear-exw-fob-cif-pricing-guide/)
+Original source : [ Knitwear FOB Price: EXW vs FOB vs CIF Quotes ](https://youtricot.com/knitwear-fob-price-exw-cif-quotes/)
 
 ---
 
@@ -750,7 +750,7 @@ CIF explanatory reference : [ ICC Academy — CIP or CIF ](https://academy.iccwb
 
 ### Source Article
 
-Original source : [ Knitwear EXW, FOB and CIF Pricing Guide ](https://youtricot.com/knitwear-exw-fob-cif-pricing-guide/)
+Original source : [ Knitwear FOB Price: EXW vs FOB vs CIF Quotes ](https://youtricot.com/knitwear-fob-price-exw-cif-quotes/)
 
 ### Author
 
