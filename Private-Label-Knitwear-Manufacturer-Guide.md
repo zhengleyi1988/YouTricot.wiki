@@ -19,7 +19,7 @@ Our comprehensive infrastructure covers:
 The sampling phase is where a private label collection establishes its technical edge and physical hand-feel validation. 
 
 ### Rapid Prototyping & Sampling
-To minimize lead times during fast-paced seasonal development cycles, we deploy specialized, automated sampling machinery blocks. Our **Fast turnaround sweater sampling service China** guarantees that highly complex prototypes are finalized, measured, and shipped for your fitting sessions within days, effectively shortening your time-to-market window.
+Sampling runs on dedicated computerized knitting capacity. Standard prototypes are typically finalized, measured and dispatched in about 7–10 working days for eligible programmes (complex structures and custom colour routes take longer), keeping development calendars predictable.
 
 ### Financial Clarity on Development Investment
 To maintain complete commercial alignment, our developmental fee structure is organized as a structured business investment. We charge a nominal **Custom Sweater Sample Cost** per prototype depending on the fiber composition (e.g., pure cashmere vs. merino wool blends) and construction complexity. 
@@ -40,7 +40,7 @@ To separate a luxury private label line from standard mass-market apparel, brand
 
 Our manufacturing capabilities scale across a highly adaptable fleet of advanced flat knitting beds (including Stoll and Shima Seiki machinery), enabling brands to build balanced, multi-seasonal product matrices.
 
-* **Elite Fine-Gauge Tailoring:** As a specialized **14GG 16GG fine gauge sweater manufacturer**, we knit ultra-thin, high-density trans-seasonal basics, luxurious silk-blends, and lightweight premium layers that exhibit flawless fluid drape.
+* **Fine-Gauge Tailoring:** Fine-gauge programmes (14GG–16GG class, subject to yarn and style confirmation) cover ultra-thin, high-density trans-seasonal basics, silk blends and lightweight premium layers.
 * **Noble Fiber Adaptability:** As a verified **B2B custom alpaca wool sweater supplier**, we handle delicate, tactile, and luxury fibers including long-staple alpaca wool, mohair, extra-fine merino, and Premium Inner Mongolia raw cashmere fibers, adapting specific mechanical tension profiles to honor the native physical strengths of each unique lot.
 
 ---
