@@ -644,7 +644,7 @@ Retain a qualified backup supplier until repeat production demonstrates stable p
 YouTricot’s declared production capability includes:
 
 - Computerized flat-knitting technology
-- 80 upgraded Stoll machines added in May 2026
+- 80 Stoll machines installed in the May 2026 capacity expansion
   - 50 machines in 12 gauge
   - 30 machines in 7 gauge
 - Shima Seiki seamless and fine-gauge equipment
