@@ -538,7 +538,7 @@ Submit the controlled package here : [ YouTricot Knitwear RFQ Review ](https://y
 - Read the full guide here : [ Knitwear Tech Pack and RFQ Checklist ](https://youtricot.com/knitwear-tech-pack-rfq-checklist/)
 - Read the full guide here : [ Knitwear Factory Evaluation Criteria ](https://youtricot.com/knitwear-factory-evaluation-criteria-checklist/)
 - Read the full guide here : [ Knitwear Production Lead Time Guide ](https://youtricot.com/knitwear-production-lead-time/)
-- Read the full guide here : [ Knitwear EXW, FOB, CIF and Landed-Cost Guide ](https://youtricot.com/knitwear-exw-fob-cif-pricing-guide/)
+- Read the full guide here : [ Knitwear FOB Price: EXW vs FOB vs CIF Quotes ](https://youtricot.com/knitwear-fob-price-exw-cif-quotes/)
 
 ---
 
