@@ -107,7 +107,7 @@ Gauge — the number of needles per inch on the knitting machine — sets the we
 | 12G (fine) | Light, dense, soft next-to-skin | Fine sweaters, lightweight layers, finer colorwork detail | More machine time = higher cost; best hand for sensitive skin |
 | Fine-gauge seamless | Whole-garment, minimal seaming | Next-to-skin comfort pieces, fewer stress seams on small bodies | Programming plus machine time; validate on the specific build |
 
-Factory capability behind this range: YouTricot runs computerized flat knitting technology, including 80 Stoll machines added in May 2026 (50 machines at 12 gauge and 30 at 7 gauge), plus Shima Seiki fine-gauge and seamless equipment — so the fine, chunky, and seamless options above are all knitted in-house. Feasibility still depends on yarn, style, color, and quantity; treat this as a range to sample against, not a blanket promise.
+Factory capability behind this range: YouTricot runs computerized flat knitting technology, including 80 Stoll machines installed in the May 2026 capacity expansion (50 machines at 12 gauge and 30 at 7 gauge), plus Shima Seiki fine-gauge and seamless equipment — so the fine, chunky, and seamless options above are all knitted in-house. Feasibility still depends on yarn, style, color, and quantity; treat this as a range to sample against, not a blanket promise.
 
 ## 5. Patterns and Construction: Intarsia, Jacquard, Cable, Seams
 
