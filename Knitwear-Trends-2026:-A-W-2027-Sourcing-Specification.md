@@ -700,7 +700,7 @@ Expand through repeat colors, replenishment or adjacent silhouettes only after s
 The following factory context is relevant when discussing the technical routes in this guide:
 
 - computerized flat knitting technology;
-- 80 upgraded Stoll machines added in May 2026;
+- 80 Stoll machines installed in the May 2026 capacity expansion;
 - 50 of the added Stoll machines in 12 gauge;
 - 30 of the added Stoll machines in 7 gauge;
 - Shima Seiki seamless and fine-gauge equipment; and
