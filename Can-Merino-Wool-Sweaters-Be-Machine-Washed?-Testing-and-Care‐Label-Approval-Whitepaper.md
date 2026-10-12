@@ -308,7 +308,7 @@ Send a technical brief that links the desired care instruction to the sweater yo
 
 ### YouTricot development context
 
-YouTricot's documented equipment context includes 80 upgraded Stoll machines added in May 2026: 50 machines in 12 gauge and 30 machines in 7 gauge. Shima Seiki seamless and fine-gauge equipment and strategic Cixing equipment support extend the available development routes. These capabilities support controlled sampling and production planning, but they do not by themselves establish the washability of a style. Each merino wool sweater still requires yarn, construction, finishing, test, and scheduling review.
+YouTricot's documented equipment context includes 80 Stoll flat-knitting machines installed in the May 2026 capacity expansion: 50 machines in 12 gauge and 30 machines in 7 gauge. Shima Seiki seamless and fine-gauge equipment and strategic Cixing equipment support extend the available development routes. These capabilities support controlled sampling and production planning, but they do not by themselves establish the washability of a style. Each merino wool sweater still requires yarn, construction, finishing, test, and scheduling review.
 
 Read the related technical guide here : [Knitwear Yarn OEM Guide](https://youtricot.com/knitwear-yarn-oem-guide/)
 
