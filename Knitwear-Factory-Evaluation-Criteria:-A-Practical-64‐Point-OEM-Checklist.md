@@ -132,7 +132,7 @@ Knitwear dimensions and hand feel may change materially during washing, drying, 
 
 An effective **knitwear quality control checklist** connects buyer requirements to measurable checks throughout production. Final inspection cannot compensate for unstable upstream processes.
 
-Measurement tolerances, construction details and inspection methods should begin with a factory-ready specification. See the [knitwear tech pack guide](https://youtricot.com/knitwear-tech-pack-guide/) before approving bulk production.
+Measurement tolerances, construction details and inspection methods should begin with a factory-ready specification. See the [knitwear tech pack and RFQ checklist](https://youtricot.com/knitwear-tech-pack-rfq-checklist/) before approving bulk production.
 
 - [ ] **33.** The current quality standard identifies the correct buyer, style and revision.
 - [ ] **34.** Critical, major and minor defects are defined with examples where practical.
@@ -299,7 +299,7 @@ Do not close a finding only because a supplier sends a written promise. Verify t
 - [International Labour Organization - Code of practice on safety and health in textiles, clothing, leather and footwear](https://www.ilo.org/resource/other/code-practice-safety-and-health-textiles-clothing-leather-and-footwear)
 - [European Chemicals Agency - REACH restrictions](https://echa.europa.eu/en/regulations/reach/restriction)
 - [OEKO-TEX Label Check](https://www.oeko-tex.com/en/label-check)
-- [GOTS Public Database](https://global-standard.org/certification-and-labelling/certification?catid=83&id=410%3Apublic-database&view=article)
+- [GOTS Public Database](https://global-standard.org/certification-and-labelling/certification/public-database)
 - [Textile Exchange - Find a Certified Company](https://textileexchange.org/find-certified-company/)
 
 ## Further YouTricot Resources
