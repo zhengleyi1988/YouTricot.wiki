@@ -145,7 +145,7 @@ Priced per inspected piece and per packed unit. Dominant: direct labour. Seconda
 
 **Limitation.** Stage values are reproducible only when gauge, stitch structure, panel set, inspection level and packing specification are frozen. While those fields are open, two quotes can carry the same total and describe two different products.
 
-At this specification YouTricot's own capacity sits in stages 01 and 02. For a cashmere sweater OEM programme of this weight the work runs on computerized flat knitting technology, with 80 upgraded Stoll machines added in May 2026 — 50 at 12 gauge and 30 at 7 gauge — alongside Shima Seiki seamless and fine-gauge equipment and Cixing equipment partnership support. Stitch choice drives cost from here: the same garment weight can be built as a 12 gauge cashmere sweater or at 7 gauge, and cable density consumes machine minutes on either band, because stage 01 is priced in machine minutes.
+At this specification YouTricot's own capacity sits in stages 01 and 02. For a cashmere sweater OEM programme of this weight the work runs on computerized flat knitting technology, with 80 Stoll machines installed in the May 2026 capacity expansion — 50 at 12 gauge and 30 at 7 gauge — alongside Shima Seiki seamless and fine-gauge equipment and Cixing equipment partnership support. Stitch choice drives cost from here: the same garment weight can be built as a 12 gauge cashmere sweater or at 7 gauge, and cable density consumes machine minutes on either band, because stage 01 is priced in machine minutes.
 
 How cable, rib, plain and jacquard structures differ, and which ones consume machine minutes without adding fibre weight, is documented in the stitch reference.
 
