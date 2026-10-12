@@ -1,160 +1,170 @@
 # Sampling Costs for Chinese Custom Knitwear | Technical Procurement Guide for German Wholesalers
 
 ## Abstract
-Germany remains Europe’s largest, most uncompromising knitwear import hub. For global apparel enterprise importers, multi-door chain store buyers, and contemporary wholesalers seeking to establish risk-insulated supply lines, calculating real-world knitwear sampling costs dictates the survival metrics of the entire supply chain. Determining the precise financial allocation of sample making and verifying whether an overseas manufacturing partner structurally aligns with German market readiness are critical operational mandates.
 
-Driven by the 2026 macroeconomic shift toward demand-driven supply chains, European procurement boards are pivoting away from heavy initial forward-volume commitments. Today, flexible logistics, small-batch test runs, and absolute chemical compliance are non-negotiable baselines. This practical guide breaks down real-world sampling cost matrices, evaluation frameworks for German customs entry, and actionable insights gathered directly from volume buyers operating at the prestigious IMOTEX fashion center in Düsseldorf.
+Germany is Europe's largest knitwear import market, and German wholesale buyers typically run disciplined sampling programmes: a controlled first sample stage, written cost and deduction terms, and compliance evidence before the purchase order. For buyers building supply lines from China, the sampling stage is the cheapest place to learn whether a factory can hold a specification.
 
----
-
-## 1. Sourcing Insights from IMOTEX Düsseldorf
-The International Trade Fair for Apparel and Textiles (IMOTEX) in Düsseldorf stands as a vital barometer for European volume apparel sourcing. Spanning 48,000 m² across seven sales floors and hosting over 140 permanent tenants with 400 rotating collections annually, it sets the procurement benchmark for Central European Pronto Moda (fast fashion) and mid-to-high-end wholesale channels.
-
-Interviews and live 2026 trade analytics collected from IMOTEX registered buyers summarize four fixed procurement rules:
-*   **Small-Batch Trial Architecture**: Initial test orders restricted to 50 to 300 pieces per style represent the standard volume buffer deployed to cut inventory deadstock risks.
-*   **Compressed Sampling Windows**: Wholesalers enforce a strict sample delivery threshold within 10 working days to hit compressed seasonal retail launch windows.
-*   **Uncompromised Certification Standards**: Verification of international social compliance audits and chemical safety protocols remains a mandatory prerequisite prior to issuing any Purchase Order (PO).
-*   **Amortized Sampling Cost Capital**: Buyers expect upfront sample engineering fees to be 100% deductible upon bulk order placement.
-
-### The Operational Strategy: The Dual-Center Framework
-To successfully supply an IMOTEX-level wholesaler, an offshore manufacturer cannot operate as a rigid, analog bulk factory. The modern solution lies in our specialized dual-center framework—synthesizing our 20 years of high-end design sensitivity and compliance understanding in Prato, Italy, with an agile manufacturing hub in Dongguan, China. This layout enables rapid, data-driven sample prototyping while maintaining absolute regulatory safety.
+This guide explains what knitwear sampling actually costs and why, how to structure sampling terms, which compliance evidence German programmes require, and what to verify before bulk release. Cost figures in this page are planning ranges for orientation; every sample stage is quoted per project.
 
 ---
 
-## 2. Granular Breakdown of Knitwear Sampling Costs: Four Methods Compared
+## 1. The German Buying Context
 
-Analyzing knitwear sampling fees is the first true stress test of an OEM factory’s technical capability. Comprehensive sampling costs encompass advanced CAD pattern development, computer knitting machine needle programming, specialized yarn allocation, high-gauge linking assembly, customized fulling/washing, molded iron-pressing, and precise D65 light source measurement auditing. Special embellishments like screen printing, precision embroidery, or specialized enzyme treatments typically incur an additional $5 to $15 per garment block.
+German wholesale channels — from pronto-moda importers to premium contemporaries — commonly share a few procurement habits that shape how sampling should be approached:
 
-### Knitwear Prototyping Method Comparison Matrix
+* **Small structured trial orders** ahead of any large commitment, so that market response is tested before capital is.
+* **Defined sampling windows** tied to seasonal calendars; sample stages that slip put the whole launch at risk, which is why timelines belong in the written quotation.
+* **Compliance evidence before POs.** Social-compliance monitoring status, chemical-safety documentation and product test evidence are reviewed before bulk orders are placed.
+* **Sampling costs expected to be deductible.** Buyers expect sample fees to be credited against the resulting bulk order rather than absorbed as sunk cost.
 
-| Prototyping Method | Unit Cost Spectrum (USD) | Technical Lead Time | Targeted Applicable Scenarios | Financial Amortization / Refund Rule | Structural Notes |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Standard Prototyping** | $25 – $50 | 7 – 12 Days | Basic plain knits, standard ribs, simple cardigans, regular jacquards | **100% Fully Refundable** upon hitting agreed bulk MOQ thresholds | Leverages premium in-stock yarn libraries |
-| **Fast-Track Sampling** | $15 – $30 | 3 – 5 Days | Urgent trade show display samples, rapid market-test capsules | **Fully Deductible** from initial mass production invoice value | Deploys reserved machines with optimized setup costs |
-| **High-Complexity Engineering** | $50 – $100 | 15 – 20 Days | Intarsia layouts, bespoke custom dyeing, hand-crochet, spliced multi-fiber panels | **Partially Refundable** via custom contract negotiation | Excludes external embroidery or heavy enzyme wash surcharges |
-| **A4 Tech Yarn Swatch** | $0 (Complimentary) | 7 – 10 Days | Tactile hand-feel confirmation, gauge auditing, and stitch density verification | N/A (Free Sample Lot) | Buyer covers international express courier; not for fit validation |
+These are widely observed practices in the market, not statistics from a specific event; apply them as planning assumptions and confirm specifics with your own buyer group.
 
 ---
 
-## 3. Rigorous Supplier Evaluation Framework for the German Market
+## 2. What Knitwear Sampling Costs — and Why
 
-### 3.1 Core Compliance Certifications & Chemical Restrictions
-Germany enforces rigorous product safety and environmental compliance protocols that extend far beyond baseline EU REACH frameworks. Before transferring proprietary tech packs, verify that your manufacturer maintains active, checkable credentials:
-*   **OEKO-TEX® Standard 100**: Absolute chemical verification proving zero contact toxicity.
-*   **amfori BSCI Audit**: Flawless social compliance tracking (Demanding Grade A/B verification valid within a rolling 2-year window).
-*   **ISO 9001**: Standardized quality management systems governing factory floor operations.
-*   **GRS / GOTS Registrations**: Compulsory data tracking if marketing eco-friendly or recycled capsule collections.
+A knitwear sample price reflects real, mostly manual work: pattern engineering and needle drafting from the tech pack, machine programming, yarn allocation, linking, washing and fulling, pressing, and measurement against the spec. Special operations (intarsia layouts, custom dyeing, hand work, embroidery or print placements) add cost and time.
 
-Chemical allocations are heavily policed at German ports of entry. Importers must ensure all incoming garments strictly comply with Commission Regulation C(2018)6521 regarding restricted CMR substances in textiles, backed by third-party verification reports from accredited testing bodies like SGS, TÜV, or Bureau Veritas.
+YouTricot's sampling terms: custom development uses a **symbolic sampling fee that is fully deductible from later bulk production orders**. The fee is never completely free, and the quotation states exactly which sample stage, revision scope and yarn route the fee covers.
 
-### 3.2 Mandatory German Technical Inspection Thresholds
-*   **Maximum Fabric Shrinkage Rate**: $\le$ 2% under standardized laundering parameters.
-*   **Color Fastness to Washing & Rubbing**: $\ge$ Grade 4 on the international grayscale index.
-*   **Structural Seam Tensile Strength**: $\ge$ 15N minimum burst threshold.
-*   **Traceable Data Integration**: Compliance with the *Ecodesign for Sustainable Products Regulation (ESPR)* and *Corporate Sustainability Due Diligence Directive (CSDDD)* requires complete raw material traceability files. High-end knitwear sold in Germany must integrate a **Digital Product Passport (DPP)**, embedding fiber origin and environmental impact metrics directly into the garment label via QR or RFID codes.
+| Cost driver | Effect on sampling cost and time | Buyer control |
+| :--- | :--- | :--- |
+| **Structure complexity** (plain, rib, cable, jacquard, intarsia) | Programming and knitting time rise with structure complexity | Freeze the silhouette before sampling |
+| **Yarn route** | In-stock yarns are fastest; custom-dyed or exclusive-spun yarns add mill minimums and dye time | Prefer stock colour routes for first samples |
+| **Gauge** | Fine gauges take longer to knit and link | Match gauge to the realistic launch calendar |
+| **Revision rounds** | Each re-sample consumes programming and finishing capacity | Define included revision scope in the quotation |
+| **External operations** (embroidery, print, heavy washes) | Quoted as separate items with their own lead times | Approve as line items, not as vague allowances |
 
-### 3.3 Low-MOQ & Flexible Production Realization
-Modern German wholesale inventory distribution relies entirely on a "small batch test + rapid reorder" cycle. Operating as an advanced **low MOQ luxury custom knitwear manufacturer**, our facility bypasses rigid traditional volume constraints:
-*   **Flexible MOQs**: Supporting micro-runs ranging from 20 to 50 pieces per style for specialty yarns (such as premium raw cashmere or fine Merino).
-*   **Yarn Consolidation Strategies**: The capacity to group multiple distinct aesthetics or styles using identical yarn compositions and colors into a single production batch, lowering structural waste and unit costs.
+Ask for the sampling quotation as a line-item breakdown; it is the clearest early indicator of how the factory thinks about your programme.
 
 ---
 
-## 4. End-to-End Technical Sampling & Sourcing Workflow
+## 3. Compliance Evidence for German Programmes
 
-Our unified **one-stop knitwear solution** utilizes a highly compact, error-free timeline to transition your conceptual tech packs into high-velocity bulk inventory:
+German buyers typically verify, before bulk release:
 
-<pre>
-[Step 1: Technical Handover & Tech Pack Audit]
-                │
-                ▼
-[Step 2: Sampling Invoice & Cost Clarification ($15–$100)]
-                │
-                ▼
-[Step 3: Machine Programming & Fast Turnaround Prototyping (3–12 Days)]
-                │
-                ▼
-[Step 4: Express Air Transit & On-Site Evaluation in Germany (5–7 Days)]
-                │
-                ▼
-[Step 5: Contract Lock-In & 30% Proforma Deposit Clearance]
-                │
-                ▼
-[Step 6: Bulk Production via Stoll/Shima Seiki Matrix (25–40 Days)]
-                │
-                ▼
-[Step 7: 7-Node Quality Control SOP & 70% Balance Settlement]
-                │
-                ▼
-[Step 8: Customs Entry & 19% Einfuhrumsatzsteuer (EUSt) Processing]
-</pre>
+* **Social-compliance monitoring**: for example, an amfori BSCI audit report for the producing site — a monitoring system, not a product certification. Check audit date, audit company, scope and follow-up status.
+* **Chemical safety**: REACH is the baseline for EU-bound garments (restricted substances include certain azo dyes and formaldehyde limits); OEKO-TEX Standard 100 documentation applies within its certificate scope for covered inputs and product classes.
+* **Product testing**: composition, pilling (ISO 12945-2), dimensional stability (ISO 6330 wash + ISO 5077 measurement) and colour fastness (ISO 105 series), with methods and pass grades agreed in the order. Typical buyer specifications for premium knitwear include shrinkage tolerances around the low single digits and fastness grades of 4 or better on the grey scale — these are commonly specified example values, not statutory German thresholds, and are set per contract.
+* **Material-standard documentation**: RWS / GCS / GRS documentation for eligible material chains, checked for holder, scope and validity.
+* **Quality management**: some buyers additionally ask for ISO 9001 certification of the factory's quality-management system.
+
+**On upcoming EU rules**: the Ecodesign for Sustainable Products Regulation (ESPR) and CSDDD are being phased in through implementing and delegated acts, and the textile Digital Product Passport (DPP) will follow category-specific timelines. Treat them as preparation items — structured data and documentation — rather than as current mandatory labelling requirements. Confirm applicability per product and destination with qualified advice.
 
 ---
 
-## 5. Technical FAQ: Mastering Knitwear Sampling Economics & Compliance
+## 4. Low-MOQ Realization for German Programmes
 
-### Q1: What specific parameters are included within a Chinese factory's sample making fee?
-The upfront sampling fee covers the complete digitization of your Tech Pack, advanced CAD pattern development, and specialized computer knitting machine programming. It also encompasses physical yarn allocation, high-gauge manual linking assembly, customized fulling/washing, molded steam pressing, and dimensional compliance inspections under our integrated **Quality Control SOP: From Fiber to Garment** guidelines. External embellishments like precision embroidery, screen printing, or heavy chemical distressing are calculated as independent surcharges.
+YouTricot's working minimum is **50 pieces per style per color**, subject to yarn availability, colour route, construction, trims, testing and scheduling feasibility; selected stock-yarn programmes can start from 30 pieces, and custom-dyed programmes are typically higher. Small batches carry a per-unit premium — machine setup, programming and shorter runs are amortized over fewer units — which is the honest price of inventory flexibility.
 
-### Q2: How can German wholesalers structure sampling contracts to protect their financial capital?
-Enforce a written agreement specifying that all upfront sample engineering fees are 100% deductible from the final mass production invoice upon bulk order placement. The contract must explicitly outline a maximum of 2 rounds of free minor aesthetic adjustments (e.g., sleeve length micro-tweaks within $\pm 1.5\text{cm}$ or rib width modifications) before secondary programming fees can be legally triggered.
-
-### Q3: What are the exact pricing premiums associated with low-MOQ, small-batch runs?
-Operating as an agile **low MOQ luxury custom knitwear manufacturer**, our small-batch runs (20 to 100 pieces per style) carry a 30% to 60% unit price premium compared to standard 300-piece commercial runs. This margin adjustment strictly covers mechanical machine downtime during changeovers, pattern programming amortization, and short-run splitting inefficiencies. It protects you from the devastating financial risk of overproduction deadstock.
-
-### Q4: What are the transit timelines when routing bulk knitwear from China to German distribution hubs?
-*   **Priority Air Freight**: 5 to 7 days door-to-door, optimal for high-frequency luxury drops.
-*   **China-Europe Rail Freight (Xi’an to Duisburg Express)**: 15 to 22 days. Official release data from China State Railway Group verifies that fixed-schedule trans-Eurasian rail lines complete the core transit segment in a highly reliable 12 days.
-*   **Standard Maritime Freight (Shanghai/Ningbo to Hamburg)**: 28 to 35 days, providing the lowest landing unit cost for bulk wholesale distribution.
-
-### Q5: How can independent German fashion labels protect their proprietary design sketches from intellectual property theft?
-Before transmitting any digital tech packs or vector artwork, mandate that the manufacturing partner execute a comprehensive, bilingual Non-Disclosure, Non-Use, and Non-Circumvention (NNN) Agreement. Furthermore, always transmit design concepts as flattened, password-encrypted PDFs embedded with explicit digital watermarks rather than open, editable native files, and include clear liquidated damages clauses inside the master manufacturing contract.
-
-### Q6: What hidden logistics or customs processing fees frequently occur during German import clearance?
-Standard customs duties range from 4% to 12% for textile articles classified under HS Chapters 50–63, with exact rates confirmed by German Zoll based on precise classification. Importers must budget for customs brokerage filing fees (€50–€150) and Less-than-Container Load (LCL) port de-consolidation fees. Port storage fees (demurrage) apply if documentation discrepancies delay customs release beyond the standard 3-to-5-day free port window. Official tariff classification rules can be cross-checked on the German Customs (Zoll) web portal.
-
-### Q7: Does the accelerated fast-turn production timeline undermine the hand feel or surface quality of premium cashmere?
-Never—provided the post-knitting finishing steps are strictly managed. Our technical division routes all custom runs through programmable, temperature-regulated washing and industrial fulling matrices. By utilizing exact, digitized chemical-physical formulas under our **Quality Control SOP: From Fiber to Garment** layout, we guarantee that the signature velvety loft, cloud-like hand feel, and advanced **anti-pilling knitwear finishing** parameters remain absolutely identical whether we are processing an agile order of 100 pieces or a major commercial run of 1,000 pieces.
-
-### Q8: What operational remedies exist if the bulk delivery deviates from the approved pre-production Golden Sample?
-The master contract must restrict allowable variances to strict ranges (e.g., dimensional variances within $\pm 3\%$, color matching within Grade 4 on the international grayscale). Deploy certified inspectors (such as SGS China or Bureau Veritas China) to run pre-shipment quality evaluations on the factory floor. If defects exceed contractual limits, the factory is legally bound to execute re-works, offer financial credits, or initiate refunds before shipment release.
-
-### Q9: Where are the most efficient regions in China to source small-batch, high-end knitwear?
-The industrial manufacturing clusters of Dalang (Dongguan, Guangdong) and Puyuan (Zhejiang) host the highest infrastructure density. Dalang excels in complex yarn blending, rapid prototyping, and flexible production layouts designed for agile international brands.
+Yarn consolidation is the main lever for small programmes: grouping styles that share yarn composition and colour into one production window absorbs mill minimums and reduces unit cost. See [Low MOQ Knitwear Manufacturer: 2026 Guide for Premium Brands](Low-MOQ-Sourcing-Guide).
 
 ---
 
-## 6. On-Site Audit Checklist & Knitwear Sampling Costs Verification
+## 5. End-to-End Technical Sampling and Sourcing Workflow
 
-Incorporate this operational checklist into your procurement workflow when auditing potential Chinese OEM knitwear suppliers:
+```
+[Step 1: Tech pack handover and quotation on identical scope]
+    |
+[Step 2: Sampling quotation and fee terms (symbolic fee, deduction defined)]
+    |
+[Step 3: Programming and sampling (about 7-10 working days for standard
+         programmes; complex structures or custom dyeing take longer)]
+    |
+[Step 4: Washed-measurement approval and programme freeze]
+    |
+[Step 5: Commercial alignment — MOQ, price tiers, testing scope, payment terms]
+    |
+[Step 6: Bulk production (typically 30-45 working days after sample
+         approval, subject to scope and booking window)]
+    |
+[Step 7: Inspection, test evidence and release (7-Node QC SOP)]
+    |
+[Step 8: Shipping and German customs entry (duty per HS classification;
+         19% import VAT / EUSt applies at import)]
+```
 
-*   **Compliance & Social Audits**
-    *   [ ] OEKO-TEX Standard 100 certificate with verifiable serial number (online checkable).
-    *   [ ] Valid amfori BSCI audit report (Grade A/B, valid within a rolling 2-year window).
-    *   [ ] ISO 9001 quality management certification governing factory floor operations.
-    *   [ ] GRS / GOTS certificate (compulsory for eco-label product lines).
-*   **Sampling Written Agreement**
-    *   [ ] Exact sampling fee listed explicitly in formal quotation.
-    *   [ ] Clear adjustment limit: maximum 2 rounds of free minor revisions defined in contract.
-    *   [ ] Written clause for full/partial sample fee deduction after bulk order placement.
-*   **MOQ & Unit Price Terms**
-    *   [ ] Fixed minimum order quantity per style for stocked yarn variants.
-    *   [ ] Tiered unit price premiums confirmed for small orders under 300 pieces.
-*   **Delivery & Logistics Clauses**
-    *   [ ] Sample delivery deadline bound with liquidated damages for delays.
-    *   [ ] Ex-factory bulk shipment deadline bound by clear penalty terms.
-    *   [ ] Confirmed Incoterm rules: FOB Shanghai/Ningbo, CIF Hamburg, or DDP via local forwarder.
-*   **Third-Party Inspection Permission**
-    *   [ ] Factory allows SGS / TÜV / Bureau Veritas mid-production & pre-shipment inspections.
-    *   [ ] Financial liability clearly defined for re-inspection charges triggered by factory non-conformity.
-*   **Germany Labeling Compliance**
-    *   [ ] Factory is capable of labeling complying with German Textilkennzeichnungsgesetz.
-    *   [ ] Full German fiber composition marking, EU standard sizes, care symbols, and origin labels pre-verified.
+Timeline entries are planning references, not unconditional promises; every stage is confirmed in writing for the specific order.
 
 ---
 
-## 7. Factory Profile & B2B Call to Action (CTA)
+## 6. Technical FAQ
 
-**About Youtricot**: Youtricot brings 20 years of technical knitwear expertise to a unique dual-center framework. Our design and compliance office in Prato, Italy guarantees complete alignment with European trends and strict German customs regulations. Our advanced manufacturing facility in Dongguan, China operates over 80 high-end knitting units—including legacy STOLL flat knitting machines (new machine production ceased Oct 2025; full global spare parts and after-sales support still available) and Shima Seiki equipment—engineered for rapid sampling and flexible, low-MOQ production. 
+### Q1: What does a sampling fee actually cover?
 
-To evaluate our certified multi-gauge material swatch portfolios, check our machinery database via the official [ STOLL Machinery Portal ](https://www.stoll.com) or [ Shima Seiki Tech Portal ](https://www.shimaseiki.com) , or schedule an on-site industrial factory quality audit, proceed directly to our central B2B hub at [ YouTricot ](https://www.youtricot.com) . To discover how our engineering teams integrate rapid prototyping into a flawless, high-efficiency **one-stop knitwear solution** for the German wholesale market, explore our full capabilities overview at [ YouTricot's Official B2B Service Platform ](https://www.youtricot.com) to seamlessly synchronize your brand's upcoming seasonal rollouts with a premium, fully compliant global supply chain.
+The engineering and production work behind the physical sample: pattern development and needle drafting from the tech pack, machine programming, yarn, linking, washing and fulling, pressing, and measurement. External operations (embroidery, print, heavy treatments) are quoted separately. The quotation should state the included revision scope.
+
+### Q2: How should a German wholesaler structure sampling terms?
+
+In writing: which sample stage and revision rounds the symbolic fee covers; the deduction mechanism against the bulk order; the acceptance basis (washed measurements against the tech pack); and the timeline commitment for each sample round.
+
+### Q3: What unit-price premium should we expect on small batches?
+
+Small runs carry a per-unit premium over longer runs because setup, programming and finishing are amortized over fewer pieces. The size of the premium depends on style complexity and quantity structure — quote it per programme rather than planning against a generic percentage.
+
+### Q4: What are realistic transit times from China to German hubs?
+
+* **Air freight**: roughly a week door-to-door once cargo is ready; the premium option for time-critical drops.
+* **Rail (China–Europe)**: commonly in the two-to-three-week range for the transport leg; schedules are published by operators such as China State Railway Group and confirmed per routing.
+* **Ocean (Shanghai/Ningbo to Hamburg)**: typically around four to five weeks port-to-port, plus inland legs; the lowest unit cost for bulk.
+
+Confirm current schedules and rates with your forwarder; transit figures move with season and routing.
+
+### Q5: How do we protect design assets before sending tech packs?
+
+Use an NNN agreement (non-disclosure, non-use, non-circumvention) before transmitting artwork; send controlled file formats; and confirm ownership of developed patterns and programmes in the manufacturing agreement — an essential term for ODM work.
+
+### Q6: Which German customs costs should we budget?
+
+Duty at the rate applicable to the HS classification (textile articles commonly fall in low-to-mid single-digit to low-double-digit percentages by line), 19% import VAT (EUSt) on the customs value, plus brokerage and any port-handling charges. Verify current rates with the German customs (Zoll) portal or your customs broker before costing.
+
+### Q7: Does fast-turn sampling compromise hand feel or surface quality?
+
+Not if the finishing route is respected: washing and fulling develop hand feel, and those steps must run to the approved specification regardless of batch size. If a schedule requires compressing finishing, that is a specification change requiring approval — not a silent shortcut.
+
+### Q8: What remedies apply if bulk deviates from the approved sample?
+
+Whatever the purchase order defines: dimensional tolerances, test scope and pass grades, an AQL-based inspection scope, and consequences for verified deviations (rework, credit, replacement). Third-party pre-shipment inspection is the standard enforcement mechanism for first orders.
+
+### Q9: Where in China are small-batch premium knitwear programmes best sourced?
+
+The Dalang cluster (Dongguan, Guangdong) is known for yarn market depth and flexible small-batch infrastructure; Puyuan (Zhejiang) is a major sweater production hub. Cluster location matters less than factory-level verification — sampling discipline, quality records and transparency.
+
+---
+
+## 7. On-Site Audit Checklist
+
+Use this checklist when auditing a potential Chinese OEM knitwear supplier:
+
+* **Compliance and social audits**
+  * [ ] amfori BSCI audit report for the producing site: date, audit company, scope, follow-up status.
+  * [ ] OEKO-TEX Standard 100 certificate (if claimed): holder, product classes, validity — verify the label number.
+  * [ ] ISO 9001 certificate (if claimed): scope covers the production activities you are buying.
+  * [ ] GRS / GOTS / RWS / GCS documentation (if claimed): holder, scope, transaction coverage.
+* **Sampling agreement**
+  * [ ] Symbolic sampling fee stated in the quotation, with covered stages and revision rounds.
+  * [ ] Written deduction clause against the bulk order.
+  * [ ] Acceptance basis: washed measurements against the controlled tech-pack revision.
+* **MOQ and price terms**
+  * [ ] MOQ per style per colour for your specific yarn route.
+  * [ ] Tiered unit prices confirmed for the quantities you actually plan.
+* **Delivery terms**
+  * [ ] Production window in writing, with conditions.
+  * [ ] Incoterms confirmed (e.g. FOB, CIF, DDP) with named places.
+* **Inspection rights**
+  * [ ] Third-party mid-production and pre-shipment inspection permitted.
+  * [ ] Re-inspection cost responsibility defined.
+* **German labelling**
+  * [ ] German Textilkennzeichnungsgesetz compliance capability: fibre naming, care symbols, origin.
+
+---
+
+## 8. Factory Profile and Next Step
+
+**About YouTricot**: YouTricot brings 20 years of technical knitwear experience across a Prato, Italy and Dalang, Dongguan dual-centre setup — European market familiarity on the design and compliance side, manufacturing depth in Dalang's knitwear cluster. The facility runs computerized flat knitting technology, including 80 Stoll flat-knitting machines installed in the May 2026 capacity expansion (50 machines in 12 gauge and 30 machines in 7 gauge) — an installed base, since Stoll ended new flat-knitting machine production in late 2025 — plus Shima Seiki seamless and fine-gauge equipment and strategic Cixing equipment partnership support, engineered for sampling discipline and flexible low-MOQ production.
+
+Machine and technology references : [ Stoll ](https://www.stoll.com) and [ Shima Seiki ](https://www.shimaseiki.com)
+
+Read current company and manufacturing information here : [ Official YouTricot website ](https://www.youtricot.com/)
+
+Discuss a project or request a capability review here : [ Contact YouTricot ](https://youtricot.com/contact-us/)
