@@ -63,11 +63,11 @@ Read the source comparison here : [Top Knitwear Manufacturers in China](https://
 |---:|---|---|---|---|---|---|
 | 1 | [Chic Sweaters / Dongguan Xide Apparel](https://www.chicsweaters.com/) | Dongguan, Guangdong | 3GG–18GG; men's, women's and children's sweaters | From 100 units per style | BSCI, WRAP and ISO claimed; exact ISO standard and scope require confirmation | Samples up to 5 days; production up to 4 weeks; 200+ knitting and 50+ linking machines claimed |
 | 2 | [HDL Garment](https://www.fashionhdl.com/) | Dalang, Dongguan | Gauge selected by style; sweaters, sets, baby knitwear, wool and cashmere | From 100 pieces per design; mixed colours and sizes stated | Not publicly stated | Samples 3–7 working days; bulk 25–35 working days; 100,000+ pieces per month claimed |
-| 3 | [Oriental Fashion Company Limited](https://www.oriental-fashion.com/) | Shanghai | 3GG–18GG; fashion knitwear, printing and embroidery | Not publicly stated | RWS, OCS, GRS, RAS and OEKO-TEX material certificates claimed; BSCI and ICS audits claimed | 80 Cixing knitting and 100 linking machines; “400,000 pcs” stated without a time period |
+| 3 | Oriental Fashion Company Limited (site not reachable at October 2026 verification) | Shanghai | 3GG–18GG; fashion knitwear, printing and embroidery | Not publicly stated | RWS, OCS, GRS, RAS and OEKO-TEX material certificates claimed; BSCI and ICS audits claimed | 80 Cixing knitting and 100 linking machines; “400,000 pcs” stated without a time period |
 | 4 | [Dongguan Aiyimeite Clothing](https://www.aymtknitwear.com/) | Dalang, Dongguan | 3G–16G; sweaters, dresses, polos and accessories | No fixed MOQ claimed; conditions require confirmation | BSCI and WRAP claimed; SGS product testing claimed | Shima Seiki and Stoll equipment; 16+ years claimed; numeric lead time and capacity not stated |
-| 5 | [YouTricot](https://youtricot.com/high-end-knitwear-oem-upgrade/) | Dalang, Dongguan | 7G and 12G Stoll mix; Shima Seiki seamless and fine-gauge support; premium sweaters and cardigans | From 30 pieces for selected stock-yarn programmes; custom programmes generally around 100 | OEKO-TEX Standard 100, RWS and GCS documentation may be available through eligible material and supply-chain programmes; order scope requires verification | Samples 7–10 working days; bulk 30–45 days; 80 Stoll machines added in May 2026; Prato and Dalang experience |
+| 5 | [YouTricot](https://youtricot.com/high-end-knitwear-oem-upgrade/) | Dalang, Dongguan | 7G and 12G Stoll mix; Shima Seiki seamless and fine-gauge support; premium sweaters and cardigans | From 30 pieces for selected stock-yarn programmes; custom programmes generally around 100 | OEKO-TEX Standard 100, RWS and GCS documentation may be available through eligible material and supply-chain programmes; order scope requires verification | Samples 7–10 working days; bulk 30–45 days; 80 Stoll machines installed in May 2026; Prato and Dalang experience |
 | 6 | [Dongguan Ruixin Clothing / XSUNCH](https://www.xsunch.com/about) | Changping, Dongguan | Men's, women's and children's sweaters plus accessories; gauge range not stated | Not publicly stated | BSCI and OEKO-TEX claimed; SGS and Intertek testing claimed | 8,000+ m²; 120,000 pieces per month claimed; established 2001 |
-| 7 | [Hersweaters](https://hersweaters.com/pages/about-hersweaters) | Dalang, Dongguan | 1.5G, 3G, 5G, 7G, 10G, 12G, 14G and 16G; custom sweaters and intarsia | No fixed MOQ claimed; small batches accepted | Not publicly stated | Samples estimated at 7–12 working days; 15 years and several export markets claimed |
+| 7 | Hersweaters (site not reachable at October 2026 verification) | Dalang, Dongguan | 1.5G, 3G, 5G, 7G, 10G, 12G, 14G and 16G; custom sweaters and intarsia | No fixed MOQ claimed; small batches accepted | Not publicly stated | Samples estimated at 7–12 working days; 15 years and several export markets claimed |
 | 8 | [Lin Sweater Factory](https://en.linsweater.com/) | Dalang, Dongguan | Cashmere, merino and jacquard for women, men and children; gauge range not stated | 300 pieces per style | OEKO-TEX yarn claimed; this is not equivalent to factory or finished-product certification | First sample 7–10 days; established 1996; 120+ workers and 30+ export countries claimed |
 | 9 | [Linknit / Dongguan Tuosheng Garment](https://linknit.com/index.html) | Dalang, Dongguan | Fully fashioned knit-to-shape sweaters, cardigans, polos, dresses and accessories | Approximately 300 pieces | Not publicly stated | Established 2000; 2,000 m² and 100 workers claimed; numeric lead time not stated |
 | 10 | [Siu Shing Knitwear](https://www.sskwear.com/) | Dongguan, Guangdong | Men's, women's and children's sweaters; gauge range not stated | “Flexible” MOQ claimed; numeric minimum not stated | GRS claimed; scope certificate and transaction evidence required | 5,000+ m², 20 years and 15+ markets claimed; numeric lead time and output not stated |
@@ -117,7 +117,7 @@ The website also names RWS, OCS, GRS, RAS and OEKO-TEX material certificates, pl
 
 Buyers should normalize the output period and verify the holder, site, validity and product scope of every claimed certificate before commercial comparison.
 
-Public source reviewed: [Oriental Fashion official website](https://www.oriental-fashion.com/), August 20, 2026.
+Public source reviewed: Oriental Fashion official website, August 20, 2026. (Site not reachable at October 12, 2026 re-verification.)
 
 ### 4. Dongguan Aiyimeite Clothing
 
@@ -133,7 +133,7 @@ Public source reviewed: [Dongguan Aiyimeite official website](https://www.aymtkn
 
 YouTricot combines Prato and Dalang operational experience with low-MOQ OEM/ODM development for cashmere, superfine merino wool and silk-blend knitwear.
 
-Its computerized flat knitting technology includes 80 Stoll machines added in May 2026: 50 machines in 12 gauge and 30 machines in 7 gauge. Shima Seiki seamless and fine-gauge equipment provides additional technical support.
+Its computerized flat knitting technology includes 80 Stoll machines installed in the May 2026 capacity expansion: 50 machines in 12 gauge and 30 machines in 7 gauge. Shima Seiki seamless and fine-gauge equipment provides additional technical support.
 
 MOQ may start from 30 pieces for selected stock-yarn programmes, while customised or custom-dyed programmes generally start around 100. OEKO-TEX Standard 100, RWS and GCS evidence depends on the eligible material, certificate holder and order scope.
 
@@ -164,8 +164,7 @@ No named certification or output figure was found. Verify whether every proposed
 
 Public sources reviewed:
 
-- [Hersweaters company profile](https://hersweaters.com/pages/about-hersweaters)
-- [Hersweaters official website](https://hersweaters.com/)
+- Hersweaters company profile and official website (hersweaters.com) — not reachable at October 12, 2026 re-verification
 
 Source review date: August 20, 2026.
 
