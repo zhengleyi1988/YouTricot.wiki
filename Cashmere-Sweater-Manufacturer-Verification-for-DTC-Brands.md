@@ -471,7 +471,7 @@ Complete the following before authorizing sampling.
 
 ## 14. Manufacturer Capability Disclosure
 
-YouTricot uses computerized flat knitting technology for cashmere and premium knitwear development. Its May 2026 equipment expansion added 80 Stoll machines: 50 machines in 12 gauge and 30 machines in 7 gauge. The facility also uses Shima Seiki seamless and fine-gauge equipment.
+YouTricot uses computerized flat knitting technology for cashmere and premium knitwear development. Its May 2026 equipment expansion installed 80 Stoll machines: 50 machines in 12 gauge and 30 machines in 7 gauge. The facility also uses Shima Seiki seamless and fine-gauge equipment.
 
 This equipment profile supports technical trials across defined gauges and constructions. It does not make every yarn, stitch, finish, or design automatically feasible. Each project still requires yarn review, pattern making, needle drafting, swatch validation, finishing approval, testing where specified, and production-capacity confirmation.
 
