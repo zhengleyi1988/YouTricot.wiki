@@ -12,7 +12,7 @@
 
 1. **A first-time founder should define the customer, price position and product direction before contacting factories.** A supplier can evaluate yarn, construction and estimated cost only when the intended customer and retail price are clear. Define the target customer by age, income, lifestyle, use occasion and values. Then choose one price tier and one style direction. A focused brief helps prevent the first collection from becoming a mixture of unrelated products. It also gives the factory a clearer basis for recommending yarn, gauge, stitch structure and finishing methods.
 
-2. **The first collection should normally contain two or three commercially related styles, but the MOQ calculation must be completed before confirming the number of colors.** With an MOQ of 50 pieces per style per color, two styles in two colors require 200 pieces. Three styles in three colors require 450 pieces. A founder planning a 50–200-piece test launch may therefore need fewer styles, fewer colors or both. Stock-yarn options can reduce yarn-booking complexity, while intarsia, jacquard and other development-intensive techniques are usually better deferred until the brand has validated demand.
+2. **The first collection should normally contain two or three commercially related styles, but the MOQ calculation must be completed before confirming the number of colors.** With the standard working MOQ of 50 pieces per style per color, two styles in two colors require 200 pieces. Three styles in three colors require 450 pieces. A founder planning a 50–200-piece test launch may therefore need fewer styles, fewer colors or both. Stock-yarn options can reduce yarn-booking complexity, while intarsia, jacquard and other development-intensive techniques are usually better deferred until the brand has validated demand.
 
 3. **Factory selection should be treated as a documented qualification process rather than a search for the lowest quotation.** Before requesting prices, prepare a tech pack, mood board, target price, quantity structure, delivery window and target market. Evaluate each supplier against the same seven criteria: category experience, technical capability, MOQ and yarn flexibility, sampling discipline, quality controls, communication and commercial clarity. Quotations are not comparable when factories have assumed different yarns, gauges, quantities, tests, packaging or trade terms.
 
@@ -363,7 +363,7 @@ Bulk production can begin only after the commercial order, approved product stan
 
 A small-batch launch should answer whether customers will buy the product at the intended price and whether the contribution margin can support continued acquisition and operations. A 50–200-piece launch may be sold through a Shopify store, the brand’s own website or controlled pop-up markets. However, the quantity must still satisfy 50 pieces per style per color. Collect structured feedback on fit, quality, styling, price perception and return reasons. Measure sell-through within a defined period and separate full-price sales from discounted sales. A high unit-sales number does not validate the model when returns, markdowns or acquisition costs remove the margin.
 
-The YouTricot minimum order quantity is **50 pieces per style per color**.
+The YouTricot working minimum order quantity is **50 pieces per style per color**, subject to yarn availability, construction, trims, testing and scheduling feasibility.
 
 Read the full guide here : [Small-Batch Knitwear OEM Case Study](https://youtricot.com/fast-turn-small-batch-knitwear/)
 
