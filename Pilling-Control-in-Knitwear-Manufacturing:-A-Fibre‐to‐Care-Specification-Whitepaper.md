@@ -1,4 +1,8 @@
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Anti-Pilling-Knitwear-Finishing-Whitepaper-2026.pdf)
+
+
+
 
 | | |
 | --- | --- |

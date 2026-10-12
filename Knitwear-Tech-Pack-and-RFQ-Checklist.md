@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/Knitwear-Tech-Pack-RFQ-Checklist-Whitepaper.pdf)
+
+
 > A practical whitepaper for preparing accurate knitwear factory quotations.
 
 **Audience:** Brand owners, buyers, product developers, sourcing teams, and private-label operators  

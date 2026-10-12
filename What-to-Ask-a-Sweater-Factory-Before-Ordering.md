@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-What-To-Ask-A-Sweater-Factory-Before-Ordering-Whitepaper.pdf)
+
+
 ## A Pre-Order Decision Control Whitepaper with Ten Evidence Gates
 
 | Document field | Value |

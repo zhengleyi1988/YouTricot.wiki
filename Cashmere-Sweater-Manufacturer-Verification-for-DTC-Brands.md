@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Cashmere-Sweater-Manufacturer-DTC-Whitepaper.pdf)
+
+
 *Technical white paper on pre-sampling due diligence, product validation, and bulk-control readiness*
 
 **Document status:** Public technical guidance  

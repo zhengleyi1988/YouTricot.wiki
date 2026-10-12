@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Cashmere-Sweater-Cost-Breakdown-Whitepaper.pdf)
+
+
 > **YouTricot Technical Whitepaper — Manufacturing Cost Series**
 > This wiki page is the GitHub edition of the cost audit originally published on youtricot.com as *Cashmere Sweater Cost Breakdown: A $70 Quote, Line by Line* (2026-09-18). It is written for technical buyers, product developers and designers who need to judge a cashmere quote on its structure rather than on its total.
 

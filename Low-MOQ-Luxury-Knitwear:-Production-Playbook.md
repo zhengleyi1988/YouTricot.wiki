@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/Low-MOQ-Luxury-Knitwear-100-Piece-Cashmere-Case-Study.pdf)
+
+
 > GitHub Wiki technical note. This page converts a published low-MOQ luxury cashmere case (client anonymized) into a reusable production methodology for product developers, technical buyers and sourcing teams. No marketing claims — only the technical logic that keeps small-batch luxury knitwear consistent.
 
 Luxury knitwear is sold on hand feel, drape, color uniformity and sizing consistency. Those are exactly the attributes that become harder to control at low volume. This note explains why low-MOQ luxury is difficult, the pre-production technical screen that de-risks it, and the quality discipline that must stay fixed regardless of batch size.

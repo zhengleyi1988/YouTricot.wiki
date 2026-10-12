@@ -1,5 +1,7 @@
 # Cashmere Sweaters: Sustainable Luxury, Material Evidence and Low-MOQ Programmes
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/Sustainable-Luxury-Cashmere-Sweaters-Private-Label-OEM-Guide.pdf)
+
 ## Abstract
 
 Premium cashmere occupies a specific position in the apparel market: a high-value natural fibre, a supply chain concentrated in a small number of producing regions, and a customer expectation of tactile quality and long wear life. For brands, "sustainable luxury" in cashmere is therefore not a marketing label but an evidence problem: fibre identity, origin documentation, processing controls and durability all need to be demonstrated per programme.

@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/Knitwear-Factory-Evaluation-Criteria-64-Point-Checklist.pdf)
+
+
 **A buyer-focused whitepaper for evaluating yarn control, production repeatability, knitwear quality control, delivery visibility and supplier transparency.**
 
 European fashion brands, DTC companies, boutique retailers, private-label knitwear buyers, product developers and merchandisers often assess a supplier through quotations, samples and company presentations. Those materials are useful, but they cannot prove that the same result will be repeated across an entire purchase order.

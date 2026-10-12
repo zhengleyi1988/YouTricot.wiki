@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Custom-Cardigan-Cost-MOQ-Whitepaper.pdf)
+
+
 > **Document type:** B2B technical procurement whitepaper  
 > **Primary audience:** Fashion brands, private-label buyers, product developers, merchandisers, and apparel sourcing teams  
 > **Maintainer:** YouTricot  

@@ -1,5 +1,7 @@
 # Sampling Costs for Chinese Custom Knitwear | Technical Procurement Guide for German Wholesalers
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Custom-Sweater-Sample-Cost-Whitepaper.pdf)
+
 ## Abstract
 
 Germany is Europe's largest knitwear import market, and German wholesale buyers typically run disciplined sampling programmes: a controlled first sample stage, written cost and deduction terms, and compliance evidence before the purchase order. For buyers building supply lines from China, the sampling stage is the cheapest place to learn whether a factory can hold a specification.

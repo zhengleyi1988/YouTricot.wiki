@@ -1,5 +1,7 @@
 # Touch the Temperature of Clouds: 100% Cashmere Brushed vs. Wool-Cashmere-Silk Blend | 2026 Sourcing Whitepaper
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Cashmere-vs-Wool-Silk-Blend-Whitepaper-2026.pdf)
+
 ## Abstract
 When architecting premium collections for the competitive Western fashion landscapes, the optimization of raw material selection stands as the definitive axis of long-term retail profitability. As the 2026 Autumn-Winter procurement cycle intensifies across European and North American wholesale markets—spanning the boutique showrooms of the Marais District in Paris to the contemporary luxury corridors of SoHo, New York—the industry is witnessing a seismic paradigm shift toward "Tactile Luxury." This emerging macro-trend transitions away from flat, compressed surfaces in favor of voluminous, hyper-soft, brushed fabric textures that forge an immediate emotional connection with consumers. 
 

@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Knitwear-ODM-Whitepaper.pdf)
+
+
 **Audience:** Brand founders, technical designers, product developers, sourcing managers and factory development teams.  
 **Scope:** Factory-led knitwear development, from the commercial brief to a controlled handover for pre-production, including the boundary with bulk authorization.  
 **Version:** 1.1 · 11 October 2026

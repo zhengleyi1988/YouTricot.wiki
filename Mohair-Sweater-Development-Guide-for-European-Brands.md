@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/Mohair-Sweaters-Europe-Blend-Ratios-Gauges-OEM-Guide.pdf)
+
+
 ## Overview
 
 Mohair sweaters are commonly used in European autumn and winter knitwear collections. They appear in French-style cardigans, Nordic striped sweaters, oversized pullovers, cropped cardigans, turtleneck knitwear and boutique womenswear capsules.

@@ -1,5 +1,7 @@
 # Brand Protection and 2026 Compliance: Building a Verifiable Knitwear Supply Chain
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-EU-Knitwear-Supplier-Compliance-Whitepaper-2026.pdf)
+
 ## Abstract
 
 For fashion brands, supply-chain "brand protection" in 2026 is mostly an evidence problem: being able to show, per programme, what the product is made of, where it came from, how it was processed, and under which labour and chemical controls. European regulation is moving in this direction — the Ecodesign for Sustainable Products Regulation (ESPR) and the Corporate Sustainability Due Diligence Directive (CSDDD) are being phased in through implementing acts — but a brand does not need to wait for each deadline before assembling its documentation.

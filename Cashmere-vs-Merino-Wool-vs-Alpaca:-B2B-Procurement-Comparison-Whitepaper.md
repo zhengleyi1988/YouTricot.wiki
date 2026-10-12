@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Cashmere-vs-Merino-Wool-vs-Alpaca-Procurement-Whitepaper.pdf)
+
+
 > **Status:** Active  
 > **Version:** 2.1  
 > **Last Updated:** 2026-09-06  

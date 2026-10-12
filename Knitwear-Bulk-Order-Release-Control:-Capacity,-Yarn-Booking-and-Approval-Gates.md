@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Knitwear-Bulk-Order-Planning-Whitepaper.pdf)
+
+
 > **Executive conclusion:** A knitwear bulk order should enter production only after the factory has accepted a defined capacity window and the buyer has approved the production baseline. That baseline normally includes the production sample, yarn and colour standards, measurements, test plan, labels, packaging and current tech-pack revision. Any unresolved item requires a hold or a documented limited release; it should not be hidden inside a general statement such as “sample approved.”
 
 | Document field | Definition |

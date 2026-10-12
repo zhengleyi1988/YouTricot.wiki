@@ -1,5 +1,7 @@
 # High-End Knitwear OEM Sourcing Guide for Small European Brands: Managing Sourcing Risk
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Sourcing-High-End-Knitwear-from-China-Whitepaper.pdf)
+
 ## Abstract
 
 Small European brands face the same technical risks in offshore knitwear sourcing as large buyers — yarn substitution, sampling drift, communication loss, delayed launches — but with thinner buffers to absorb them. No sourcing route is risk-free; the practical goal is a risk-managed route: risks identified, controls written into the process, and evidence retained at each gate.

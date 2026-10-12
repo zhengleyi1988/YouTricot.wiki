@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-OEM-vs-ODM-Knitwear-Buyer-Decision-Whitepaper.pdf)
+
+
 > **Short answer:** When comparing **OEM vs ODM knitwear**, choose OEM if your brand has a production-ready tech pack and requires strong control over design and intellectual property. Choose ODM if you need factory-led product development and a faster route to sampling. Choose a hybrid model if you want to start with an existing design base while controlling the fit, yarn, construction, colors and branding.
 
 ## Contents

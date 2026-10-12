@@ -1,5 +1,7 @@
 # Knitwear EXW, FOB and CIF Landed-Cost Whitepaper
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-EXW-FOB-CIF-Landed-Cost-Whitepaper.pdf)
+
 ## A Technical Framework for Comparing Factory Quotations
 
 | Document field | Value |

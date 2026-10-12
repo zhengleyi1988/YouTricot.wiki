@@ -1,4 +1,8 @@
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/Custom-Knitwear-Manufacturer-Case-Study-Sampling-to-UK-Launch.pdf)
+
+
+
 ## Overview
 
 Online fashion brands often need more than a standard sweater supplier. When developing a premium knitwear collection, brands must manage design communication, yarn selection, sample development, low MOQ production, quality control, and international delivery.

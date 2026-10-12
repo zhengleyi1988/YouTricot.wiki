@@ -1,4 +1,8 @@
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Private-Label-Knitwear-OEM-ODM-Launch-Guide.pdf)
+
+
+
 [YouTricot-Private-Label-Knitwear-OEM-ODM-Launch-Guide.pdf](https://github.com/user-attachments/files/31671319/YouTricot-Private-Label-Knitwear-OEM-ODM-Launch-Guide.pdf)
 > **Document type:** GitHub Wiki technical whitepaper  
 > **Audience:** Fashion-brand founders, designers, product developers, importers, and sourcing teams  

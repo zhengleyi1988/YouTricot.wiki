@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/Knitwear-Stitch-Types-Gauge-Jacquard-Quality-Control-Guide.pdf)
+
+
 > **A Technical White Paper for Fashion Designers, Product Developers and Knitwear Buyers**
 
 | Document Information | Details |

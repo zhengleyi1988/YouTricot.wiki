@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-China-Knitwear-Manufacturer-Selection-2026.pdf)
+
+
 > **Document status:** Technical sourcing reference  
 > **Source review date:** August 20, 2026  
 > **Scope:** Mainland China flat-knit garment OEM/ODM suppliers with usable public information  

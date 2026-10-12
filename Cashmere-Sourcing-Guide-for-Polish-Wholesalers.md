@@ -1,5 +1,7 @@
 # How to Safely Source High-Quality Cashmere in Bulk from Asia – A Strategic Guide for Polish Wholesalers
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/Low-MOQ-Luxury-Cashmere-Sweater-Factory-Asia-Sourcing-Guide.pdf)
+
 ## Abstract
 
 Polish wholesale and private-label buyers increasingly source premium cashmere knitwear directly from Asian manufacturing clusters. The direct route shortens the chain and improves margin structure, but it transfers verification work to the buyer: fibre identity, knitting quality, finishing discipline and compliance documentation all need to be checked at the source instead of assumed from an intermediary.

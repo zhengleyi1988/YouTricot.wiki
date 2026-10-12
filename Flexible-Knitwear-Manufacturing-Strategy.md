@@ -1,5 +1,7 @@
 # Flexible Knitwear Manufacturing Strategy: Managing Inventory Risk in the Destocking Era
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/Reduce-Knitwear-Inventory-Risk-2026-EU-Wholesaler-Guide.pdf)
+
 ## Abstract
 
 European apparel buyers are working through an extended period of inventory discipline. Forward-ordering large knitwear volumes months ahead of demand ties up working capital and creates markdown exposure when sell-through disappoints. For premium knitwear — where yarn is the dominant cost and dead stock is expensive to liquidate — the buying structure itself has become a risk decision.

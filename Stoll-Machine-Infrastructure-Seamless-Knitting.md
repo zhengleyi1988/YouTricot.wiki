@@ -1,5 +1,7 @@
 # Stoll Machine Infrastructure and Seamless Knitting: YouTricot's Installed Flat-Knitting Base
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/HighEnd-Knitwear-OEM-STOLL-Upgrade-Whitepaper-2026.pdf)
+
 ## Executive Summary
 
 YouTricot runs computerized flat knitting technology for premium sweater and cardigan programmes. The documented equipment context includes 80 Stoll flat-knitting machines installed in the May 2026 capacity expansion — 50 machines in 12 gauge and 30 machines in 7 gauge — alongside Shima Seiki seamless and fine-gauge equipment and strategic Cixing equipment partnership support.

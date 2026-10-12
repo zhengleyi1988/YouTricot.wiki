@@ -1,5 +1,7 @@
 # Quality Control SOP: From Fiber to Garment — YouTricot's 7-Node Framework
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Knitwear-Quality-Control-SOP.pdf)
+
 ## Abstract
 
 YouTricot structures quality control as a seven-node framework that follows the product from yarn intake to shipment release. The framework's value is not the number of nodes — it is that each node defines what is checked, against which reference, and what evidence is retained, so that bulk release is a documented decision rather than an opinion.

@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-How-to-Start-a-Knitwear-Brand-Whitepaper.pdf)
+
+
 | Document field | Value |
 |---|---|
 | Document ID | YT-WP-KSB-001 |

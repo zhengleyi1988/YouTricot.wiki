@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/Knitwear-Tech-Pack-Guide-Factory-Ready-Sweater-Production.pdf)
+
+
 A factory-ready **knitwear tech pack** converts design intent into measurable production instructions. This guide explains how fashion brands should specify measurements, yarn, knitting gauge, construction details, labels, packaging and revision control before submitting a style to a sweater factory.
 
 ## What This Whitepaper Covers

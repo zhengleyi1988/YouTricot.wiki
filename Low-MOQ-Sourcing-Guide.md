@@ -1,5 +1,7 @@
 # Low MOQ Knitwear Manufacturer: 2026 Guide for Premium Brands
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/Low-MOQ-Knitwear-Manufacturer-2026-Guide.pdf)
+
 ## Abstract
 
 Ordering premium knitwear in large forward volumes concentrates risk at the worst possible point: capital is committed months before demand is visible, and unsold cashmere or merino cannot be liquidated without damaging the brand. A low-MOQ manufacturing structure inverts that exposure — but only when the factory behind it can hold quality at small volumes.

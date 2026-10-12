@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Kids-Knitwear-Safety-Sizing-Whitepaper.pdf)
+
+
 > **Document type:** GitHub Wiki technical whitepaper
 > **Primary audience:** Small and mid-size wholesalers, independent designers, and creator-led private-label brands developing children's knitwear programs; product developers, sourcing managers, and quality managers
 > **Maintainer:** YouTricot

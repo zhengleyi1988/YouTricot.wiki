@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Knitwear-Trends-2026-AW2027-Sourcing-Whitepaper.pdf)
+
+
 > A technical sourcing reference for fashion-brand founders, knitwear designers, product developers, merchandisers and sourcing teams translating 2026 trend signals into production-ready A/W 2027 specifications.
 
 ## Document Metadata

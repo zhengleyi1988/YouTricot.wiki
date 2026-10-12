@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/Wool-Sweater-Manufacturing-Cost-Whitepaper.pdf)
+
+
 **Document type:** Technical white paper  
 **Version:** 2.0  
 **Published:** July 12, 2026  

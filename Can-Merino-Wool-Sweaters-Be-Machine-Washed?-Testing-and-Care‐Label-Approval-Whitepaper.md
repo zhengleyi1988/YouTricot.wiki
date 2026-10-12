@@ -1,3 +1,7 @@
+
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Merino-Wool-Machine-Wash-Testing-Whitepaper.pdf)
+
+
 > **Document type:** GitHub Wiki technical whitepaper  
 > **Primary audience:** Knitwear product developers, designers, quality managers, sourcing teams, importers, and private-label brands  
 > **Maintainer:** YouTricot  

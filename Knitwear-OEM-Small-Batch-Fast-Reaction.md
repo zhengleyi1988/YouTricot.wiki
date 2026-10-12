@@ -1,5 +1,7 @@
 # Knitwear OEM Small-Batch Fast Response: The Optimal Choice & Future Trend for EU & US Businesses Sourcing from China
 
+> PDF edition : [ Download this whitepaper (PDF) ](pdf/Small-Batch-Knitwear-Production-China-OEM-Sourcing-Guide.pdf)
+
 ## Abstract
 In the hyper-accelerated global fashion ecosystem, agile small-batch production architectures and highly responsive fast-turn manufacturing have shifted from alternative production methods to dominant baseline strategies for leading EU and US fashion conglomerates. The convergence of compressed micro-trend lifecycles, hyper-fragmented consumer aesthetics, and the non-negotiable demand for real-time supply chain adaptation has fundamentally restructured cross-border sourcing frameworks. 
 
