@@ -13,6 +13,12 @@ Plan backwards from the date stock needs to be sale-ready. Record the sample, te
 | Source article | [Knitwear Trends 2027: Seasonal Designs, Yarn Choices and Collection Planning](https://youtricot.com/knitwear-trends-2027/) |
 | Evidence boundary | Published design proposals and technical development recommendations; no demand forecast or factory capability guarantee |
 
+## When to use this guide
+
+Use this guide after the collection direction is agreed. It covers which styles to approve, how to work back from the sales-ready date and when to reorder. If you are still choosing the yarn, stitch structure or colour direction, start with the sourcing specification.
+
+Related guide : [ A/W 2027 sourcing specification ](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Trends-2026:-A-W-2027-Sourcing-Specification)
+
 ## Executive Decision
 
 For 2027, develop lightweight texture and fluid layers for warmer conditions, then tactile classics, selective volume and fine layers for cooler conditions. Choose the customer’s wearing need before selecting the yarn or silhouette. Approve yarn, structure, finishing and fit together, and schedule backward from goods that are received, accepted and ready to sell.
