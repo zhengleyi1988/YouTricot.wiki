@@ -1,3 +1,8 @@
+## Keep the approved sample and production files together
+
+When you approve an OEM knitwear sample, record the sample ID, tech-pack revision, yarn and colour references, and any exception you accepted. Use that record when the factory proposes a change and again when you place a reorder. If a replacement yarn changes the handle or measurements, identify which approvals need to be repeated before accepting it.
+
+If the immediate question is whether the factory can start knitting, use the [bulk order release checklist](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Bulk-Order-Release-Control:-Capacity,-Yarn-Booking-and-Approval-Gates) to check capacity, yarn and outstanding approvals.
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-OEM-Knitwear-Workflow-Whitepaper.pdf)
 
