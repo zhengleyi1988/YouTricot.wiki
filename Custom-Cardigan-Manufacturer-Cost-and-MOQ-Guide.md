@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Custom-Cardigan-Manufacturer-Cost-and-MOQ-Guide-Wiki-20261111.pdf)
+
 ## What to check first
 
 Quote the cardigan as a defined construction. Put the placket, buttons, stitch structure and size range in the same brief so each supplier prices the same garment.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Custom-Cardigan-Cost-MOQ-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-Custom-Cardigan-Cost-MOQ-Whitepaper.pdf)
 
 
 > **Document type:** B2B technical procurement whitepaper  
@@ -45,7 +47,9 @@ A custom cardigan manufacturer cannot calculate a reliable cost or minimum order
 
 ## 1. Cost and MOQ Decision Model
 
-The price of a custom knit cardigan is produced by five linked systems: yarn, gauge, construction, trims, and color or artwork. A quotation is reliable only when the supplier knows how those systems interact. For example, a fine gauge may increase stitch count and knitting time, while a chunky gauge may increase yarn consumption and seam bulk. A stock button may have little MOQ impact, while a custom logo button can be constrained by tooling and an external supplier batch. The buyer should freeze these five systems before comparing quotations.
+The price of a custom knit cardigan is produced by five linked systems: yarn, gauge, construction, trims, and color or artwork. A quotation is reliable only when the supplier knows how those systems interact.
+
+For example, a fine gauge may increase stitch count and knitting time, while a chunky gauge may increase yarn consumption and seam bulk. A stock button may have little MOQ impact, while a custom logo button can be constrained by tooling and an external supplier batch. The buyer should freeze these five systems before comparing quotations.
 
 | Cost system | Variables to define | Main unit-cost effect | Main MOQ effect |
 |---|---|---|---|
@@ -93,7 +97,9 @@ Fully fashioned and cut-and-sew are different manufacturing routes, not universa
 
 ## 4. Cardigan Technical Specification
 
-A knitwear tech pack should translate every visible design feature into a measurable instruction. The table below is a minimum technical specification rather than a universal template. The buyer should identify which fields are fixed brand requirements and which are open to supplier recommendation. Unusual details should include dimensioned drawings, construction references, or approved physical samples. This prevents the supplier from pricing one interpretation while the buyer expects another, which is a common cause of revised consumption, repeated sampling, and late MOQ changes.
+A knitwear tech pack should translate every visible design feature into a measurable instruction. The table below is a minimum technical specification rather than a universal template.
+
+The buyer should identify which fields are fixed brand requirements and which are open to supplier recommendation. Unusual details should include dimensioned drawings, construction references, or approved physical samples. This prevents the supplier from pricing one interpretation while the buyer expects another, which is a common cause of revised consumption, repeated sampling, and late MOQ changes.
 
 | Specification field | Definition and approval evidence | Cost or MOQ relevance |
 |---|---|---|
@@ -112,7 +118,9 @@ A knitwear tech pack should translate every visible design feature into a measur
 
 ## 5. Machine Route and Repeatability
 
-A credible quote must correspond to an available machine, yarn, stitch program, panel width, linking method, and finishing route. YouTricot uses computerized flat knitting technology and runs 80 Stoll machines installed in the May 2026 capacity expansion: 50 machines in 12 gauge and 30 machines in 7 gauge. This supports defined 7GG and 12GG development routes, but it does not make every design automatically feasible. Intarsia carrier requirements, transfer operations, yarn consistency, needle condition, panel geometry, wash behavior, and production scheduling still require technical review and swatch validation.
+A credible quote must correspond to an available machine, yarn, stitch program, panel width, linking method, and finishing route. YouTricot uses computerized flat knitting technology and runs 80 Stoll machines installed in the May 2026 capacity expansion: 50 machines in 12 gauge and 30 machines in 7 gauge.
+
+This supports defined 7GG and 12GG development routes, but it does not make every design automatically feasible. Intarsia carrier requirements, transfer operations, yarn consistency, needle condition, panel geometry, wash behavior, and production scheduling still require technical review and swatch validation.
 
 ### Machine-Route Confirmation Record
 
@@ -159,7 +167,9 @@ A low MOQ knitwear program is most practical when the product avoids unnecessary
 
 ## 8. Cost Drivers Ranked
 
-For a typical custom cardigan program, yarn value and actual consumption usually have the highest direct impact, followed by knitting and construction time. The ranking below is directional rather than a fixed percentage model. A metal-logo-button program can move trims higher; a simple cashmere cardigan can make yarn overwhelmingly dominant; and a lower-value yarn with difficult intarsia can make machine time the larger driver. Comparable quotations should disclose the assumptions behind consumption, construction, trims, testing, and order fragmentation.
+For a typical custom cardigan program, yarn value and actual consumption usually have the highest direct impact, followed by knitting and construction time. The ranking below is directional rather than a fixed percentage model.
+
+A metal-logo-button program can move trims higher; a simple cashmere cardigan can make yarn overwhelmingly dominant; and a lower-value yarn with difficult intarsia can make machine time the larger driver. Comparable quotations should disclose the assumptions behind consumption, construction, trims, testing, and order fragmentation.
 
 1. **Yarn type, yarn price, and net consumption** - fiber, count, ends, dimensions, density, washing loss, and rejected-panel allowance.
 2. **Knitting and construction time** - shaping, transfers, cables, double structures, linking, cutting, and sewing.
@@ -221,7 +231,9 @@ Standards define procedures and evidence routes; they do not create one universa
 
 ## 12. Limitations and Exceptions
 
-This whitepaper is a pre-RFQ decision framework, not a universal production formula or binding quotation. Gauge bands are development starting points. Cost-impact labels are directional. Actual feasibility depends on the machine model, yarn count system, number of ends, twist, hairiness, stitch structure, panel dimensions, artwork, finishing, quality standard, order breakdown, and available schedule. A sample made in one yarn or color does not automatically validate another. Final price, MOQ, testing, and lead time should be confirmed after technical review and approved sampling.
+This whitepaper is a pre-RFQ decision framework, not a universal production formula or binding quotation. Gauge bands are development starting points. Cost-impact labels are directional. Actual feasibility depends on the machine model, yarn count system, number of ends, twist, hairiness, stitch structure, panel dimensions, artwork, finishing, quality standard, order breakdown, and available schedule.
+
+A sample made in one yarn or color does not automatically validate another. Final price, MOQ, testing, and lead time should be confirmed after technical review and approved sampling.
 
 Additional boundaries:
 

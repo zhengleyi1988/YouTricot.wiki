@@ -1,11 +1,14 @@
 # Cashmere Sweaters: Sustainable Luxury, Material Evidence and Low-MOQ Programmes
 
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Cashmere-Sweaters-Sustainable-Luxury-Wiki-20261111.pdf)
+
+
 ## What to check first
 
 When a product is sold on the strength of its cashmere and sustainability claims, ask what the supplier can substantiate for the exact lot. Check the fibre evidence alongside the garment performance.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/Sustainable-Luxury-Cashmere-Sweaters-Private-Label-OEM-Guide.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/Sustainable-Luxury-Cashmere-Sweaters-Private-Label-OEM-Guide.pdf)
 
 ## Abstract
 

@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/What-to-Ask-a-Sweater-Factory-Before-Ordering-Wiki-20261111.pdf)
+
 ## What to check first
 
 Use the ten checks to identify what still prevents a purchase order, payment or bulk release. Ask the supplier for the missing evidence and assign a date to the decision.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-What-To-Ask-A-Sweater-Factory-Before-Ordering-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-What-To-Ask-A-Sweater-Factory-Before-Ordering-Whitepaper.pdf)
 
 
 ## A Pre-Order Decision Control Whitepaper with Ten Evidence Gates

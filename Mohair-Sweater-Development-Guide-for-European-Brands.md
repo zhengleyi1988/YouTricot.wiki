@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Mohair-Sweater-Development-Guide-for-European-Brands-Wiki-20261111.pdf)
+
 ## What to check first
 
 Test the desired mohair surface on a finished swatch. Compare shedding, skin comfort and dimensional change before approving the blend and brushing route.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/Mohair-Sweaters-Europe-Blend-Ratios-Gauges-OEM-Guide.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/Mohair-Sweaters-Europe-Blend-Ratios-Gauges-OEM-Guide.pdf)
 
 
 ## Overview

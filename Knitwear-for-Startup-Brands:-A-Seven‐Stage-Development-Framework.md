@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Knitwear-for-Startup-Brands--A-Seven-Stage-Development-Framework-Wiki-20261111.pdf)
+
 ## What to check first
 
 Before contacting factories, set a first range that your budget and team can support. Use the stages below to turn the customer, price and product brief into a controlled first order.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-How-to-Start-a-Knitwear-Brand-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-How-to-Start-a-Knitwear-Brand-Whitepaper.pdf)
 
 
 | Document field | Value |
@@ -28,7 +30,9 @@ Before contacting factories, set a first range that your budget and team can sup
 
 ### What the seven stages help you decide
 
-A founder can start a knitwear brand without previous industry experience, but should not begin with bulk production. The lower-risk sequence is to define a narrow market position, select a small product architecture, prepare factory-ready specifications, qualify suppliers, complete controlled sample rounds and launch a measurable small batch. Every stage should produce an approval record before the next financial commitment. This process does not eliminate commercial risk, but it makes assumptions visible and gives the founder evidence for deciding whether to proceed, revise or stop.
+A founder can start a knitwear brand without previous industry experience, but should not begin with bulk production. The lower-risk sequence is to define a narrow market position, select a small product architecture, prepare factory-ready specifications, qualify suppliers, complete controlled sample rounds and launch a measurable small batch. Every stage should produce an approval record before the next financial commitment.
+
+This process does not eliminate commercial risk, but it makes assumptions visible and gives the founder evidence for deciding whether to proceed, revise or stop.
 
 Read the full guide here : [How to Start a Knitwear Brand With No Experience](https://youtricot.com/how-to-start-a-knitwear-brand-no-experience/)
 
@@ -373,7 +377,9 @@ Bulk production can begin only after the commercial order, approved product stan
 
 ## Stage 6: Run a Small-Batch Test Launch
 
-A small-batch launch should answer whether customers will buy the product at the intended price and whether the contribution margin can support continued acquisition and operations. A 50–200-piece launch may be sold through a Shopify store, the brand’s own website or controlled pop-up markets. However, the quantity must still satisfy 50 pieces per style per color. Collect structured feedback on fit, quality, styling, price perception and return reasons. Measure sell-through within a defined period and separate full-price sales from discounted sales. A high unit-sales number does not validate the model when returns, markdowns or acquisition costs remove the margin.
+A small-batch launch should answer whether customers will buy the product at the intended price and whether the contribution margin can support continued acquisition and operations.
+
+A 50–200-piece launch may be sold through a Shopify store, the brand’s own website or controlled pop-up markets. However, the quantity must still satisfy 50 pieces per style per color. Collect structured feedback on fit, quality, styling, price perception and return reasons. Measure sell-through within a defined period and separate full-price sales from discounted sales. A high unit-sales number does not validate the model when returns, markdowns or acquisition costs remove the margin.
 
 The YouTricot working minimum order quantity is **50 pieces per style per color**, subject to yarn availability, construction, trims, testing and scheduling feasibility.
 

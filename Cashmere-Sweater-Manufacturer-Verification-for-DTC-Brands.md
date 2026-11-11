@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Cashmere-Sweater-Manufacturer-Verification-for-DTC-Brands-Wiki-20261111.pdf)
+
 ## What to check first
 
 Ask the supplier for evidence that matches your proposed cashmere style. Use the checks below to distinguish what you can verify before sampling from what needs a finished garment or bulk record.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Cashmere-Sweater-Manufacturer-DTC-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-Cashmere-Sweater-Manufacturer-DTC-Whitepaper.pdf)
 
 
 *Technical white paper on pre-sampling due diligence, product validation, and bulk-control readiness*

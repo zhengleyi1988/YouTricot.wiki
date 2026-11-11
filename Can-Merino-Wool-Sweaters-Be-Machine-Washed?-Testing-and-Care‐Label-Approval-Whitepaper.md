@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Can-Merino-Wool-Sweaters-Be-Machine-Washed--Testing-and-Care-Label-Approval-Whitepaper-Wiki-20261111.pdf)
+
 ## What to check first
 
 Approve machine washing only after the finished garment has passed the agreed wash and dry route. Keep the test result, sample identity and approved care wording together.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Merino-Wool-Machine-Wash-Testing-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-Merino-Wool-Machine-Wash-Testing-Whitepaper.pdf)
 
 
 > **Document type:** GitHub Wiki technical whitepaper  

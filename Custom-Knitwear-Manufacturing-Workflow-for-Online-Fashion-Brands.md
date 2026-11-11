@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Custom-Knitwear-Manufacturing-Workflow-for-Online-Fashion-Brands-Wiki-20261111.pdf)
+
 ## What to check first
 
 Use the workflow to identify the next approval and who owns it. Match each approval to the design, yarn or sample revision the factory will actually use.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/Custom-Knitwear-Manufacturer-Case-Study-Sampling-to-UK-Launch.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/Custom-Knitwear-Manufacturer-Case-Study-Sampling-to-UK-Launch.pdf)
 
 
 

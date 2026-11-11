@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Knitwear-Tech-Pack-and-RFQ-Checklist-Wiki-20261111.pdf)
+
 ## What to check first
 
 Send the same specification and commercial inputs to every shortlisted factory. Ask each supplier to list assumptions and exclusions so the quotes can be compared.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/Knitwear-Tech-Pack-RFQ-Checklist-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/Knitwear-Tech-Pack-RFQ-Checklist-Whitepaper.pdf)
 
 
 > A practical whitepaper for preparing accurate knitwear factory quotations.

@@ -7,7 +7,9 @@ Give the factory a controlled style brief and identify who can approve the conve
 
 ## Abstract
 
-In an OEM knitwear programme, the buyer owns the design and specification; the factory converts that specification into yarn selection, knitting programmes, panels, finishing and a released shipment. This guide walks through the production route stage by stage, the decisions that belong to each side, and the control points that keep bulk production aligned with the approved sample. It is the core orientation page for buyers planning a custom knitwear programme with YouTricot or evaluating the OEM route generally.
+In an OEM knitwear programme, the buyer owns the design and specification; the factory converts that specification into yarn selection, knitting programmes, panels, finishing and a released shipment.
+
+This guide walks through the production route stage by stage, the decisions that belong to each side, and the control points that keep bulk production aligned with the approved sample. It is the core orientation page for buyers planning a custom knitwear programme with YouTricot or evaluating the OEM route generally.
 
 ---
 

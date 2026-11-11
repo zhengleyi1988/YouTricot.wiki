@@ -1,3 +1,5 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Why-Are-Cashmere-Sweaters-So-Expensive--A-Fibre-to-Garment-Cost-and-Value-Whitepaper-Wiki-20261111.pdf)
+
 ## What to check first
 
 Start with the difference between a yarn price and the cost of a finished sweater. Compare consumption, construction and finishing alongside the quoted price per kilogram.
@@ -140,7 +142,9 @@ Heavier garments normally use more material, but garment weight alone does not r
 
 ### Supplier production context (evidence, not marketing)
 
-YouTricot's cashmere sweater programmes are built around 100% premium Inner Mongolia raw cashmere fibres, alongside superfine merino wool and high-end silk blends, produced on computerized flat knitting technology. Equipment includes 80 Stoll machines installed in the May 2026 capacity expansion (50 machines at 12 gauge and 30 machines at 7 gauge), Shima Seiki seamless and fine-gauge equipment, and strategic Cixing equipment partnership support. This is supplier capability information. The buyer's decision should rest on the machine list, gauge coverage, and sample evidence offered for the specific construction, not on equipment counts alone.
+YouTricot's cashmere sweater programmes are built around 100% premium Inner Mongolia raw cashmere fibres, alongside superfine merino wool and high-end silk blends, produced on computerized flat knitting technology. Equipment includes 80 Stoll machines installed in the May 2026 capacity expansion (50 machines at 12 gauge and 30 machines at 7 gauge), Shima Seiki seamless and fine-gauge equipment, and strategic Cixing equipment partnership support.
+
+This is supplier capability information. The buyer's decision should rest on the machine list, gauge coverage, and sample evidence offered for the specific construction, not on equipment counts alone.
 
 Read the related technical guide here : [Knitwear Yarn OEM Guide](https://youtricot.com/knitwear-yarn-oem-guide/)  
 Read the stitch reference here : [Knitwear Stitch Types Glossary](https://youtricot.com/knitwear-stitch-types-glossary/)
@@ -176,7 +180,9 @@ Cashmere is worth the price when verified fibre evidence, construction, and garm
 
 ### Which is warmer, cashmere or merino wool?
 
-Warmth is a garment outcome, not a fibre name. Cashmere's fineness and natural loft support a high warmth-to-weight ratio, which is one reason lightweight cashmere knits feel warm; merino structures can be engineered to similar or higher absolute warmth at higher weight. For a specific sweater, warmth depends on yarn construction, gauge, stitch density, and finished weight, so brands should compare target garments on grams per square metre and end-use, not on the fibre name alone.
+Warmth is a garment outcome, not a fibre name. Cashmere's fineness and natural loft support a high warmth-to-weight ratio, which is one reason lightweight cashmere knits feel warm; merino structures can be engineered to similar or higher absolute warmth at higher weight.
+
+For a specific sweater, warmth depends on yarn construction, gauge, stitch density, and finished weight, so brands should compare target garments on grams per square metre and end-use, not on the fibre name alone.
 
 ### Decision boundary
 

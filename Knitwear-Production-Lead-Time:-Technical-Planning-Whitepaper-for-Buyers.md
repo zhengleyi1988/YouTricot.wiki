@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Knitwear-Production-Lead-Time--Technical-Planning-Whitepaper-for-Buyers-Wiki-20261111.pdf)
+
 ## What to check first
 
 Agree what starts the production clock and which delivery milestone it ends at. Use those dates to compare factory schedules and identify buyer approvals that can move the critical path.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Knitwear-Production-Lead-Time-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-Knitwear-Production-Lead-Time-Whitepaper.pdf)
 
 
 

@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/China-Knitwear-Manufacturer-Evaluation-Guide--10-Publicly-Documented-Suppliers--2026-Wiki-20261111.pdf)
+
 ## What to check first
 
 Treat the supplier profiles as leads for a shortlist. Send the same RFQ to each candidate and verify the legal entity, production route and available capacity for your order.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-China-Knitwear-Manufacturer-Selection-2026.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-China-Knitwear-Manufacturer-Selection-2026.pdf)
 
 
 > **Document status:** Technical sourcing reference  

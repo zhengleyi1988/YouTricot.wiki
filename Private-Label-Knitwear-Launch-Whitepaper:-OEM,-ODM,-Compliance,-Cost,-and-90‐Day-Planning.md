@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Private-Label-Knitwear-Launch-Whitepaper--OEM--ODM--Compliance--Cost--and-90-Day-Planning-Wiki-20261111.pdf)
+
 ## What to check first
 
 Choose the development route before fixing the launch budget and timetable. Link the sample and labelling approvals to the dates that must hold for the first delivery.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Private-Label-Knitwear-OEM-ODM-Launch-Guide.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-Private-Label-Knitwear-OEM-ODM-Launch-Guide.pdf)
 
 
 

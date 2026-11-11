@@ -96,7 +96,9 @@ For cardigan economics specifically — cost structure, placket decisions, and m
 
 ## 3. Yarn Composition: Choosing and Applying Fiber
 
-Fiber choice is the single highest-leverage decision in a children's program, because it sets hand-feel, washability, pilling tendency, cost, and how the garment behaves in the safety file. There is no universal "best" fiber: the right one depends on age, season, price point, and how often the garment will be machine-washed. For wholesalers and creator brands, the usual tension is between a natural-fiber story (merino, cotton, cashmere) and an engineered, easy-care synthetic at a sharper price.
+Fiber choice is the single highest-leverage decision in a children's program, because it sets hand-feel, washability, pilling tendency, cost, and how the garment behaves in the safety file. There is no universal "best" fiber: the right one depends on age, season, price point, and how often the garment will be machine-washed.
+
+For wholesalers and creator brands, the usual tension is between a natural-fiber story (merino, cotton, cashmere) and an engineered, easy-care synthetic at a sharper price.
 
 *Comparison basis: end use + age + price point. Evidence source: mill and lot data sheets. Limitations: blend ratios and finishing change every column; these are tendencies, not guarantees.*
 
@@ -113,7 +115,9 @@ YouTricot sources premium Inner Mongolia cashmere, superfine merino, and silk bl
 
 ## 4. Gauge Selection: 5G–7G, 9G–12G, and Fine Seamless
 
-Gauge — the number of needles per inch on the knitting machine — sets the weight, hand, drape, and machine time of a children's piece, and it is the decision buyers get wrong most often. A lower gauge (5G, 7G) knits a thick, structured, fast-to-produce fabric suited to chunky pullovers, beanies, and blankets; a higher gauge (12G) knits a fine, light, next-to-skin fabric at the cost of more machine time. There is no "best" gauge, only the right gauge for the category, the age, and the price.
+Gauge — the number of needles per inch on the knitting machine — sets the weight, hand, drape, and machine time of a children's piece, and it is the decision buyers get wrong most often.
+
+A lower gauge (5G, 7G) knits a thick, structured, fast-to-produce fabric suited to chunky pullovers, beanies, and blankets; a higher gauge (12G) knits a fine, light, next-to-skin fabric at the cost of more machine time. There is no "best" gauge, only the right gauge for the category, the age, and the price.
 
 *Comparison basis: gauge → weight/hand and machine economics. Evidence source: knitted sample. Limitations: final fabric weight also depends on yarn count and tension, not gauge alone.*
 
@@ -198,7 +202,9 @@ Size children's knitwear to the EU/US chart the destination market actually uses
 
 ## 10. Pilling, Seam, and Wash Durability
 
-Children's knitwear is machine-washed far more than adultwear, so durability is specified on a named test method and proven on a wash-tested sample, not judged by showroom hand-feel. The three failure modes are surface pilling, seam strength at stress points, and dimensional change plus hand loss after laundering. If the method, the grade, and the cycle count are not written down, durability has not been specified — only hoped for, and hope is not a specification.
+Children's knitwear is machine-washed far more than adultwear, so durability is specified on a named test method and proven on a wash-tested sample, not judged by showroom hand-feel. The three failure modes are surface pilling, seam strength at stress points, and dimensional change plus hand loss after laundering.
+
+If the method, the grade, and the cycle count are not written down, durability has not been specified — only hoped for, and hope is not a specification.
 
 **The specifics behind the grid.**
 
@@ -235,7 +241,9 @@ The table names rule families to confirm with a compliance partner; it is a star
 
 ## 12. Design-to-Sample Workflow
 
-A children's program advances through gates, not through a single "approve the sample" moment, and each gate produces the artifact that unlocks the next. No program reaches bulk approval without the full evidence chain behind it: a signed brief, a chosen category, yarn, gauge, and pattern, lot-matched material evidence, a cord-free construction note, a flat-measured fit sample for the size run, and a wash-tested pre-production report. A repeat style can compress early steps, but for a first children's build no gate should be skipped — each artifact is the evidence a later dispute turns on.
+A children's program advances through gates, not through a single "approve the sample" moment, and each gate produces the artifact that unlocks the next. No program reaches bulk approval without the full evidence chain behind it: a signed brief, a chosen category, yarn, gauge, and pattern, lot-matched material evidence, a cord-free construction note, a flat-measured fit sample for the size run, and a wash-tested pre-production report.
+
+A repeat style can compress early steps, but for a first children's build no gate should be skipped — each artifact is the evidence a later dispute turns on.
 
 | Gate | Step | Output that unlocks the next gate |
 |---|---|---|

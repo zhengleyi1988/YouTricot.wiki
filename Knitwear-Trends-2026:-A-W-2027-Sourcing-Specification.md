@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Knitwear-Trends-2026--A-W-2027-Sourcing-Specification-Wiki-20261111.pdf)
+
 ## What to check first
 
 Turn each relevant seasonal signal into a swatch brief that specifies yarn, texture, colour and construction. Check the resulting swatch against the collection and sourcing timetable.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Knitwear-Trends-2026-AW2027-Sourcing-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-Knitwear-Trends-2026-AW2027-Sourcing-Whitepaper.pdf)
 
 
 > A technical sourcing reference for fashion-brand founders, knitwear designers, product developers, merchandisers and sourcing teams translating 2026 trend signals into production-ready A/W 2027 specifications.

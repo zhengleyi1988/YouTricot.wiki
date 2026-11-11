@@ -1,11 +1,14 @@
 # Knitwear EXW, FOB and CIF Landed-Cost Whitepaper
 
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Knitwear-EXW-FOB-CIF-Landed-Cost-Whitepaper-Wiki-20261111.pdf)
+
+
 ## What to check first
 
 Compare EXW, FOB and CIF quotations at the same delivery point. List costs the buyer pays separately and divide the comparable total by the expected sellable units.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-EXW-FOB-CIF-Landed-Cost-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-EXW-FOB-CIF-Landed-Cost-Whitepaper.pdf)
 
 ## A Technical Framework for Comparing Factory Quotations
 

@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Knitwear-ODM-Development--Responsibilities-and-Approval-Control-Whitepaper-Wiki-20261111.pdf)
+
 ## What to check first
 
 Set out what the factory will develop, which design files it will deliver and who can approve changes. Agree those points before the first ODM sample.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Knitwear-ODM-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-Knitwear-ODM-Whitepaper.pdf)
 
 
 **Audience:** Brand founders, technical designers, product developers, sourcing managers and factory development teams.  

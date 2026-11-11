@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Knitwear-Stitch-Types-and-Manufacturing-Terminology-Wiki-20261111.pdf)
+
 ## What to check first
 
 Use the vocabulary to translate a design decision into a factory instruction. Name the yarn, stitch, shaping and finishing route in terms both teams can verify on a swatch.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/Knitwear-Stitch-Types-Gauge-Jacquard-Quality-Control-Guide.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/Knitwear-Stitch-Types-Gauge-Jacquard-Quality-Control-Guide.pdf)
 
 
 > **A Technical White Paper for Fashion Designers, Product Developers and Knitwear Buyers**

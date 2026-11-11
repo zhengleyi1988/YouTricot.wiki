@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Low-MOQ-Luxury-Knitwear--Production-Playbook-Wiki-20261111.pdf)
+
 ## What to check first
 
 For a low-volume luxury style, approve the yarn and finish on a representative sample. Check how the supplier will retain the same handle, shade and fit in bulk.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/Low-MOQ-Luxury-Knitwear-100-Piece-Cashmere-Case-Study.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/Low-MOQ-Luxury-Knitwear-100-Piece-Cashmere-Case-Study.pdf)
 
 
 > GitHub Wiki technical note. This page converts a published low-MOQ luxury cashmere case (client anonymized) into a reusable production methodology for product developers, technical buyers and sourcing teams. No marketing claims — only the technical logic that keeps small-batch luxury knitwear consistent.

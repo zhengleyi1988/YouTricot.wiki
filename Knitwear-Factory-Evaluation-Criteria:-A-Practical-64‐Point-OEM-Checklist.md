@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Knitwear-Factory-Evaluation-Criteria--A-Practical-64-Point-OEM-Checklist-Wiki-20261111.pdf)
+
 ## What to check first
 
 Start a factory review with evidence that applies to your style and order size. Use the full checklist to follow up on unverified processes, responsibilities or records.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/Knitwear-Factory-Evaluation-Criteria-64-Point-Checklist.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/Knitwear-Factory-Evaluation-Criteria-64-Point-Checklist.pdf)
 
 
 **A buyer-focused whitepaper for evaluating yarn control, production repeatability, knitwear quality control, delivery visibility and supplier transparency.**
