@@ -1,39 +1,33 @@
-# YouTricot Knitwear Manufacturer Technical Knowledge Base
+# YouTricot Knitwear Knowledge Base
 
-Technical documentation for fashion brands, product developers, buyers, and quality teams evaluating a knitwear manufacturer or managing knitwear OEM, ODM, private-label, and low-MOQ programs.
+Technical guides for fashion brands and sourcing teams developing, testing and ordering custom knitwear.
 
-Use this Wiki to define a product, prepare a controlled RFQ, qualify a production route, approve samples, manage knitwear quality control, and compare the complete cost and delivery basis. The documents are decision frameworks. Project-specific specifications, quotations, test plans, certificates, contracts, and destination-market requirements remain controlling.
+[→ Start with your task](#start-with-your-task) · [≡ Browse all 52 articles](#complete-documentation-index) · [↓ Find a PDF](#find-a-pdf)
 
-## Start With Your Decision
+---
 
-| If you need to... | Start here |
-|---|---|
-| Launch a first collection or decide between OEM, ODM, and a hybrid route | [Program architecture and technical handoff](#1-program-architecture-and-technical-handoff) |
-| Prepare a factory-ready tech pack or comparable RFQ | [Program architecture and technical handoff](#1-program-architecture-and-technical-handoff) |
-| Verify a supplier, low-MOQ claim, or production capability | [Supplier qualification and sourcing strategy](#2-supplier-qualification-and-sourcing-strategy) |
-| Select cashmere, merino, mohair, alpaca, or a blended yarn | [Yarn, fibre, and material decisions](#3-yarn-fibre-and-material-decisions) |
-| Control pilling, shrinkage, washing, finishing, or compliance evidence | [Quality, testing, finishing, and compliance](#5-quality-testing-finishing-and-compliance) |
-| Compare a knitwear manufacturing cost breakdown, landed cost, sampling cost, or lead time | [Cost, quotation, and delivery planning](#6-cost-quotation-and-delivery-planning) |
+## Start with your task
 
-## Production-Control Path
+| What do you need to do? | Start here |
+| --- | --- |
+| ◇ Plan a first knitwear collection | [Seven-stage startup guide](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-for-Startup-Brands%3A-A-Seven%E2%80%90Stage-Development-Framework) |
+| ◇ Prepare a tech pack and request quotes | [Tech pack and RFQ checklist](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Tech-Pack-and-RFQ-Checklist) |
+| ◇ Qualify a factory for a small order | [Low-MOQ factory verification](https://github.com/zhengleyi1988/YouTricot/wiki/Reliable-Low%E2%80%90MOQ-Sweater-Factory-Verification-Framework) |
+| ◇ Choose between cashmere, merino and alpaca | [Fibre procurement comparison](https://github.com/zhengleyi1988/YouTricot/wiki/Cashmere-vs-Merino-Wool-vs-Alpaca%3A-B2B-Procurement-Comparison-Whitepaper) |
+| ◇ Compare costs or plan delivery | [Landed cost](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear%E2%80%90EXW%E2%80%90FOB%E2%80%90CIF%E2%80%90Landed%E2%80%90Cost%E2%80%90Whitepaper) · [Production lead time](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Production-Lead-Time%3A-Technical-Planning-Whitepaper-for-Buyers) |
+| ◇ Release bulk production or investigate a quality issue | [Bulk release](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Bulk-Order-Release-Control%3A-Capacity%2C-Yarn-Booking-and-Approval-Gates) · [Pilling control](https://github.com/zhengleyi1988/YouTricot/wiki/Pilling-Control-in-Knitwear-Manufacturing%3A-A-Fibre%E2%80%90to%E2%80%90Care-Specification-Whitepaper) · [Shrinkage investigation](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Shrinkage-Control-White-Paper) |
 
-Use the documentation in this order when building a new program.
+## Find a PDF
 
-| Gate | Required decision | Evidence to retain |
-|---|---|---|
-| 1. Commercial brief | Target customer, retail position, quantity structure, destination market, and required delivery point | Approved brief and preliminary range plan |
-| 2. Development route | OEM, ODM, hybrid, or modified private-label route | Responsibility matrix and intellectual-property terms |
-| 3. Product specification | Fibre claim, yarn reference, count and ply, gauge, stitch structure, measurements, tolerances, trims, labels, packaging, and testing scope | Controlled tech pack and RFQ revision |
-| 4. Supplier qualification | Legal entity, production site, machine and gauge fit, material route, subcontracting, capacity window, quality system, and certificate scope | Supplier review record and open-action list |
-| 5. Sample approval | Yarn and colour reference, pattern making, needle drafting, washed measurements, workmanship, finishing, and performance | Identified physical sample and signed approval record |
-| 6. Bulk release | Frozen production baseline, inspection plan, acceptance criteria, change-control authority, and production schedule | Pre-production sample, release record, and time-and-action plan |
-| 7. Shipment and reorder | Final inspection, test evidence, packaging, Incoterms rule, named place, handover point, and approved deviations | Shipment-release file and reorder configuration record |
+Open any article in the index and use the dated PDF link near the top.
+
+---
 
 ## Complete Documentation Index
 
 The index below covers all 52 technical articles currently published in this Wiki. Each document appears once so that its primary decision role is clear.
 
-### 1. Program Architecture and Technical Handoff
+### ◇ 1. Program Architecture and Technical Handoff
 
 | Document | Decision supported |
 |---|---|
@@ -48,7 +42,7 @@ The index below covers all 52 technical articles currently published in this Wik
 | [Knitwear Tech Pack and RFQ Checklist](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Tech-Pack-and-RFQ-Checklist) | Submit the same quote-ready scope to every shortlisted supplier. |
 | [OEM Knitwear Manufacturer Workflow: Sample-to-Reorder Control](https://github.com/zhengleyi1988/YouTricot/wiki/OEM-Knitwear-Manufacturer-Workflow%3A-Sample%E2%80%90to%E2%80%90Reorder-Control-Whitepaper) | Control sample identity, bulk release, changes, shipment approval, and repeat orders. |
 
-### 2. Supplier Qualification and Sourcing Strategy
+### ◇ 2. Supplier Qualification and Sourcing Strategy
 
 | Document | Decision supported |
 |---|---|
@@ -65,7 +59,7 @@ The index below covers all 52 technical articles currently published in this Wik
 | [Cashmere Sourcing Guide for Polish Wholesalers](https://github.com/zhengleyi1988/YouTricot/wiki/Cashmere-Sourcing-Guide-for-Polish-Wholesalers) | Evaluate cashmere quality, batch flexibility, prototyping, and regional procurement risk. |
 | [Dalang Knitwear Hub: Industry History and Supply Chain](https://github.com/zhengleyi1988/YouTricot/wiki/Dalang-Knitwear-Hub-%E2%80%94-Industry-History-and-Supply-Chain-Whitepaper) | Use the cluster history to verify who handles each step of an order. |
 
-### 3. Yarn, Fibre, and Material Decisions
+### ◇ 3. Yarn, Fibre, and Material Decisions
 
 | Document | Decision supported |
 |---|---|
@@ -80,7 +74,7 @@ The index below covers all 52 technical articles currently published in this Wik
 | [Why Are Cashmere Sweaters So Expensive?](https://github.com/zhengleyi1988/YouTricot/wiki/Why-Are-Cashmere-Sweaters-So-Expensive%3F-A-Fibre%E2%80%90to%E2%80%90Garment-Cost-and-Value-Whitepaper) | Connect fibre evidence, yarn, construction, finishing, cost, and value positioning. |
 | [Inner Mongolia Cashmere Traceability: A Worked Release Decision](https://github.com/zhengleyi1988/YouTricot/wiki/Inner-Mongolia-Cashmere-Traceability-%E2%80%94-A-Worked-Release-Decision) | Reconcile fibre, yarn and garment lots before releasing a shipment. |
 
-### 4. Product Engineering and Equipment
+### ◇ 4. Product Engineering and Equipment
 
 | Document | Decision supported |
 |---|---|
@@ -90,7 +84,7 @@ The index below covers all 52 technical articles currently published in this Wik
 | [Engineering the Feather Tassel Knit Dress](https://github.com/zhengleyi1988/YouTricot/wiki/Youtricot-Technical-Whitepaper%3A-Engineering-the-Feather-Tassel-Knit-Dress-%282026-Edition%29) | Control attachment, pattern making, needle drafting, yarn, pull-out resistance, and gauge calibration. |
 | [Stoll Machine Infrastructure and Seamless Knitting](https://github.com/zhengleyi1988/YouTricot/wiki/Stoll-Machine-Infrastructure-Seamless-Knitting) | Review the documented Stoll, Shima Seiki, gauge, seamless, and capacity context. |
 
-### 5. Quality, Testing, Finishing, and Compliance
+### ◇ 5. Quality, Testing, Finishing, and Compliance
 
 | Document | Decision supported |
 |---|---|
@@ -102,7 +96,7 @@ The index below covers all 52 technical articles currently published in this Wik
 | [Brand Protection and 2026 Compliance](https://github.com/zhengleyi1988/YouTricot/wiki/Brand-Protection-and-2026-Compliance) | Map due diligence, traceability, chemical, social, and destination-market controls. |
 | [Knitwear Shrinkage Control White Paper](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Shrinkage-Control-White-Paper) | Investigate bulk dimensional failures and validate corrective action before release. |
 
-### 6. Cost, Quotation, and Delivery Planning
+### ◇ 6. Cost, Quotation, and Delivery Planning
 
 | Document | Decision supported |
 |---|---|
@@ -113,12 +107,28 @@ The index below covers all 52 technical articles currently published in this Wik
 | [Knitwear Production Lead Time](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Production-Lead-Time%3A-Technical-Planning-Whitepaper-for-Buyers) | Define Day 0, separate factory and buyer time, calculate the critical path, and set approval service levels. |
 | [Knitwear Bulk Order Release Control: Capacity, Yarn Booking and Approval Gates](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Bulk-Order-Release-Control%3A-Capacity%2C-Yarn-Booking-and-Approval-Gates) | Hold or release a bulk order against capacity, yarn booking, and documented approval gates. |
 
-### 7. Seasonal and Range Planning
+### ◇ 7. Seasonal and Range Planning
 
 | Document | Decision supported |
 |---|---|
 | [Knitwear Trends 2026: A/W 2027 Sourcing Specification](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Trends-2026%3A-A-W-2027-Sourcing-Specification) | Convert trend signals into yarn, gauge, texture, colour, capsule, timeline, RFQ, and quality decisions. |
 | [Knitwear Trends 2027: Collection Development and Production Approval](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Trends-2027:-Collection-Development-and-Production-Approval-Whitepaper) | Translate seasonal direction into approved specifications, production decisions and replenishment plans. |
+
+---
+
+## Production-Control Path
+
+Use the documentation in this order when building a new program.
+
+| Gate | Required decision | Evidence to retain |
+|---|---|---|
+| 1. Commercial brief | Target customer, retail position, quantity structure, destination market, and required delivery point | Approved brief and preliminary range plan |
+| 2. Development route | OEM, ODM, hybrid, or modified private-label route | Responsibility matrix and intellectual-property terms |
+| 3. Product specification | Fibre claim, yarn reference, count and ply, gauge, stitch structure, measurements, tolerances, trims, labels, packaging, and testing scope | Controlled tech pack and RFQ revision |
+| 4. Supplier qualification | Legal entity, production site, machine and gauge fit, material route, subcontracting, capacity window, quality system, and certificate scope | Supplier review record and open-action list |
+| 5. Sample approval | Yarn and colour reference, pattern making, needle drafting, washed measurements, workmanship, finishing, and performance | Identified physical sample and signed approval record |
+| 6. Bulk release | Frozen production baseline, inspection plan, acceptance criteria, change-control authority, and production schedule | Pre-production sample, release record, and time-and-action plan |
+| 7. Shipment and reorder | Final inspection, test evidence, packaging, Incoterms rule, named place, handover point, and approved deviations | Shipment-release file and reorder configuration record |
 
 ## YouTricot Capability Disclosure
 
