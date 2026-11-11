@@ -58,6 +58,12 @@ Use matched swatches from the proposed yarn and structure. Keep one as the refer
 
 Keep the accepted swatch and finish instructions with the tech pack. Use them to compare the first bulk pieces.
 
+### Separate fibre data from finished-fabric acceptance
+
+Record the supplier's fibre diameter and staple-length data for the actual lot and ask how each value was measured. ISO 5162:2023 covers pure virgin dehaired cashmere. It excludes yarn, fabric and garments after spinning. For a finished swatch, ISO 12945-2:2020 provides a modified Martindale test method for pilling, fuzzing and matting. Agree the assessment stages and minimum grade for this garment in the buyer's specification.
+
+Standards : [ ISO 5162:2023 ](https://www.iso.org/standard/80952.html) · [ ISO 12945-2:2020 ](https://www.iso.org/standard/75375.html)
+
 ## 4. Specify What the Finished Swatch Must Show
 
 When auditing a **premium cashmere sweater manufacturer** for high-end capsule deployment, procurement managers should enforce the following technical criteria:
