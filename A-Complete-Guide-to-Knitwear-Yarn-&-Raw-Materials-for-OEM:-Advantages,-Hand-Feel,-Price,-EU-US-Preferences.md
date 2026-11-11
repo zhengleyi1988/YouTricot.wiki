@@ -71,6 +71,17 @@ In the global apparel supply chain, selecting the appropriate spinning structure
 
 ---
 
+### Compare supplier quotes on a common basis
+
+| Ask for | Why it matters |
+| --- | --- |
+| Composition, yarn count, ply and supplier reference | Establish which yarn each mill is actually quoting. |
+| Price per kilogram, currency, quote date and quantity | Compare prices under the same buying conditions. |
+| Stock or custom colour, minimum and availability | Check whether the quoted route fits the launch and repeat order. |
+| Finished swatch, weight and care results | Compare what the yarn does in the intended garment. |
+
+Use regional examples as prompts for the product brief. Confirm the intended market, customer and care expectations with the buyer before settling on a yarn.
+
 ## 2. Match Materials to the Customer and Product Brief
 
 ### 2.1 European Market Requirements
