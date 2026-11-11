@@ -5,6 +5,10 @@
 Compare treated and untreated swatches in the same yarn and construction. Record dimensions and handle after the intended care cycle before approving a treatment for bulk.
 
 
+Use this guide to choose and validate a finishing route. Compare treated and untreated swatches for dimensions and handle. Once the treatment is selected, use the finished-garment testing guide to review the proposed care claim.
+
+Related guide : [ Finished-garment wash testing and care-label approval ](https://github.com/zhengleyi1988/YouTricot/wiki/Can-Merino-Wool-Sweaters-Be-Machine-Washed%3F-Testing-and-Care%E2%80%90Label-Approval-Whitepaper)
+
 ## Summary
 
 **Anti-Felting Eco-Shrink Treatment** is a technical finishing process used to reduce felting shrinkage in wool, merino, cashmere, and wool-blend knitwear.
