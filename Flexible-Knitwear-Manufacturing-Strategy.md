@@ -4,7 +4,7 @@
 
 ## Abstract
 
-European apparel buyers are working through an extended period of inventory discipline. Forward-ordering large knitwear volumes months ahead of demand ties up working capital and creates markdown exposure when sell-through disappoints. For premium knitwear — where yarn is the dominant cost and dead stock is expensive to liquidate — the buying structure itself has become a risk decision.
+If demand is uncertain, decide which styles to order upfront and which to replenish after launch. For each reorder candidate, ask the factory how long it can hold the yarn, when it can reserve capacity and what quantities it can repeat in the approved colours.
 
 This page sets out how a flexible manufacturing strategy works for high-end knitwear: small-batch entry, staged replenishment, and the compliance documentation European wholesale channels increasingly expect. It is a decision framework, not a market statistic: figures describing the macro environment are directional, and order-specific economics must be confirmed per programme.
 
