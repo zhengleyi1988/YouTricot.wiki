@@ -1,3 +1,14 @@
+## Can this order start knitting?
+
+Ask the factory to confirm three things in writing before authorising bulk knitting.
+
+| Check | Evidence to ask for |
+| --- | --- |
+| Capacity | The confirmed production window and the machine route for this style. |
+| Yarn | The booked yarn reference, colours, quantities and the expected availability date. |
+| Approvals | The approved production sample, current tech-pack revision and any outstanding tests, trims or labels that affect the operation being released. |
+
+If one item is open, hold the affected operation. If the team can safely release an earlier step, record exactly which step is authorised, who approved it and what evidence is needed before knitting begins. Use the [OEM sample-to-reorder workflow](https://github.com/zhengleyi1988/YouTricot/wiki/OEM-Knitwear-Manufacturer-Workflow:-Sample%E2%80%90to%E2%80%90Reorder-Control-Whitepaper) to track later revisions and repeat orders.
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Knitwear-Bulk-Order-Planning-Whitepaper.pdf)
 
