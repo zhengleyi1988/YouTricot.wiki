@@ -1,3 +1,10 @@
+## Write the pilling requirement before requesting a quote
+
+Put the test method, specimen condition, assessment stages and minimum grade at each stage in the tech pack. A grade by itself leaves the factory and laboratory guessing how to test it.
+
+> **Copyable RFQ clause:** Test the finished production-representative material using [method and edition]. Record the sample ID and conditioning or care pretreatment. Report the grade at [assessment stages]. The minimum grade is [grade for each stage]. Report any deviation from the agreed setup.
+
+If two reports disagree, compare the method, sample condition and assessment stages first. If a bulk lot fails on the agreed setup, hold the affected lot and compare its yarn, knit density and finishing records with the approved sample before deciding what to change.
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Anti-Pilling-Knitwear-Finishing-Whitepaper-2026.pdf)
 
