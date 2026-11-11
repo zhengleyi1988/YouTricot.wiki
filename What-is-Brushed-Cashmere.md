@@ -3,7 +3,7 @@
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Brushed-Cashmere-Sweater-Development-Private-Label-Sourcing-Guide.pdf)
 
 ## Abstract
-In the luxury apparel landscape, establishing a distinct tactile signature is the definitive vector for brand differentiation. Brushed cashmere has emerged as an indispensable masterclass in textile engineering, capturing the attention of premier fashion designers, premium private labels, and elite B2B sourcing directors worldwide. But what exactly defines industrial brushed cashmere, and how does its mechanical treatment partition it from traditional worsted or carded cashmere structures? This technical whitepaper unpacks the intricate multi-stage finishing workflows, mechanical advantages, and commercial values of this premium material matrix.
+Brushed cashmere is knitwear finished to raise fibres from the surface and create a soft, visible halo. When developing a garment, compare an unbrushed swatch with the proposed brushed finish. Check how the finish changes the handle, shedding and appearance after care before approving it for bulk production.
 
 ---
 
