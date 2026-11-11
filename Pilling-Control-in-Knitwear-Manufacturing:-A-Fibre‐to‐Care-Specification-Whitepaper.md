@@ -24,6 +24,15 @@ If two reports disagree, compare the method, sample condition and assessment sta
 | **Format** | Specification framework — not a laboratory method and not a pass/fail standard |
 
 <a name="abstract"></a>
+## Find the right section for your decision
+
+| If you need to... | Start here |
+| --- | --- |
+| Write a test request | [Specify the pilling test](#6-specifying-the-pilling-test) and [set a pass grade](#8-setting-your-own-pass-grade). |
+| Compare lab reports | [Read grades across assessment stages](#7-reading-the-curve-not-the-point). Check that specimen condition and method match first. |
+| Investigate a failed bulk lot | [Diagnose the failure](#11-diagnosing-a-batch-that-fails) using the approved sample and its yarn, construction and finishing records. |
+| Send a complete RFQ | [Fill in the specification worksheet](#pilling-specification-worksheet). |
+
 ## Abstract
 
 Pilling is the single most common surface complaint in knitwear, and it is almost never caused by a single fault. It is the visible result of a chain of decisions — fibre staple, yarn twist, knit density, surface treatment, finishing, and consumer care — where a weakness at any link becomes visible on the garment.
