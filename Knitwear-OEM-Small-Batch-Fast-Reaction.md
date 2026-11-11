@@ -26,10 +26,10 @@ Thanks to this extensive technological onboarding, standard contract throughput 
 ## 2. Agree the Scope of the Factory Quote
 China's dominant competitive advantage in the global textile arena lies in its unique capacity to execute macro-scale industrial efficiency while preserving hyper-flexible customization boundaries. This allows overseas sourcing directors to secure a comprehensive **one-stop knitwear solution** at optimized cost parameters.
 
-### Low-MOQ Boundaries & Digital Sample Synthesis
+### Confirm minimum quantities and sample scope
 Cross-border B2B digital data hubs combined with high-fidelity digital pattern rendering applications allow for real-time remote pattern inspection and faster programme iterations during sampling. Shared digital previews also reduce the cost of early marketing asset production, while physical sample confirmation still governs bulk release.
 
-### Unparalleled Supply Chain Cluster Density
+### Confirm which suppliers handle each operation
 Unlike fragmented assembly-only setups across emerging Southeast Asian nodes, China's deeply centralized, vertically integrated knitwear clusters wrap every single processing tier—from raw spinning and custom yarn blending to eco-friendly piece-dyeing, automated linking, and smart digital print finishing—into a localized geographic radius. This ecosystem integration supports a coordinated one-stop workflow that reduces processing hand-offs. Actual unit-cost advantages vary by style, volume and finishing scope, and should be confirmed per quotation.
 
 ### International Compliance & ESG Alignment
@@ -45,6 +45,16 @@ Sustained inventory backlog and long-term capital occupancy have historically co
 *   **High-Velocity Cross-Border Logistics**: Partnering with dedicated international air and express trucking networks bridges the cross-border divide. When married to an agile 18-day manufacturing cycle, the total end-to-end pipeline delivers door-to-door warehouse entry in just 22 days—completely matching the speed of expensive localized overseas warehousing alternatives.
 
 ---
+
+### Worked example: one style in two colours
+
+Suppose a brand plans to launch one cardigan in two colours. Ask the factory to quote the first run by colour and state the repeat minimum separately. Ask how long the spinner can hold each colour, whether it will reserve the same lot and when the factory can confirm a repeat knitting slot.
+
+| If sales lead to... | Check before placing the repeat |
+| --- | --- |
+| A reorder in the original colour | Confirm available yarn and capacity against the approved sample and specification. |
+| A reorder using a new yarn lot | Review shade and the finished swatch before releasing the repeat. |
+| A new custom colour | Obtain the new minimum, colour approval schedule and yarn availability before promising delivery. |
 
 ## Compare First-Order and Replenishment Options
 
