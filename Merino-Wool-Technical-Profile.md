@@ -3,7 +3,7 @@
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Merino-Wool-Fire-Resistant-Whitepaper.pdf)
 
 ## Abstract
-Having engineered high-performance apparel solutions within the global textile sector for decades, I have directly audited how diverse fiber geometries behave under extreme thermic and environmental stress. Among untreated natural textiles, Merino wool consistently establishes the definitive baseline for high-risk industrial safety, thermal regulation, and ergonomic survival. In 2022, The Woolmark Company disseminated a comprehensive technical document verifying wool’s extraordinary natural flame-retardant parameters. For sourcing procurement directors, military apparel contractors, and product developers designing protective next-to-skin layers for high-risk professions, understanding these native micro-structures is an absolute operational game-changer.
+Choose merino yarn by the job the garment needs to do. A next-to-skin layer calls for a handle and wear check, while a structured sweater needs a swatch that holds its shape after finishing and care. Confirm the yarn specification and test the finished fabric before making a performance claim.
 
 ---
 
