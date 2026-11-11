@@ -25,21 +25,17 @@ Use the product specification matrix below to record the results. Assign a revie
 > **Source article:** [Kids Knitwear Manufacturer Guide: Safety, Sizing and Durability](https://youtricot.com/kids-knitwear-manufacturer-safety-sizing/)
 > **Status:** Product-development, safety, and approval framework for children's knitwear; not a substitute for lot-specific laboratory test reports, destination-market legal review, or commercial contract terms
 
-## Abstract
+## What to approve before bulk
 
-**Direct answer:** Children's knitwear is a product development program of its own, not a scaled-down adult sweater. A defensible kids build is specified, evidenced, and approved control by control: category first, then yarn composition, gauge, pattern structure, sizing and construction, followed by the safety, durability, and labeling gates that determine whether the garment may legally and safely be sold to a child. Every kids knitwear manufacturer build should therefore rest on its own development brief — never on a recycled adult sweater spec.
+Use a separate development brief for each children's garment category. Record the intended age range, destination market and use before specifying the yarn, gauge, stitch structure and fit. Carry those details through to the test plan, labels and approved production sample.
 
-This whitepaper covers the full development chain — category, yarn composition, gauge, pattern structure, sizing, and construction — and then the control layers that make a children's garment market-ready: fiber and chemical safety, trim and drawcord risk, pilling and wash durability, and destination-market labeling duty. Every specification is paired with the evidence to request and the decision that follows from it.
-
-The framework is written for buyers without an in-house technical team: small and mid-size wholesalers carrying several labels, independent designers building a first children's line, and creator-led private-label brands. Left unspecified, a factory builds to the cheapest reading, and the risk — and the returns — land on the brand.
-
-## Key Findings
-
-1. **Children's knitwear is its own product, not a small adult one.** Category, yarn, and gauge decisions drive cost, comfort, and safety far more than in adultwear, and must be briefed explicitly rather than produced by scaling a grown-up pattern down.
-2. **Yarn and gauge set everything downstream.** Fiber choice controls hand, washability, and pilling; gauge (7G to 12G, plus fine seamless) controls weight, drape, machine time, and which children's styles a construction suits.
-3. **Pattern and construction are safety decisions, not just aesthetics.** Intarsia is kinder than large jacquard next to a child's skin; floats, openwork, and cords must clear finger-trap and entanglement rules before they clear a style review.
-4. **Size to the EU/US children's chart, then add growth allowance to length and sleeve only.** Neck, cuff, and hem are fit-critical zones and must be held; knit sizing must account for stretch and recovery, and every figure is confirmed on a flat-measured fit sample.
-5. **Close out on evidence and a complete RFQ.** Fiber certificates matched to the delivered lot, cord-free construction, a wash-tested pre-production sample, and market-correct labeling are what turn a specification into a low-risk, wholesale-ready product.
+| Decision | Evidence to request |
+| --- | --- |
+| Yarn and gauge | A finished swatch that represents the proposed yarn and structure. Review handle, weight, pilling and wash performance against the brief. |
+| Stitch structure and trims | Inspect the finished sample for long floats, openwork, cords and accessible trims. Ask the responsible reviewer which requirements apply to the garment category, intended age range and market. |
+| Size and fit | Use the brand's size chart for the intended market. Verify finished dimensions, stretch and recovery on the fit sample. Agree any growth allowance in the fit specification. |
+| Care and labels | Record results for the proposed care route and confirm the destination-market labelling requirements before approving artwork. |
+| Bulk release | Check material records against the delivered lot and tie the approved sample, test plan and open decisions to the current RFQ or tech-pack revision. |
 
 ## Contents
 
