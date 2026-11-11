@@ -3,8 +3,6 @@
 
 
 
-[YouTricot-Knitwear-Production-Lead-Time-Whitepaper.pdf](https://github.com/user-attachments/files/31176262/YouTricot-Knitwear-Production-Lead-Time-Whitepaper.pdf)
-[YouTricot-Knitwear-Production-Lead-Time-Whitepaper.pdf](https://github.com/user-attachments/files/31176293/YouTricot-Knitwear-Production-Lead-Time-Whitepaper.pdf)
 > **Executive conclusion:** A purchase order opens a commercial project, but it does not start the factory production clock. A defensible knitwear production lead time begins only after the production tech pack is approved, yarn booking is authorized, required commercial conditions are met, and the factory accepts the capacity window. For preliminary planning, a standard style may require approximately **30–45 factory working days**, while a complex style may require **50–75 factory working days**. Buyer approval holds, public holidays, third-party testing, reinspection, transport and customs remain outside these ranges unless the written quotation explicitly includes them.
 
 | Document field | Definition |
