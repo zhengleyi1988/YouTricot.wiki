@@ -1,6 +1,6 @@
 # Cashmere Sweater Manufacturing Guide: Technical Craftsmanship & Luxury Sourcing (2026 Edition)
 
-Welcome to the definitive technical manual for luxury fashion procurement directors and independent designers. This guide outlines the industrial engineering, raw material specifications, and textile processing methodologies required to execute high-end cashmere collections. As a premier **Tactile luxury knitwear private label factory**, we specialize in transforming the world’s finest noble fibers into exceptional retail-ready garments.
+Before quoting a cashmere sweater, agree the yarn reference, finished garment weight and construction. Ask the factory to knit and finish a swatch in the proposed yarn, then compare the handle, stitch definition and measurements with your brief. Use the approved swatch to confirm the gauge and finishing route before ordering bulk yarn.
 
 ---
 
