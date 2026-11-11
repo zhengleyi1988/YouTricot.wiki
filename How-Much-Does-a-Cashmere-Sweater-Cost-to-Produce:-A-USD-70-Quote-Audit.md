@@ -55,6 +55,19 @@ So, how much does a cashmere sweater cost to produce? A quote only becomes judge
 | Quoted price | USD 70.00 FOB | The figure under audit |
 | Yarn to conversion split | Approximately 70% / 30% | Identifies this as a material-driven price |
 
+**Simplified cost breakdown — USD 70 FOB, 400-450 g heavy cable, 100% baby cashmere. Basis: the verified case quote and its 70/30 split. Conversion shares are modelled, not quoted.**
+
+| Cost block and line | Share of quote | Share of its own block | How it is measured |
+|---|---|---|---|
+| Yarn block — 100% baby cashmere, 480-500 g issued | 70.0% | 100% | Issued kilograms × yarn rate per kg |
+| Conversion block — five stages, one audit model | 30.0% | 100% | Machine minutes, operations, pieces per hour |
+| — Computer flat-knitting, cable panels | 12.0% | Modelled: 40% of the block | Machine minutes per panel × panel count |
+| — Fine hand-linking | 6.6% | Modelled: 22% of the block | Linking operations per garment |
+| — Mending and loop-finishing | 3.0% | Modelled: 10% of the block | Manual minutes at the station |
+| — Washing and final finishing | 3.6% | Modelled: 12% of the block | Batch time and passes per garment |
+| — QC, measurement and carton packing | 4.8% | Modelled: 16% of the block | Inspection size and packing operations |
+| **Total FOB** | **100%** | — | Before freight, duty and testing billed separately |
+
 **Basis and limits of the case.** The USD 70 FOB figure and the 70/30 yarn-to-conversion split are the verified working case for this specification. They are not a published price list and do not transfer to a different fibre, yarn count, gauge, colour route, garment weight or order quantity.
 
 **What the case does not establish.** It does not establish a market price for baby cashmere yarn, a general price level for cashmere sweaters, or a benchmark any other supplier must meet. The order quantity behind the USD 70 is not part of the supplied case, so the quantity analysis in Section 7 is presented as a mechanism rather than as a second price.
@@ -67,19 +80,6 @@ Read the full guide here : [ Why Are Cashmere Sweaters So Expensive? ](https://g
 
 A sweater manufacturing cost breakdown at this specification resolves into two blocks: a yarn block of about USD 49 and a conversion block of about USD 21. That is the shape of the FOB sweater price before freight and duty. Read as a cost model, the yarn side is one multiplication — issued grams per garment × yarn rate per kilogram — and it is the only line that scales almost linearly with garment weight. The conversion side is five sequential stages whose costs scale with machine time, handling operations and order quantity instead. That difference explains why a 50 g weight change moves the quote predictably while a stitch-structure change does not. If you are asking how much a custom sweater costs, the two-block split answers that before the total does.
 
-**Simplified cost breakdown — USD 70 FOB, 400-450 g heavy cable, 100% baby cashmere. Basis: the verified case quote and its 70/30 split. Conversion shares are modelled, not quoted.**
-
-| Cost block and line | Share of quote | Share of its own block | How it is measured |
-|---|---|---|---|
-| Yarn block — 100% baby cashmere, 480-500 g issued | 70.0% | 100% | Issued grams × yarn rate per kg |
-| Conversion block — five stages, one audit model | 30.0% | 100% | Machine minutes, operations, pieces per hour |
-| — Computer flat-knitting, cable panels | 12.0% | Modelled: 40% of the block | Machine minutes per panel × panel count |
-| — Fine hand-linking | 6.6% | Modelled: 22% of the block | Linking operations per garment |
-| — Mending and loop-finishing | 3.0% | Modelled: 10% of the block | Manual minutes at the station |
-| — Washing and final finishing | 3.6% | Modelled: 12% of the block | Batch time and passes per garment |
-| — QC, measurement and carton packing | 4.8% | Modelled: 16% of the block | Inspection size and packing operations |
-| **Total FOB** | **100%** | — | Before freight, duty and testing billed separately |
-
 **Why the conversion shares are labelled modelled.** The yarn block is fixed by the case split. The five internal shares are an allocation model for auditing a quote against this specification — not a quotation, and not the supplier's internal line items. Read them as directional and replace them with the supplier's own stage values before treating any share as verified.
 
 **Where the model breaks.** Higher gauge raises the knitting and linking share. A custom dye lot raises the yarn share. A hand-finished care route or an added test programme introduces a stage the model does not carry. Narrow quantities raise the amortised setup share, which Section 7 covers.
@@ -88,7 +88,7 @@ A sweater manufacturing cost breakdown at this specification resolves into two b
 
 ## 3. The Yarn Block: Cashmere Yarn Price Verification
 
-Yarn cost is one multiplication: issued grams per garment × yarn rate per kilogram. This is how to calculate sweater manufacturing cost from the material side, and it needs only two numbers. At the top of this specification a 450 g finished sweater uses 480-500 g of issued yarn, which is a knitting allowance of roughly 7-11%. A 400 g version of the same design draws proportionally less, about 428-444 g, which is why the yarn line has to be quoted per weight rather than per style. The yarn block is about 70% of the USD 70 quote, or approximately USD 49. Dividing one by the other gives an implied rate of approximately USD 98-102 per kilogram. That derived figure is the most useful number in the quote because it can be tested with no market data at all: ask for the issued grams and the yarn rate as separate values, then check whether they multiply back to the yarn line that was quoted. The cashmere yarn price question is settled there — by the document in front of you, not by a market average.
+Divide issued grams by 1,000, then multiply the issued kilograms per garment by the yarn price per kilogram. This is how to calculate sweater manufacturing cost from the material side, and it needs only two numbers. At the top of this specification a 450 g finished sweater uses 480-500 g of issued yarn, which is a knitting allowance of roughly 7-11%. A 400 g version of the same design draws proportionally less, about 428-444 g, which is why the yarn line has to be quoted per weight rather than per style. The yarn block is about 70% of the USD 70 quote, or approximately USD 49. Dividing one by the other gives an implied rate of approximately USD 98-102 per kilogram. That derived figure is the most useful number in the quote because it can be tested with no market data at all: ask for the issued grams and the yarn rate as separate values, then check whether they multiply back to the yarn line that was quoted. The cashmere yarn price question is settled there — by the document in front of you, not by a market average.
 
 Count comes into it because a named yarn range carries a fixed count and gauge. This baby cashmere is spun at 2/28 nm for 12 gauge, so a quote that silently changes the count is quoting a different yarn, knitted at a different machine speed, and the yarn rate will not be comparable.
 
