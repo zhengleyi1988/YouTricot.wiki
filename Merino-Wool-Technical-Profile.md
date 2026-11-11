@@ -17,6 +17,12 @@ Ignition temperature, limiting oxygen index and heat of combustion describe diff
 | Charring, melting or dripping | Observed behaviour under the stated exposure. Include the blend, finish and test conditions. |
 | Finished garment performance | Applicable requirement, construction tested, result and scope of the report. |
 
+### Published wool reference values
+
+The Woolmark Company reports an ignition range of 570–600 °C, an oxygen concentration of 25.2% for combustion and heat of combustion of 4.9 kcal/g for wool. The fact sheet gives these as general wool values. It does not identify the merino yarn, knit structure, finish or full test conditions for a particular garment. The same source discusses synthetic melting separately from ignition, so those temperatures should be kept in separate columns in any comparison.
+
+Source : [ Woolmark — Wool Is Resistant to Fire ](https://www.woolmark.com/globalassets/_06-new-woolmark/_industry/research/factsheets/gd2405-wool-is-fire-resistant.pdf)
+
 ## How to brief a protective-use development
 
 1. Identify the application, destination market and applicable product requirement with the buyer and qualified testing laboratory.
