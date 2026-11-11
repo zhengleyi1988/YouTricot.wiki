@@ -4,7 +4,7 @@
 
 ## Abstract
 
-Germany is Europe's largest knitwear import market, and German wholesale buyers typically run disciplined sampling programmes: a controlled first sample stage, written cost and deduction terms, and compliance evidence before the purchase order. For buyers building supply lines from China, the sampling stage is the cheapest place to learn whether a factory can hold a specification.
+Before paying a sample invoice, confirm which sample stage it covers, how many revisions are included and whether any fee will be credited against bulk production. Put the approval deadline, shipping charges and any testing costs in the same written quote.
 
 This guide explains what knitwear sampling actually costs and why, how to structure sampling terms, which compliance evidence German programmes require, and what to verify before bulk release. Cost figures in this page are planning ranges for orientation; every sample stage is quoted per project.
 
