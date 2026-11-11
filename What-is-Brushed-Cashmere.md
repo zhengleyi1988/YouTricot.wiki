@@ -46,6 +46,18 @@ The final manufacturing stage routes the lofted fabric through high-pressure ind
 
 ---
 
+### Compare the surface before and after care
+
+Use matched swatches from the proposed yarn and structure. Keep one as the reference and finish the other using the proposed brushing route. Record the finish and compare the following checks before approving it for the garment.
+
+| Check | What to record |
+| --- | --- |
+| Surface and hand feel | Photograph the swatches under the same lighting. Note surface depth, uneven areas and changes in drape. |
+| Shedding and pilling | Check likely contact areas and document the assessment method agreed with the buyer. |
+| After care | Use the proposed care route and record dimensional change, surface appearance and any loss of loft. |
+
+Keep the accepted swatch and finish instructions with the tech pack. Use them to compare the first bulk pieces.
+
 ## 4. Specify What the Finished Swatch Must Show
 
 When auditing a **premium cashmere sweater manufacturer** for high-end capsule deployment, procurement managers should enforce the following technical criteria:
