@@ -8,6 +8,12 @@ When bulk garments measure differently from the approved sample, identify and ho
 **Prepared:** November 1, 2026  
 **Audience:** Brand owners, technical designers, product developers, sourcing managers and quality teams
 
+## When to use this guide
+
+Start here when an approved style has a bulk dimensional problem. Identify the affected lots and compare the measurements and care conditions with the approved sample. If you are still choosing a finish for a new style, use the treatment guide to plan the comparison.
+
+Related guide : [ Anti-felting and shrink-control treatments ](https://github.com/zhengleyi1988/YouTricot/wiki/Anti%E2%80%90Felting-Eco%E2%80%90Shrink-Treatment-for-Wool-and-Cashmere-Knitwear)
+
 ## Abstract
 
 This white paper proposes a practical investigation and disposition framework for sweater shrinkage and shape change in bulk production. It connects the reported symptom to specimen identity, comparable measurement, production-route evidence, controlled trials and a documented decision on the affected stock.
