@@ -1,3 +1,14 @@
+## Start with one garment and its intended market
+
+Consider a button-front cardigan for a children's range. Before choosing the yarn, write down the intended age group, destination market and size range. Then give the factory three things it can act on: a measurement diagram, a trim drawing showing the button positions and attachment, and the proposed care instruction.
+
+| Before approving | Check on the sample |
+| --- | --- |
+| Fit and size range | Check the key finished measurements using the agreed points of measure. Review grading across the intended size range. |
+| Buttons and other trims | Confirm the age- and market-specific requirements and agree how the attachment will be verified on the finished garment. |
+| Care and durability | Use the proposed wash and dry route. Check dimensions, appearance, seam condition and trim security afterwards. |
+
+Use the product specification matrix below to record the results. Assign a reviewer for destination-market requirements before releasing labels or bulk production.
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Kids-Knitwear-Safety-Sizing-Whitepaper.pdf)
 
