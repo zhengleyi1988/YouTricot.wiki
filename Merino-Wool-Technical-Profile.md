@@ -1,5 +1,8 @@
 # Merino Wool Technical Profile
 
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Merino-Wool-Technical-Profile-Wiki-20261111.pdf)
+
+
 ## Select the yarn for the finished garment
 
 For a next-to-skin base layer, compare skin comfort and fit during wear. For a structured sweater, check recovery at the neckline, cuffs and hem, then measure again after the agreed care cycle. Record the exact yarn composition, construction, finish and sample identity so the results can be repeated.

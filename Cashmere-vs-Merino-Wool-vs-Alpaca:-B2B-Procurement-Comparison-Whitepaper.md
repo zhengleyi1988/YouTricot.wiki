@@ -1,3 +1,5 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Cashmere-vs-Merino-Wool-vs-Alpaca-Wiki-20261111.pdf)
+
 ## What to check first
 
 Compare cashmere, merino and alpaca through the same garment brief. Take both the finished swatch and the dated commercial offer into the selection decision.

@@ -1,5 +1,8 @@
 # Brushed Cashmere vs Wool–Cashmere–Silk Blend
 
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Brushed-Cashmere-vs-Wool-Cashmere-Silk-Blend-Wiki-20261111.pdf)
+
+
 ## What to check first
 
 Compare the two yarn routes on finished swatches. Approve the raised surface after checking hand feel, shedding, pilling and appearance after the intended care cycle.

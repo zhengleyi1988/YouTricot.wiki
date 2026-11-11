@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the complete whitepaper with the updated checklist ](pdf/Knitwear-Tech-Pack-Guide-Wiki-20261111.pdf)
+
 ## What to check first
 
 Use the tech pack to give the factory one current version of the finished measurements, construction and bill of materials. Identify any open approval before requesting a quote.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/Knitwear-Tech-Pack-Guide-Factory-Ready-Sweater-Production.pdf)
+> PDF edition : [ Download the original whitepaper (PDF) ](pdf/Knitwear-Tech-Pack-Guide-Factory-Ready-Sweater-Production.pdf)
 
 
 A factory-ready **knitwear tech pack** converts design intent into measurable production instructions. This guide explains how fashion brands should specify measurements, yarn, knitting gauge, construction details, labels, packaging and revision control before submitting a style to a sweater factory.
@@ -31,4 +33,4 @@ Use the [Knitwear Tech Pack and RFQ Checklist](https://github.com/zhengleyi1988/
 
 ## Download the Whitepaper
 
-[Download the complete PDF](https://github.com/user-attachments/files/29999757/Knitwear.Tech.Pack.Guide.for.Factory-Ready.Sweater.Production.YouTricot.pdf)
+[Download the original edition (PDF)](https://github.com/user-attachments/files/29999757/Knitwear.Tech.Pack.Guide.for.Factory-Ready.Sweater.Production.YouTricot.pdf)
