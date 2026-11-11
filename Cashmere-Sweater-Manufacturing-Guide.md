@@ -1,5 +1,8 @@
 # Cashmere Sweater Manufacturing Guide: Technical Craftsmanship & Luxury Sourcing (2026 Edition)
 
+> Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Cashmere-Sweater-Manufacturing-Guide-Wiki-20261111.pdf)
+
+
 ## What to check first
 
 Decide the finished weight, handle and construction before booking bulk yarn. Ask the factory to demonstrate those choices on a finished swatch and an identified fit sample.

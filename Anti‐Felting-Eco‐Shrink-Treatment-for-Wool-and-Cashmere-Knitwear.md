@@ -1,5 +1,8 @@
 # Anti-Felting Eco-Shrink Treatment for Wool and Cashmere Knitwear
 
+> Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Anti-Felting-Eco-Shrink-Treatment-for-Wool-and-Cashmere-Knitwear-Wiki-20261111.pdf)
+
+
 ## What to check first
 
 Compare treated and untreated swatches in the same yarn and construction. Record dimensions and handle after the intended care cycle before approving a treatment for bulk.

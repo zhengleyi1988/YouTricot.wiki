@@ -1,5 +1,8 @@
 # YouTricot Technical Whitepaper: Engineering the Feather Tassel Knit Dress (2026 Edition)
 
+> Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Youtricot-Technical-Whitepaper--Engineering-the-Feather-Tassel-Knit-Dress--2026-Edition-Wiki-20261111.pdf)
+
+
 ## What to check first
 
 Approve the feather attachment and knit construction together. Keep the measurements, attachment checks and care results with the sample used to release production.

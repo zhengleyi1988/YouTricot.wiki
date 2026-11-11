@@ -1,5 +1,8 @@
 # Sustainable Knitwear Manufacturing Guide: Materials, Processes and Verifiable Claims
 
+> Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Sustainable-Knitwear-Manufacturing-Guide-Wiki-20261111.pdf)
+
+
 ## What to check first
 
 For every environmental claim, identify the actual process or material and the documents that support it. Confirm the scope and lot coverage before approving customer-facing wording.

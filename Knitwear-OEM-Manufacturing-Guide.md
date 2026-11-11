@@ -1,5 +1,8 @@
 # Knitwear OEM Manufacturing Guide: The Production Route From Tech Pack to Shipment
 
+> Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Knitwear-OEM-Manufacturing-Guide-Wiki-20261111.pdf)
+
+
 ## What to check first
 
 Give the factory a controlled style brief and identify who can approve the conversion from design to production. Link the approved sample to that revision before release.

@@ -1,3 +1,5 @@
+> Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Dalang-Knitwear-Hub---Industry-History-and-Supply-Chain-Whitepaper-Wiki-20261111.pdf)
+
 ## What to check first
 
 Map the people who will handle the order in Dalang before committing to a route. Confirm who owns the yarn, knitting, finishing and handover records for your specific order.

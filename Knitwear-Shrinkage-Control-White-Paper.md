@@ -1,3 +1,5 @@
+> Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Knitwear-Shrinkage-Control-White-Paper-Wiki-20261111.pdf)
+
 ## What to check first
 
 When bulk garments measure differently from the approved sample, identify and hold the affected lot. Compare conditioning, measurement methods and production records before testing a correction.

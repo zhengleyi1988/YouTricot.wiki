@@ -1,3 +1,5 @@
+> Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Reliable-Low-MOQ-Sweater-Factory-Verification-Framework-Wiki-20261111.pdf)
+
 ## What to check first
 
 Ask which small-order capability the supplier can demonstrate on your construction. Keep the proof of capacity, yarn minimums and sample repeatability with the shortlist decision.

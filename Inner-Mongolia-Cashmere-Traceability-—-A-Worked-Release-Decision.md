@@ -1,3 +1,5 @@
+> Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Inner-Mongolia-Cashmere-Traceability---A-Worked-Release-Decision-Wiki-20261111.pdf)
+
 ## What to check first
 
 Hold the affected cartons until the fibre, yarn and garment identifiers can be reconciled. Use the worked case to see which document answers each part of that decision.
