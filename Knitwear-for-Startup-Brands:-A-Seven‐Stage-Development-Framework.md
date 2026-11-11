@@ -16,7 +16,7 @@ Before contacting factories, set a first range that your budget and team can sup
 | Primary topic | Knitwear for startup brands |
 | Document type | Technical white paper and implementation guide |
 
-## Key Takeaways
+## Before you commit to a first order
 
 1. **A first-time founder should define the customer, price position and product direction before contacting factories.** A supplier can evaluate yarn, construction and estimated cost only when the intended customer and retail price are clear. Define the target customer by age, income, lifestyle, use occasion and values. Then choose one price tier and one style direction. A focused brief helps prevent the first collection from becoming a mixture of unrelated products. It also gives the factory a clearer basis for recommending yarn, gauge, stitch structure and finishing methods.
 
@@ -26,13 +26,13 @@ Before contacting factories, set a first range that your budget and team can sup
 
 4. **Scaling should depend on measured sell-through, customer acquisition cost and gross margin rather than optimistic sales forecasts.** A controlled first order creates evidence about fit, quality, price perception and repeat demand. A sell-through rate above 60% may support progression when it is achieved within the planned selling window and without excessive discounting. A 30–60% result normally requires revision, while a result below 30% indicates that the product, positioning or channel may need to change. These thresholds are planning rules, not universal guarantees, and must be interpreted alongside returns, markdowns and customer feedback.
 
-## Core Conclusion
+### What the seven stages help you decide
 
 A founder can start a knitwear brand without previous industry experience, but should not begin with bulk production. The lower-risk sequence is to define a narrow market position, select a small product architecture, prepare factory-ready specifications, qualify suppliers, complete controlled sample rounds and launch a measurable small batch. Every stage should produce an approval record before the next financial commitment. This process does not eliminate commercial risk, but it makes assumptions visible and gives the founder evidence for deciding whether to proceed, revise or stop.
 
 Read the full guide here : [How to Start a Knitwear Brand With No Experience](https://youtricot.com/how-to-start-a-knitwear-brand-no-experience/)
 
-## Abstract
+### Who this framework is for
 
 This white paper presents a seven-stage development framework for founders entering the knitwear market without previous manufacturing experience. It connects brand positioning with product selection, factory sourcing, technical documentation, sampling, testing, small-batch launch analysis and controlled scaling. The framework is intended for startup brands using direct-to-consumer websites, Shopify stores, pop-up retail or similar demand-testing channels. Budgets and durations are planning ranges rather than quotations or guaranteed schedules. Actual requirements depend on yarn availability, garment construction, testing scope, destination market, freight, taxes and supplier capacity.
 
