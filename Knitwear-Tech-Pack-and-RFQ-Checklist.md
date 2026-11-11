@@ -1,3 +1,7 @@
+## What to check first
+
+Send the same specification and commercial inputs to every shortlisted factory. Ask each supplier to list assumptions and exclusions so the quotes can be compared.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Knitwear-Tech-Pack-RFQ-Checklist-Whitepaper.pdf)
 

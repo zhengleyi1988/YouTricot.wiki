@@ -1,3 +1,7 @@
+## What to check first
+
+For a low-volume luxury style, approve the yarn and finish on a representative sample. Check how the supplier will retain the same handle, shade and fit in bulk.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Low-MOQ-Luxury-Knitwear-100-Piece-Cashmere-Case-Study.pdf)
 

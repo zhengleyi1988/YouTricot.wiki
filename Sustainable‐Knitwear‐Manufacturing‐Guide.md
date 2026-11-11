@@ -1,5 +1,10 @@
 # Sustainable Knitwear Manufacturing Guide: Materials, Processes and Verifiable Claims
 
+## What to check first
+
+For every environmental claim, identify the actual process or material and the documents that support it. Confirm the scope and lot coverage before approving customer-facing wording.
+
+
 ## Abstract
 
 Sustainability in knitwear manufacturing is verifiable only at the level of specific materials, processes and documents. This guide maps where the real environmental decisions sit in a knitwear programme — fibre sourcing, knitting route, wet processing, packaging — and how each maps to evidence a buyer can check. It is written for sourcing directors, brand founders and compliance managers building programmes that must survive procurement and regulatory review.

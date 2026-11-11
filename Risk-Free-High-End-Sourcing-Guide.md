@@ -1,5 +1,10 @@
 # High-End Knitwear OEM Sourcing Guide for Small European Brands: Managing Sourcing Risk
 
+## What to check first
+
+Assess each sourcing risk against a document or a sample the supplier can provide. Resolve the gaps that could affect the order before approving bulk production.
+
+
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Sourcing-High-End-Knitwear-from-China-Whitepaper.pdf)
 
 ## Abstract

@@ -1,5 +1,10 @@
 # How to Safely Source High-Quality Cashmere in Bulk from Asia – A Strategic Guide for Polish Wholesalers
 
+## What to check first
+
+For a Polish wholesale order, decide which yarn, colour and shipment documents you need before comparing offers. Check those requirements again when the bulk lot is ready.
+
+
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Low-MOQ-Luxury-Cashmere-Sweater-Factory-Asia-Sourcing-Guide.pdf)
 
 ## Abstract

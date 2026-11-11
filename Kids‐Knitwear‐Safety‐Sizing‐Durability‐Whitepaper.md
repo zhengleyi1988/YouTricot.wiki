@@ -1,3 +1,7 @@
+## What to check first
+
+Use a specific garment and destination market to set the approval checks. Carry the intended age group, trims, measurements and care route into the sample record.
+
 ## Start with one garment and its intended market
 
 Consider a button-front cardigan for a children's range. Before choosing the yarn, write down the intended age group, destination market and size range. Then give the factory three things it can act on: a measurement diagram, a trim drawing showing the button positions and attachment, and the proposed care instruction.

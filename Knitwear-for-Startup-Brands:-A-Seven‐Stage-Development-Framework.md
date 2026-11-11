@@ -1,3 +1,7 @@
+## What to check first
+
+Before contacting factories, set a first range that your budget and team can support. Use the stages below to turn the customer, price and product brief into a controlled first order.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-How-to-Start-a-Knitwear-Brand-Whitepaper.pdf)
 
@@ -147,7 +151,9 @@ Proceed only when the team can answer all five questions:
 
 ## Stage 2: Build a Focused Product Architecture
 
-A beginner collection should concentrate demand instead of spreading the budget across too many style-and-color combinations. Start with two or three connected core styles, such as a crewneck, cardigan and beanie, but calculate MOQ exposure before approving the range. Use no more than two or three versatile colors and prioritize stock-yarn options when they meet the intended quality and price position. Stock yarn can reduce custom-dyeing dependencies, but it does not guarantee availability or a fixed lead time. Avoid intarsia, jacquard and other programming-intensive techniques in the first collection unless they are essential to the brand concept and the additional development risk has been budgeted.
+A beginner collection should concentrate demand instead of spreading the budget across too many style-and-color combinations. Start with two or three connected core styles, such as a crewneck, cardigan and beanie, but calculate MOQ exposure before approving the range.
+
+Use no more than two or three versatile colors and prioritize stock-yarn options when they meet the intended quality and price position. Stock yarn can reduce custom-dyeing dependencies, but it does not guarantee availability or a fixed lead time. Avoid intarsia, jacquard and other programming-intensive techniques in the first collection unless they are essential to the brand concept and the additional development risk has been budgeted.
 
 ### Beginner Product-Selection Matrix
 
@@ -316,7 +322,9 @@ Do not approve bulk production while critical sample comments remain open. The P
 
 ## Stage 5: Validate the Product Before Bulk Production
 
-Pre-production validation converts the approved design into a measurable manufacturing and market-compliance standard. Confirm the final bill of materials, yarn reference, measurements, tolerances, colors, labels, trims, packing method, testing requirements and inspection plan before material booking. Testing should be selected according to the fiber, construction, care method and destination market rather than copied from a generic checklist. The buyer remains responsible for verifying which legal and retailer requirements apply. A certificate or previous test report does not automatically prove that a new style, color or production lot complies with the same requirements.
+Pre-production validation converts the approved design into a measurable manufacturing and market-compliance standard. Confirm the final bill of materials, yarn reference, measurements, tolerances, colors, labels, trims, packing method, testing requirements and inspection plan before material booking. Testing should be selected according to the fiber, construction, care method and destination market rather than copied from a generic checklist.
+
+The buyer remains responsible for verifying which legal and retailer requirements apply. A certificate or previous test report does not automatically prove that a new style, color or production lot complies with the same requirements.
 
 ### Pre-Production Validation Checklist
 

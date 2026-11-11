@@ -1,3 +1,7 @@
+## What to check first
+
+Ask the supplier for evidence that matches your proposed cashmere style. Use the checks below to distinguish what you can verify before sampling from what needs a finished garment or bulk record.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Cashmere-Sweater-Manufacturer-DTC-Whitepaper.pdf)
 

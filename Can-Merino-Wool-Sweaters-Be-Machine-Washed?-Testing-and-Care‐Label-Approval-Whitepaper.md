@@ -1,3 +1,7 @@
+## What to check first
+
+Approve machine washing only after the finished garment has passed the agreed wash and dry route. Keep the test result, sample identity and approved care wording together.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Merino-Wool-Machine-Wash-Testing-Whitepaper.pdf)
 

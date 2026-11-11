@@ -1,5 +1,10 @@
 # Knitwear EXW, FOB and CIF Landed-Cost Whitepaper
 
+## What to check first
+
+Compare EXW, FOB and CIF quotations at the same delivery point. List costs the buyer pays separately and divide the comparable total by the expected sellable units.
+
+
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-EXW-FOB-CIF-Landed-Cost-Whitepaper.pdf)
 
 ## A Technical Framework for Comparing Factory Quotations

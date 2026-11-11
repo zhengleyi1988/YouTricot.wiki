@@ -1,3 +1,7 @@
+## What to check first
+
+Choose the route by asking who supplies the specification, who develops the sample and who can reuse the finished files. Record those responsibilities before work starts.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-OEM-vs-ODM-Knitwear-Buyer-Decision-Whitepaper.pdf)
 

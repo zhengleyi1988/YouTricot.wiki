@@ -1,3 +1,7 @@
+## What to check first
+
+Use the tech pack to give the factory one current version of the finished measurements, construction and bill of materials. Identify any open approval before requesting a quote.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Knitwear-Tech-Pack-Guide-Factory-Ready-Sweater-Production.pdf)
 

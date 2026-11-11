@@ -1,3 +1,7 @@
+## What to check first
+
+Compare cashmere, merino and alpaca through the same garment brief. Take both the finished swatch and the dated commercial offer into the selection decision.
+
 ## Executive Summary
 
 Compare cashmere, merino wool and alpaca using a finished swatch and a dated quote for the same garment brief. Cashmere is a candidate when a soft handle is central to the product. Merino is a candidate when the collection needs a broad range of yarn and care options. Alpaca is a candidate when the collection calls for loft, drape or a distinct surface. The yarn and finished construction determine how well each option meets the brief.

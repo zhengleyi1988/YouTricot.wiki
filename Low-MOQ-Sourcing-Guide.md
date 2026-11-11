@@ -1,5 +1,10 @@
 # Low MOQ Knitwear Manufacturer: 2026 Guide for Premium Brands
 
+## What to check first
+
+Separate the garment minimum by style and colour from the yarn minimum. Ask what changes if the first order uses stock colours or if the buyer needs a repeat.
+
+
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Low-MOQ-Knitwear-Manufacturer-2026-Guide.pdf)
 
 ## Abstract

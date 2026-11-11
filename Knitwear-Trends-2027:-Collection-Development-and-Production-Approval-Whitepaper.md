@@ -1,3 +1,7 @@
+## What to check first
+
+Plan backwards from the date stock needs to be sale-ready. Record the sample, test and material decisions that have to close before releasing the seasonal order.
+
 > A practical reference for fashion-brand founders, knitwear designers, product developers and sourcing teams converting seasonal ideas into approved garments and sales-ready stock.
 
 | Document field | Detail |

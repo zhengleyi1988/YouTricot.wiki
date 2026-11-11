@@ -1,3 +1,7 @@
+## What to check first
+
+Use the ten checks to identify what still prevents a purchase order, payment or bulk release. Ask the supplier for the missing evidence and assign a date to the decision.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-What-To-Ask-A-Sweater-Factory-Before-Ordering-Whitepaper.pdf)
 

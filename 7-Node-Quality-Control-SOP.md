@@ -1,5 +1,10 @@
 # Quality Control SOP: From Fiber to Garment — YouTricot's 7-Node Framework
 
+## What to check first
+
+At each quality checkpoint, identify the lot, record the result and assign responsibility for releasing it. Use the seven-node table to decide where a missing record should stop the order.
+
+
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Knitwear-Quality-Control-SOP.pdf)
 
 ## Abstract

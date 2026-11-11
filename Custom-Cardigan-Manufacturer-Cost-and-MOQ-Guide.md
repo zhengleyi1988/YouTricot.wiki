@@ -1,3 +1,7 @@
+## What to check first
+
+Quote the cardigan as a defined construction. Put the placket, buttons, stitch structure and size range in the same brief so each supplier prices the same garment.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Custom-Cardigan-Cost-MOQ-Whitepaper.pdf)
 

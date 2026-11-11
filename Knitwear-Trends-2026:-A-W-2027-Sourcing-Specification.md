@@ -1,3 +1,7 @@
+## What to check first
+
+Turn each relevant seasonal signal into a swatch brief that specifies yarn, texture, colour and construction. Check the resulting swatch against the collection and sourcing timetable.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Knitwear-Trends-2026-AW2027-Sourcing-Whitepaper.pdf)
 

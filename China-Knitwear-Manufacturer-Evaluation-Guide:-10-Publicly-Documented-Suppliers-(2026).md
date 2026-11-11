@@ -1,3 +1,7 @@
+## What to check first
+
+Treat the supplier profiles as leads for a shortlist. Send the same RFQ to each candidate and verify the legal entity, production route and available capacity for your order.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-China-Knitwear-Manufacturer-Selection-2026.pdf)
 

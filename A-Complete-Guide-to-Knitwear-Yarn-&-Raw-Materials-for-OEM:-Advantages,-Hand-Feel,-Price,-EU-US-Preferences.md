@@ -1,5 +1,10 @@
 # A Complete Guide to Knitwear Yarn & Raw Materials for OEM: Advantages, Hand Feel, Price, EU/US Preferences
 
+## What to check first
+
+Ask each spinner to quote the same composition, count, ply, colour route and quantity. Compare the finished swatches before using the yarn prices to choose a garment route.
+
+
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Premium-Yarn-Sourcing-Knitwear-OEM-Material-Selection-Guide.pdf)
 
 ## Abstract
@@ -7,7 +12,7 @@ In the global apparel supply chain, selecting the appropriate spinning structure
 
 ---
 
-## 1. Mainstream Knitting Yarns (Price from High to Low) & Technical Footprints
+## 1. Compare Fibre and Yarn Specifications
 
 ### 1.1 Pure Cashmere Yarn (Top Grade Tier)
 *   **Hand Feel Evaluation**: Cloud-soft, frictionless tactile movement, ultra-lightweight, with a signature natural matte light refraction. It is the definitive option for high-end close-fitting collections.
@@ -66,7 +71,7 @@ In the global apparel supply chain, selecting the appropriate spinning structure
 
 ---
 
-## 2. Raw Material Preferences in Major European & American Markets
+## 2. Match Materials to the Customer and Product Brief
 
 ### 2.1 European Market Requirements
 *   **Germany & France**: Extreme preference for **traceable premium knitwear manufacturer EU market** certifications. Sourcing is heavily locked into Super Fine Merino, GRS Recycled yarns, and Organic Cotton, with mandatory requirements for strict OEKO-TEX, ESG, and zero-AZO chemical parameters.
@@ -80,7 +85,7 @@ In the global apparel supply chain, selecting the appropriate spinning structure
 
 ---
 
-## 3. Cost-Performance Optimizations & Production Sales Matrix
+## 3. Balance Cost and Garment Performance
 
 ### 3.1 Top Cost-Performance Blends
 *   **Merino Wool Blends**: Balances premium micron softness with commercial pricing tiers and certified RWS/OEKO-TEX traceability.
@@ -95,7 +100,7 @@ In the global apparel supply chain, selecting the appropriate spinning structure
 
 ---
 
-## 4. Operational Core Value of Knitwear Yarn OEM Integration
+## 4. Confirm the Yarn Specification Before Bulk
 
 To transition a design concept seamlessly into a scalable commercial asset, the production infrastructure must execute precise technical workflows:
 
@@ -105,7 +110,7 @@ To transition a design concept seamlessly into a scalable commercial asset, the 
 
 ---
 
-## Conclusion & Engineering Portal
+## Yarn Approval and Further Reading
 
 Selecting the correct yarn configuration is the singular most critical vector for defining global retail margins. While pure cashmere preserves luxury market authority, custom engineered blended yarns provide the foundational stability required for scalable mass distribution. 
 

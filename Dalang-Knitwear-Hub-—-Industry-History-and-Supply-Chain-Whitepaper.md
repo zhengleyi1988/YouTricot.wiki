@@ -1,3 +1,7 @@
+## What to check first
+
+Map the people who will handle the order in Dalang before committing to a route. Confirm who owns the yarn, knitting, finishing and handover records for your specific order.
+
 **A historical and operational reference for international knitwear buyers**  
 Version 1.1 · Research cut-off: 22 October 2026 · Publisher: YouTricot
 

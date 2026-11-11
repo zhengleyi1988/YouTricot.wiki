@@ -1,5 +1,10 @@
 # Brand Protection and 2026 Compliance: Building a Verifiable Knitwear Supply Chain
 
+## What to check first
+
+Start with the claim the buyer needs to substantiate. Identify which supplier record supports it, who checks the record and which lot the record covers.
+
+
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-EU-Knitwear-Supplier-Compliance-Whitepaper-2026.pdf)
 
 ## Abstract

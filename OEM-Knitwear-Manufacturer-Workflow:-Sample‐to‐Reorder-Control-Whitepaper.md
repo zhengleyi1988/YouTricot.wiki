@@ -1,3 +1,7 @@
+## What to check first
+
+Link each approval to the sample and revision the factory will use. Reopen affected approvals when the yarn, construction or finish changes, including on a repeat order.
+
 ## Keep the approved sample and production files together
 
 When you approve an OEM knitwear sample, record the sample ID, tech-pack revision, yarn and colour references, and any exception you accepted. Use that record when the factory proposes a change and again when you place a reorder. If a replacement yarn changes the handle or measurements, identify which approvals need to be repeated before accepting it.

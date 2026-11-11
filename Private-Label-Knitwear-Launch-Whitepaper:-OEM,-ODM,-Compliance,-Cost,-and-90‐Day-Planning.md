@@ -1,3 +1,7 @@
+## What to check first
+
+Choose the development route before fixing the launch budget and timetable. Link the sample and labelling approvals to the dates that must hold for the first delivery.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Private-Label-Knitwear-OEM-ODM-Launch-Guide.pdf)
 

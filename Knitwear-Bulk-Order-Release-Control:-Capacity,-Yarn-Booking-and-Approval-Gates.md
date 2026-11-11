@@ -1,3 +1,7 @@
+## What to check first
+
+Before authorising bulk knitting, confirm the production slot, yarn booking and approval status in writing. If a gate is open, record which operation is on hold.
+
 ## Can this order start knitting?
 
 Ask the factory to confirm three things in writing before authorising bulk knitting.

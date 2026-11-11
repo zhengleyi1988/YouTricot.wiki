@@ -1,5 +1,10 @@
 # Anti-Felting Eco-Shrink Treatment for Wool and Cashmere Knitwear
 
+## What to check first
+
+Compare treated and untreated swatches in the same yarn and construction. Record dimensions and handle after the intended care cycle before approving a treatment for bulk.
+
+
 ## Summary
 
 **Anti-Felting Eco-Shrink Treatment** is a technical finishing process used to reduce felting shrinkage in wool, merino, cashmere, and wool-blend knitwear.

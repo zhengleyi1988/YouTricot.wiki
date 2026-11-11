@@ -1,3 +1,7 @@
+## What to check first
+
+Start with the difference between a yarn price and the cost of a finished sweater. Compare consumption, construction and finishing alongside the quoted price per kilogram.
+
 > **Document type:** GitHub Wiki technical whitepaper  
 > **Primary audience:** Knitwear product developers, designers, sourcing managers, quality managers, importers, and private-label brands evaluating cashmere sweater programmes  
 > **Maintainer:** YouTricot  

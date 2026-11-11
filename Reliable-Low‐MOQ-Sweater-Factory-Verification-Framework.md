@@ -1,3 +1,7 @@
+## What to check first
+
+Ask which small-order capability the supplier can demonstrate on your construction. Keep the proof of capacity, yarn minimums and sample repeatability with the shortlist decision.
+
 > Technical white paper for fashion founders, sourcing managers, product developers, importers, and private-label knitwear teams.
 
 ---

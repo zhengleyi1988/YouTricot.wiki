@@ -1,3 +1,7 @@
+## What to check first
+
+Start with the assumptions behind the USD 19 example. Keep order quantity, colour split and material consumption visible when applying the cost model to a different style.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Wool-Sweater-Manufacturing-Cost-Whitepaper.pdf)
 

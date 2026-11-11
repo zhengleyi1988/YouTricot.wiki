@@ -1,5 +1,10 @@
 # Sampling Costs for Chinese Custom Knitwear | Technical Procurement Guide for German Wholesalers
 
+## What to check first
+
+Before paying for sampling, agree which stage the invoice covers and what triggers a further charge. Tie revisions and any bulk-order credit to the written quote.
+
+
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Custom-Sweater-Sample-Cost-Whitepaper.pdf)
 
 ## Abstract

@@ -1,3 +1,7 @@
+## What to check first
+
+Use the workflow to identify the next approval and who owns it. Match each approval to the design, yarn or sample revision the factory will actually use.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Custom-Knitwear-Manufacturer-Case-Study-Sampling-to-UK-Launch.pdf)
 

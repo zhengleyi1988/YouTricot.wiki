@@ -1,5 +1,10 @@
 # Stoll Machine Infrastructure and Seamless Knitting: YouTricot's Installed Flat-Knitting Base
 
+## What to check first
+
+Confirm machine model, gauge and available capacity for the proposed construction. Use a swatch to establish compatibility before building the schedule around a particular machine route.
+
+
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/HighEnd-Knitwear-OEM-STOLL-Upgrade-Whitepaper-2026.pdf)
 
 ## Executive Summary

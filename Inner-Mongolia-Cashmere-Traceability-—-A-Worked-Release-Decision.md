@@ -1,3 +1,7 @@
+## What to check first
+
+Hold the affected cartons until the fibre, yarn and garment identifiers can be reconciled. Use the worked case to see which document answers each part of that decision.
+
 
 
 A brand has 58 charcoal cashmere sweaters packed and two more awaiting inspection. The lab report shows that the tested sweater is 100% cashmere. The spinner has supplied an Inner Mongolia origin declaration. The buyer’s problem is that the declaration names a fibre lot, while the garment factory used a replacement yarn with a different batch number. Nothing in the file shows that the declared fibre went into that yarn.

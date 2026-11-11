@@ -1,5 +1,10 @@
 # Flexible Knitwear Manufacturing Strategy: Managing Inventory Risk in the Destocking Era
 
+## What to check first
+
+Before splitting a buy into first delivery and replenishment, ask how long the mill can hold yarn and when the factory can make repeat capacity available. Keep those dates in the range plan.
+
+
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Reduce-Knitwear-Inventory-Risk-2026-EU-Wholesaler-Guide.pdf)
 
 ## Abstract

@@ -1,5 +1,10 @@
 # What is Brushed Cashmere? Process, Benefits & Why It’s Worth Investing In
 
+## What to check first
+
+Review the brushed surface after finishing and after care. Record the yarn, brushing route and sample ID so the approved appearance can be compared with bulk.
+
+
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Brushed-Cashmere-Sweater-Development-Private-Label-Sourcing-Guide.pdf)
 
 ## Abstract
@@ -7,14 +12,14 @@ Brushed cashmere is knitwear finished to raise fibres from the surface and creat
 
 ---
 
-## 1. Defining Brushed Cashmere: Craftsmanship vs. Fiber Classification
+## 1. What Brushing Changes
 It is structurally critical for product developers to recognize that brushed cashmere is not an independent sub-species of caprine fiber. Instead, it represents an advanced post-knitting texturizing methodology applied exclusively to elite-tier raw materials—typically 100% pure cashmere or premium noble fiber blends utilizing raw selections measuring between 14μm to 16μm in micron diameter. 
 
 Unlike conventional carded cashmere which preserves a uniform, smooth, and compact exterior finish, brushed cashmere undergoes specialized mechanical abrasion. This calibrated process gently lofts the outermost fiber tips away from the core yarn bundle. The result is an ultra-fluffy, cloud-soft, and visually volumetric surface pile that redefines luxury knitwear aesthetics while maximizing thermal cell retention.
 
 ---
 
-## 2. The Micro-Engineering Production Process
+## 2. Develop and Record the Brushing Route
 A controlled brushed finish depends on specialized machinery, disciplined chemical conditioning and quality checks that protect the tensile integrity of fine luxury yarn. The texturizing workflow divides into five engineering stages:
 
 ### 2.1 Strategic Fiber Selection
@@ -34,14 +39,14 @@ The final manufacturing stage routes the lofted fabric through high-pressure ind
 
 ---
 
-## 3. The Performance Edge of Lofted Luxury Knitwear
+## 3. Check Handle, Surface and Wear
 *   **Frictionless Dermal Comfort**: The meticulous lifting of fiber tips eliminates any remaining coarse fiber pricket resistance, resulting in an ultra-fluid drape that is entirely hypoallergenic against ultra-sensitive skin.
 *   **Amplified Thermal Insulation Without Weight**: By creating an expanded, high-density boundary layer of trapped air cells, brushed texturizing increases natural cold insulation by 50% to 100% compared to unbrushed equivalents of the exact same fabric weight, remaining exceptionally breathable.
 *   **Diffuse Matte Aesthetics**: The elevated pile alters light refraction across the sweater exterior, casting a rich, velvet-like matte gradient that infuses contemporary women’s and men’s collections with undeniable visual luxury.
 
 ---
 
-## 4. B2B Sourcing Parameters & Technical Quality Indicators
+## 4. Specify What the Finished Swatch Must Show
 
 When auditing a **premium cashmere sweater manufacturer** for high-end capsule deployment, procurement managers should enforce the following technical criteria:
 
@@ -69,7 +74,7 @@ Design houses can submit sketches or tech packs and receive physical prototypes 
 
 ---
 
-## Knowledge Space & Engineering Portal
+## Related Technical Guides
 
 To study the verified regulatory frameworks governing global material safety, trace toxicity allocations, and review international sustainability protocols, access the official [ OEKO-TEX® Standards Portal ](https://www.oeko-tex.com) .
 

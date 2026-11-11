@@ -1,3 +1,7 @@
+## What to check first
+
+Test the desired mohair surface on a finished swatch. Compare shedding, skin comfort and dimensional change before approving the blend and brushing route.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Mohair-Sweaters-Europe-Blend-Ratios-Gauges-OEM-Guide.pdf)
 

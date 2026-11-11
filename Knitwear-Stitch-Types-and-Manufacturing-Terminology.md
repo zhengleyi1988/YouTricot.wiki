@@ -1,3 +1,7 @@
+## What to check first
+
+Use the vocabulary to translate a design decision into a factory instruction. Name the yarn, stitch, shaping and finishing route in terms both teams can verify on a swatch.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Knitwear-Stitch-Types-Gauge-Jacquard-Quality-Control-Guide.pdf)
 

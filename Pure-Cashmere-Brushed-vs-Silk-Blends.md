@@ -1,5 +1,10 @@
 # Brushed Cashmere vs Wool–Cashmere–Silk Blend
 
+## What to check first
+
+Compare the two yarn routes on finished swatches. Approve the raised surface after checking hand feel, shedding, pilling and appearance after the intended care cycle.
+
+
 ## Which yarn should you sample first?
 
 Sample brushed pure cashmere if the garment's main selling point is the soft, raised surface and your cost target can accommodate the quoted yarn and finishing. Sample a wool–cashmere–silk blend if you want to explore a different balance of body, drape, sheen and cost. Compare finished swatches before deciding. The blend ratio alone tells you little about how the surface will wear.

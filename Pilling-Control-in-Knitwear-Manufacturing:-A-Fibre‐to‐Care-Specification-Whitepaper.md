@@ -1,3 +1,7 @@
+## What to check first
+
+Put the agreed pilling test setup and minimum grade in the specification before issuing the RFQ. Use the same record to compare the report and decide whether a failed lot can be released.
+
 ## Write the pilling requirement before requesting a quote
 
 Put the test method, specimen condition, assessment stages and minimum grade at each stage in the tech pack. A grade by itself leaves the factory and laboratory guessing how to test it.

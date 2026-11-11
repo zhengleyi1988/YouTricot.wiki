@@ -1,3 +1,7 @@
+## What to check first
+
+Set out what the factory will develop, which design files it will deliver and who can approve changes. Agree those points before the first ODM sample.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Knitwear-ODM-Whitepaper.pdf)
 

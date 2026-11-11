@@ -1,3 +1,7 @@
+## What to check first
+
+Agree what starts the production clock and which delivery milestone it ends at. Use those dates to compare factory schedules and identify buyer approvals that can move the critical path.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Knitwear-Production-Lead-Time-Whitepaper.pdf)
 

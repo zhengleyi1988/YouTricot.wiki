@@ -1,3 +1,7 @@
+## What to check first
+
+Open the quotation by separating yarn consumption, conversion and order-level charges. Apply the worked calculation to the stated style and quantity before comparing the result with another quote.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Cashmere-Sweater-Cost-Breakdown-Whitepaper.pdf)
 
@@ -272,7 +276,9 @@ Read the full guide here : [ Knitwear EXW / FOB / CIF / Landed Cost Whitepaper ]
 
 ## 10. Connecting With a Factory: Tech Pack and Process
 
-Most quote problems start before the first email, because the buyer asks for a price without the information a factory needs to build one. Knowing how to get the best knitwear quotes starts from that fact: a factory can price a garment only from a complete specification — yarn, gauge, stitch structure, measurements, trims, finishing, packing and quantity. When any of those is missing, the factory either pads the price to cover the unknown or returns a range that will change later. The practical way to connect with a factory is to send a complete tech pack, ask for a two-block estimate rather than a single number, freeze the fields that carry the most cost, and sample against the frozen specification.
+Most quote problems start before the first email, because the buyer asks for a price without the information a factory needs to build one. Knowing how to get the best knitwear quotes starts from that fact: a factory can price a garment only from a complete specification — yarn, gauge, stitch structure, measurements, trims, finishing, packing and quantity.
+
+When any of those is missing, the factory either pads the price to cover the unknown or returns a range that will change later. The practical way to connect with a factory is to send a complete tech pack, ask for a two-block estimate rather than a single number, freeze the fields that carry the most cost, and sample against the frozen specification.
 
 **The minimum tech-pack fields a knitwear factory needs — and what degrades in the quote when each one is missing**
 

@@ -1,3 +1,7 @@
+## What to check first
+
+When bulk garments measure differently from the approved sample, identify and hold the affected lot. Compare conditioning, measurement methods and production records before testing a correction.
+
 **Document type:** Technical white paper  
 **Author:** Frank, Founder of YouTricot  
 **Version:** 1.1  

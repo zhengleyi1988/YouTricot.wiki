@@ -1,3 +1,7 @@
+## What to check first
+
+Start a factory review with evidence that applies to your style and order size. Use the full checklist to follow up on unverified processes, responsibilities or records.
+
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Knitwear-Factory-Evaluation-Criteria-64-Point-Checklist.pdf)
 
