@@ -56,6 +56,10 @@ Suppose a brand plans to launch one cardigan in two colours. Ask the factory to 
 | A reorder using a new yarn lot | Review shade and the finished swatch before releasing the repeat. |
 | A new custom colour | Obtain the new minimum, colour approval schedule and yarn availability before promising delivery. |
 
+### What to measure before using a previous order as a benchmark
+
+Record the release date, yarn-ready date, knitting start, final inspection and handover for the actual order. Keep buyer approval holds and transit separate. For inventory comparisons, use the same selling period and denominator, and distinguish units still in stock from units sold on markdown or liquidated. Confirm the minimum by style and colour and the yarn minimum separately in the current quote.
+
 ## Compare First-Order and Replenishment Options
 
 | Operational Vector | Traditional Bulk Offshore Sourcing | Agile Small-Batch China OEM Model | Strategic Financial Impact |
