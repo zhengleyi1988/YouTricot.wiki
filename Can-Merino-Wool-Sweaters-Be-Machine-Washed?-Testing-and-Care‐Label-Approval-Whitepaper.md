@@ -14,6 +14,12 @@ Approve machine washing only after the finished garment has passed the agreed wa
 > **Source article:** [Can Merino Wool Sweaters Be Machine Washed?](https://youtricot.com/can-merino-wool-sweaters-be-machine-washed/)  
 > **Status:** Technical decision framework; not a substitute for a laboratory method, destination-market legal review, or product-specific approval
 
+## When to use this guide
+
+Use this guide before approving a machine-wash instruction. Match the test to the finished garment and the proposed wash and dry cycle. If production garments already differ from the approved sample, use the investigation guide to identify the affected lot and decide what to hold.
+
+Related guide : [ Knitwear shrinkage control ](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Shrinkage-Control-White-Paper)
+
 ## Abstract
 
 A merino wool sweater may carry a machine-wash instruction only when reliable evidence supports the finished garment and the complete care route stated to the consumer. Merino fibre content, softness, knitting gauge, yarn price, or a supplier's use of the term *superwash* does not independently establish garment washability.
