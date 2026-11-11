@@ -47,6 +47,21 @@ This document is intended for fashion brands, sourcing teams, private label knit
 
 ---
 
+## Reproduce the calculation
+
+| Input | Where to find it |
+| --- | --- |
+| Finished weight and yarn specification | Case Definition |
+| Production allowance, order quantities and exchange rate | Costing Assumptions |
+| Costed yarn weight and yarn price | Yarn Consumption and Cost |
+| Knitting, linking, washing, finishing and other costs | Complete Manufacturing Cost Breakdown |
+
+1. Convert finished weight to kilograms and apply the production allowance.
+2. Multiply the costed yarn weight per garment by the yarn price per kilogram.
+3. Add conversion and other costs on the same per-garment basis.
+4. Convert the selling price to the same currency. Subtract production cost for gross profit, then divide by selling price for gross margin.
+5. Recalculate with the new order’s weight, colour split and exchange rate before comparing margins.
+
 ## 1. Purpose and Scope
 
 Sweater quotations are often reduced to one number: the unit price.
