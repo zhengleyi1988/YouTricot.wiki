@@ -34,6 +34,15 @@ To maintain complete commercial alignment, our developmental fee structure is or
 
 ---
 
+### Compare what is included in the quote
+
+| Work | Confirm in writing |
+| --- | --- |
+| Design and technical development | Which drawings or files each team supplies and who approves changes. |
+| Sampling | Which sample stage is included, the revision allowance, and how the symbolic sampling fee is deducted from the later bulk order. |
+| Production and quality checks | Which yarn, construction and approved sample the quote uses, plus the testing and inspection scope. |
+| Labels and packing | Who supplies the artwork, approves placement and pays for special packing. |
+
 ## 3. Approve Stitch and Texture on a Swatch
 
 To separate a luxury private label line from standard mass-market apparel, brands must offer complex textural depth and precise graphic placement. Our plant features specialized computerized flat knitting platforms managed by senior technical programmers.
