@@ -24,6 +24,12 @@ Turn each relevant seasonal signal into a swatch brief that specifies yarn, text
 
 Read the original article here : [ Knitwear Trends 2026 Sourcing Guide ](https://youtricot.com/knitwear-trends-2026-sourcing-guide/)
 
+## When to use this guide
+
+Use this guide to turn trend signals into a swatch brief: yarn, stitch structure, colour and finish. Once the swatches and range direction are agreed, use the companion guide to plan style approvals, production and replenishment.
+
+Related guide : [ 2027 collection development and production approval ](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Trends-2027:-Collection-Development-and-Production-Approval-Whitepaper)
+
 ## Executive Decision
 
 A knitwear trend becomes commercially useful only after the buyer translates it into five controlled fields:
