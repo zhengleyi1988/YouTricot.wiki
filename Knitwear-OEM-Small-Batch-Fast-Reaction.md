@@ -1,11 +1,14 @@
 # Knitwear OEM Small-Batch Fast Response: The Optimal Choice & Future Trend for EU & US Businesses Sourcing from China
 
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Knitwear-OEM-Small-Batch-Fast-Reaction-Wiki-20261111.pdf)
+
+
 ## What to check first
 
 Plan the first batch by style and colour. Before treating a reorder as available, confirm the yarn reservation, repeat quantity and factory slot for the approved construction.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/Small-Batch-Knitwear-Production-China-OEM-Sourcing-Guide.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/Small-Batch-Knitwear-Production-China-OEM-Sourcing-Guide.pdf)
 
 ## Abstract
 Start with the quantities you can commit to by style and colour. Ask the factory which yarns are available from stock, what minimums apply to custom dyeing and what must be reserved for a repeat order. Use those answers to decide how much to buy for the first run and what you can replenish after launch.

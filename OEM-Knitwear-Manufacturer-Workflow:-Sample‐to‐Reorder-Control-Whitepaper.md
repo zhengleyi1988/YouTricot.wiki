@@ -1,3 +1,5 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/OEM-Knitwear-Manufacturer-Workflow--Sample-to-Reorder-Control-Whitepaper-Wiki-20261111.pdf)
+
 ## What to check first
 
 Link each approval to the sample and revision the factory will use. Reopen affected approvals when the yarn, construction or finish changes, including on a repeat order.
@@ -8,7 +10,7 @@ When you approve an OEM knitwear sample, record the sample ID, tech-pack revisio
 
 If the immediate question is whether the factory can start knitting, use the [bulk order release checklist](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Bulk-Order-Release-Control:-Capacity,-Yarn-Booking-and-Approval-Gates) to check capacity, yarn and outstanding approvals.
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-OEM-Knitwear-Workflow-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-OEM-Knitwear-Workflow-Whitepaper.pdf)
 
 
 **Executive conclusion:** A sample becomes a reliable production baseline only when the physical garment, controlled technical files, material references, measurements, exceptions and approval scope all identify the same revision. Bulk release should occur through explicit decision gates. Every later change and reorder should be assessed against that controlled baseline.

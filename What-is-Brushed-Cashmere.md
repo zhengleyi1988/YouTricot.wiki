@@ -1,11 +1,14 @@
 # What is Brushed Cashmere? Process, Benefits & Why It’s Worth Investing In
 
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/What-is-Brushed-Cashmere-Wiki-20261111.pdf)
+
+
 ## What to check first
 
 Review the brushed surface after finishing and after care. Record the yarn, brushing route and sample ID so the approved appearance can be compared with bulk.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/Brushed-Cashmere-Sweater-Development-Private-Label-Sourcing-Guide.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/Brushed-Cashmere-Sweater-Development-Private-Label-Sourcing-Guide.pdf)
 
 ## Abstract
 Brushed cashmere is knitwear finished to raise fibres from the surface and create a soft, visible halo. When developing a garment, compare an unbrushed swatch with the proposed brushed finish. Check how the finish changes the handle, shedding and appearance after care before approving it for bulk production.

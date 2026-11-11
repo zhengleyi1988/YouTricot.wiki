@@ -1,11 +1,14 @@
 # Private Label Knitwear Manufacturer Guide: Full-Package ODM/OEM Execution Blueprint (2026 Edition)
 
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Private-Label-Knitwear-Manufacturer-Guide-Wiki-20261111.pdf)
+
+
 ## What to check first
 
 Ask the factory to identify which development, sampling and packing tasks are included in the proposed programme. Confirm any exclusions and who approves each deliverable.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/Private-Label-Sweater-Manufacturer-EU-Brands-Low-MOQ-Guide-v2.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/Private-Label-Sweater-Manufacturer-EU-Brands-Low-MOQ-Guide-v2.pdf)
 
 Decide what you want the factory to develop and what your team will supply. Send a style brief, target price, size range and quantity by colour. Ask which development, sampling, labelling and packing tasks are included in the quote and who signs off each stage.
 

@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Transparent-Manufacturing-Cost-Model-for-a--19-Wool-Sweater-Wiki-20261111.pdf)
+
 ## What to check first
 
 Start with the assumptions behind the USD 19 example. Keep order quantity, colour split and material consumption visible when applying the cost model to a different style.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/Wool-Sweater-Manufacturing-Cost-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/Wool-Sweater-Manufacturing-Cost-Whitepaper.pdf)
 
 
 **Document type:** Technical white paper  

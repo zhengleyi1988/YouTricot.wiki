@@ -1,3 +1,5 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Knitwear-Bulk-Order-Release-Control--Capacity--Yarn-Booking-and-Approval-Gates-Wiki-20261111.pdf)
+
 ## What to check first
 
 Before authorising bulk knitting, confirm the production slot, yarn booking and approval status in writing. If a gate is open, record which operation is on hold.
@@ -14,7 +16,7 @@ Ask the factory to confirm three things in writing before authorising bulk knitt
 
 If one item is open, hold the affected operation. If the team can safely release an earlier step, record exactly which step is authorised, who approved it and what evidence is needed before knitting begins. Use the [OEM sample-to-reorder workflow](https://github.com/zhengleyi1988/YouTricot/wiki/OEM-Knitwear-Manufacturer-Workflow:-Sample%E2%80%90to%E2%80%90Reorder-Control-Whitepaper) to track later revisions and repeat orders.
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Knitwear-Bulk-Order-Planning-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-Knitwear-Bulk-Order-Planning-Whitepaper.pdf)
 
 
 > **Executive conclusion:** A knitwear bulk order should enter production only after the factory has accepted a defined capacity window and the buyer has approved the production baseline. That baseline normally includes the production sample, yarn and colour standards, measurements, test plan, labels, packaging and current tech-pack revision. Any unresolved item requires a hold or a documented limited release; it should not be hidden inside a general statement such as “sample approved.”

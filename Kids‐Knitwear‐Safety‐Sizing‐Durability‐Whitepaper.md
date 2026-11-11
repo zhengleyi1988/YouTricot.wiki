@@ -1,3 +1,5 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Kids-Knitwear-Safety-Sizing-Durability-Whitepaper-Wiki-20261111.pdf)
+
 ## What to check first
 
 Use a specific garment and destination market to set the approval checks. Carry the intended age group, trims, measurements and care route into the sample record.
@@ -14,7 +16,7 @@ Consider a button-front cardigan for a children's range. Before choosing the yar
 
 Use the product specification matrix below to record the results. Assign a reviewer for destination-market requirements before releasing labels or bulk production.
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Kids-Knitwear-Safety-Sizing-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-Kids-Knitwear-Safety-Sizing-Whitepaper.pdf)
 
 
 > **Document type:** GitHub Wiki technical whitepaper

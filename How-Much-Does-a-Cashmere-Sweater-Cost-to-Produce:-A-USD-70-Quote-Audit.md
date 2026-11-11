@@ -1,9 +1,11 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/How-Much-Does-a-Cashmere-Sweater-Cost-to-Produce--A-USD-70-Quote-Audit-Wiki-20261111.pdf)
+
 ## What to check first
 
 Open the quotation by separating yarn consumption, conversion and order-level charges. Apply the worked calculation to the stated style and quantity before comparing the result with another quote.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Cashmere-Sweater-Cost-Breakdown-Whitepaper.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-Cashmere-Sweater-Cost-Breakdown-Whitepaper.pdf)
 
 
 > **YouTricot Technical Whitepaper — Manufacturing Cost Series**

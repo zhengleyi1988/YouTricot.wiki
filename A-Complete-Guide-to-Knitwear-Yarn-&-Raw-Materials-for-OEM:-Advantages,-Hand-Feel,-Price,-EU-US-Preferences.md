@@ -1,11 +1,14 @@
 # A Complete Guide to Knitwear Yarn & Raw Materials for OEM: Advantages, Hand Feel, Price, EU/US Preferences
 
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/A-Complete-Guide-to-Knitwear-Yarn---Raw-Materials-for-OEM--Advantages--Hand-Feel--Price--EU-US-Preferences-Wiki-20261111.pdf)
+
+
 ## What to check first
 
 Ask each spinner to quote the same composition, count, ply, colour route and quantity. Compare the finished swatches before using the yarn prices to choose a garment route.
 
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/Premium-Yarn-Sourcing-Knitwear-OEM-Material-Selection-Guide.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/Premium-Yarn-Sourcing-Knitwear-OEM-Material-Selection-Guide.pdf)
 
 ## Abstract
 In the global apparel supply chain, selecting the appropriate spinning structure and fiber classification for knitwear yarn OEM directly dictates a brand's market matrix, hand feel tactile evaluation, cost-performance yields, and cross-border competitiveness. This technical blueprint ranks mainstream industrial knitting yarns from high to low price tiers, evaluates their mechanical advantages, and highlights localized raw material compliance benchmarks for major European and American procurement corridors. It serves as a continuous engineering reference for global product developers, retail brands, and elite **private label knitwear** custom yarn buyers.

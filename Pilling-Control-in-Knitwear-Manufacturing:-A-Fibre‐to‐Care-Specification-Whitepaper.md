@@ -1,3 +1,5 @@
+> Updated Wiki PDF (11 November 2026) : [ Download the current Wiki edition ](pdf/Pilling-Control-in-Knitwear-Manufacturing--A-Fibre-to-Care-Specification-Whitepaper-Wiki-20261111.pdf)
+
 ## What to check first
 
 Put the agreed pilling test setup and minimum grade in the specification before issuing the RFQ. Use the same record to compare the report and decide whether a failed lot can be released.
@@ -10,7 +12,7 @@ Put the test method, specimen condition, assessment stages and minimum grade at 
 
 If two reports disagree, compare the method, sample condition and assessment stages first. If a bulk lot fails on the agreed setup, hold the affected lot and compare its yarn, knit density and finishing records with the approved sample before deciding what to change.
 
-> PDF edition : [ Download this whitepaper (PDF) ](pdf/YouTricot-Anti-Pilling-Knitwear-Finishing-Whitepaper-2026.pdf)
+> Previous PDF edition : [ Download the previous edition (PDF) ](pdf/YouTricot-Anti-Pilling-Knitwear-Finishing-Whitepaper-2026.pdf)
 
 
 
