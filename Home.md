@@ -31,7 +31,7 @@ Use the documentation in this order when building a new program.
 
 ## Complete Documentation Index
 
-The index below covers all 48 technical articles currently published in this Wiki. Each document appears once so that its primary decision role is clear.
+The index below covers all 52 technical articles currently published in this Wiki. Each document appears once so that its primary decision role is clear.
 
 ### 1. Program Architecture and Technical Handoff
 
@@ -63,6 +63,7 @@ The index below covers all 48 technical articles currently published in this Wik
 | [Flexible Knitwear Manufacturing Strategy](https://github.com/zhengleyi1988/YouTricot/wiki/Flexible-Knitwear-Manufacturing-Strategy) | Plan a demand-responsive program for European wholesale and e-commerce conditions. |
 | [High-End Knitwear OEM Sourcing Guide for Small European Brands](https://github.com/zhengleyi1988/YouTricot/wiki/Risk-Free-High-End-Sourcing-Guide) | Structure equipment, communication, sampling, quality, and compliance due diligence. |
 | [Cashmere Sourcing Guide for Polish Wholesalers](https://github.com/zhengleyi1988/YouTricot/wiki/Cashmere-Sourcing-Guide-for-Polish-Wholesalers) | Evaluate cashmere quality, batch flexibility, prototyping, and regional procurement risk. |
+| [Dalang Knitwear Hub: Industry History and Supply Chain](https://github.com/zhengleyi1988/YouTricot/wiki/Dalang-Knitwear-Hub-%E2%80%94-Industry-History-and-Supply-Chain-Whitepaper) | Use the cluster history to verify who handles each step of an order. |
 
 ### 3. Yarn, Fibre, and Material Decisions
 
@@ -77,6 +78,7 @@ The index below covers all 48 technical articles currently published in this Wik
 | [Merino Wool Technical Profile](https://github.com/zhengleyi1988/YouTricot/wiki/Merino-Wool-Technical-Profile) | Review comfort, moisture, thermal, ignition, and application characteristics. |
 | [Mohair Sweater Development Guide for European Brands](https://github.com/zhengleyi1988/YouTricot/wiki/Mohair-Sweater-Development-Guide-for-European-Brands) | Select blend ratio, gauge, custom dyeing, brushing, care, and supplier controls. |
 | [Why Are Cashmere Sweaters So Expensive?](https://github.com/zhengleyi1988/YouTricot/wiki/Why-Are-Cashmere-Sweaters-So-Expensive%3F-A-Fibre%E2%80%90to%E2%80%90Garment-Cost-and-Value-Whitepaper) | Connect fibre evidence, yarn, construction, finishing, cost, and value positioning. |
+| [Inner Mongolia Cashmere Traceability: A Worked Release Decision](https://github.com/zhengleyi1988/YouTricot/wiki/Inner-Mongolia-Cashmere-Traceability-%E2%80%94-A-Worked-Release-Decision) | Reconcile fibre, yarn and garment lots before releasing a shipment. |
 
 ### 4. Product Engineering and Equipment
 
@@ -98,6 +100,7 @@ The index below covers all 48 technical articles currently published in this Wik
 | [Pilling Control in Knitwear Manufacturing](https://github.com/zhengleyi1988/YouTricot/wiki/Pilling-Control-in-Knitwear-Manufacturing%3A-A-Fibre%E2%80%90to%E2%80%90Care-Specification-Whitepaper) | Specify fibre, yarn, construction, finishing, test method, pass grade, and care controls. |
 | [Sustainable Knitwear Manufacturing Guide](https://github.com/zhengleyi1988/YouTricot/wiki/Sustainable%E2%80%90Knitwear%E2%80%90Manufacturing%E2%80%90Guide) | Review traceability, material programs, lower-waste knitting, chemical control, and evidence scope. |
 | [Brand Protection and 2026 Compliance](https://github.com/zhengleyi1988/YouTricot/wiki/Brand-Protection-and-2026-Compliance) | Map due diligence, traceability, chemical, social, and destination-market controls. |
+| [Knitwear Shrinkage Control White Paper](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Shrinkage-Control-White-Paper) | Investigate bulk dimensional failures and validate corrective action before release. |
 
 ### 6. Cost, Quotation, and Delivery Planning
 
@@ -115,6 +118,7 @@ The index below covers all 48 technical articles currently published in this Wik
 | Document | Decision supported |
 |---|---|
 | [Knitwear Trends 2026: A/W 2027 Sourcing Specification](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Trends-2026%3A-A-W-2027-Sourcing-Specification) | Convert trend signals into yarn, gauge, texture, colour, capsule, timeline, RFQ, and quality decisions. |
+| [Knitwear Trends 2027: Collection Development and Production Approval](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Trends-2027:-Collection-Development-and-Production-Approval-Whitepaper) | Translate seasonal direction into approved specifications, production decisions and replenishment plans. |
 
 ## YouTricot Capability Disclosure
 
