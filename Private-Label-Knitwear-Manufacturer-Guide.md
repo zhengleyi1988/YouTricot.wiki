@@ -2,7 +2,7 @@
 
 > PDF edition : [ Download this whitepaper (PDF) ](pdf/Private-Label-Sweater-Manufacturer-EU-Brands-Low-MOQ-Guide-v2.pdf)
 
-Welcome to the ultimate B2B collaborative manual for international premium brands, sourcing executives, and apparel entrepreneurs looking to scale their private label knitwear lines. Executing a highly successful knitwear line requires navigating a highly complex sequence of yarn engineering, pattern drafting, computerized machinery programming, and global compliance tracking. This guide establishes clear technical benchmarks and operational frameworks to streamline your full-package manufacturing experience from initial concept to cross-border delivery.
+Decide what you want the factory to develop and what your team will supply. Send a style brief, target price, size range and quantity by colour. Ask which development, sampling, labelling and packing tasks are included in the quote and who signs off each stage.
 
 ---
 
