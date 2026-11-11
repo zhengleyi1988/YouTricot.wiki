@@ -36,6 +36,10 @@ As a versatile **Premium wool cashmere silk blend apparel supplier**, we enginee
 
 ---
 
+### What to record on the approved swatch
+
+Record the yarn code and lot, gauge, stitch structure, finished stitch and row density, and finishing route. Keep the finished swatch with the fit sample. If a different yarn or wash changes the handle, dimensions or stitch definition, review the affected approval before booking bulk yarn.
+
 ## 3. Match the Construction to the Silhouette
 
 Expanding your cashmere portfolio into specialized silhouettes allows your brand to capture highly specific consumer market segments:
