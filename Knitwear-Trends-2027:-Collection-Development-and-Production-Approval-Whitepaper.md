@@ -34,7 +34,7 @@ Southern Hemisphere teams should remap the seasons. Tropical, travel and air-con
 
 A published trend proposal establishes a direction available for development. Customer adoption requires separate evidence, such as the brand’s sales, returns, wholesale feedback or controlled product tests.
 
-[Woolmark’s AW27 presentation, published on 24 June 2026](https://www.woolmark.com/industry/newsroom/pitti-filati-june-2026222/), includes cable constructions, bouclé jacquard, fine gauges, sculptural volume and wool blends. These support considering contrasting surface and weight routes. They do not establish which styles will sell in a particular channel.
+[Woolmark’s AW27 presentation, published on 24 June 2026](https://www.woolmark.com/industry/newsroom/pitti-filati-june-2026/), includes cable constructions, bouclé jacquard, fine gauges, sculptural volume and wool blends. These support considering contrasting surface and weight routes. They do not establish which styles will sell in a particular channel.
 
 The source article also draws on S/S yarn proposals and translates them into garment ideas. The seasonal products, gauge trial windows and approval tools below are editorial development recommendations. They are not specifications issued by trend organizations.
 
@@ -216,7 +216,7 @@ Use one record for each proposed reorder:
 Sources accessed on 16 October 2026 unless stated otherwise.
 
 - [Source article: Knitwear Trends 2027](https://youtricot.com/knitwear-trends-2027/) — the editorial basis for this adaptation.
-- [Woolmark AW27 sourcing presentation](https://www.woolmark.com/industry/newsroom/pitti-filati-june-2026222/) — published 24 June 2026; evidence of presented design and material directions.
+- [Woolmark AW27 sourcing presentation](https://www.woolmark.com/industry/newsroom/pitti-filati-june-2026/) — published 24 June 2026; evidence of presented design and material directions.
 - [Woolmark: Pilling](https://www.woolmark.com/care/pilling/) — background on interacting pilling factors.
 
 Related Wiki references:
