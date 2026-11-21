@@ -2,7 +2,7 @@
 
 Technical guides for fashion brands and sourcing teams developing, testing and ordering custom knitwear.
 
-[→ Start with your task](#start-with-your-task) · [≡ Browse all 52 articles](#complete-documentation-index) · [↓ Find a PDF](#find-a-pdf)
+[→ Start with your task](#start-with-your-task) · [≡ Browse all 53 articles](#complete-documentation-index) · [↓ Find a PDF](#find-a-pdf)
 
 ---
 
@@ -25,7 +25,7 @@ Open any article in the index and use the dated PDF link near the top.
 
 ## Complete Documentation Index
 
-The index below covers all 52 technical articles currently published in this Wiki. Each document appears once so that its primary decision role is clear.
+The index below covers all 53 technical articles currently published in this Wiki. Each document appears once so that its primary decision role is clear.
 
 ### ◇ 1. Program Architecture and Technical Handoff
 
@@ -94,6 +94,7 @@ The index below covers all 52 technical articles currently published in this Wik
 | [Pilling Control in Knitwear Manufacturing](https://github.com/zhengleyi1988/YouTricot/wiki/Pilling-Control-in-Knitwear-Manufacturing%3A-A-Fibre%E2%80%90to%E2%80%90Care-Specification-Whitepaper) | Specify fibre, yarn, construction, finishing, test method, pass grade, and care controls. |
 | [Sustainable Knitwear Manufacturing Guide](https://github.com/zhengleyi1988/YouTricot/wiki/Sustainable%E2%80%90Knitwear%E2%80%90Manufacturing%E2%80%90Guide) | Review traceability, material programs, lower-waste knitting, chemical control, and evidence scope. |
 | [Brand Protection and 2026 Compliance](https://github.com/zhengleyi1988/YouTricot/wiki/Brand-Protection-and-2026-Compliance) | Map due diligence, traceability, chemical, social, and destination-market controls. |
+| [Sweater Factory Certification and Order Evidence](https://github.com/zhengleyi1988/YouTricot/wiki/Sweater-Factory-Certification-and-Order-Evidence) | Verify certificate scope, yarn-lot traceability, product claims, and shipment-release evidence. |
 | [Knitwear Shrinkage Control White Paper](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Shrinkage-Control-White-Paper) | Investigate bulk dimensional failures and validate corrective action before release. |
 
 ### ◇ 6. Cost, Quotation, and Delivery Planning
