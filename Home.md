@@ -2,7 +2,7 @@
 
 Technical guides for fashion brands and sourcing teams developing, testing and ordering custom knitwear.
 
-[→ Start with your task](#start-with-your-task) · [≡ Browse all 53 articles](#complete-documentation-index) · [↓ Find a PDF](#find-a-pdf)
+[→ Start with your task](#start-with-your-task) · [≡ Browse all 69 articles](#complete-documentation-index) · [↓ Find a PDF](#find-a-pdf)
 
 ---
 
@@ -16,16 +16,18 @@ Technical guides for fashion brands and sourcing teams developing, testing and o
 | ◇ Choose between cashmere, merino and alpaca | [Fibre procurement comparison](https://github.com/zhengleyi1988/YouTricot/wiki/Cashmere-vs-Merino-Wool-vs-Alpaca%3A-B2B-Procurement-Comparison-Whitepaper) |
 | ◇ Compare costs or plan delivery | [Landed cost](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear%E2%80%90EXW%E2%80%90FOB%E2%80%90CIF%E2%80%90Landed%E2%80%90Cost%E2%80%90Whitepaper) · [Production lead time](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Production-Lead-Time%3A-Technical-Planning-Whitepaper-for-Buyers) |
 | ◇ Release bulk production or investigate a quality issue | [Bulk release](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Bulk-Order-Release-Control%3A-Capacity%2C-Yarn-Booking-and-Approval-Gates) · [Pilling control](https://github.com/zhengleyi1988/YouTricot/wiki/Pilling-Control-in-Knitwear-Manufacturing%3A-A-Fibre%E2%80%90to%E2%80%90Care-Specification-Whitepaper) · [Shrinkage investigation](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Shrinkage-Control-White-Paper) |
+| ◇ Develop from a photo or generated image | [ Photo brief ](https://github.com/zhengleyi1988/YouTricot/wiki/Photo-to-Sweater-Development-Whitepaper) · [ AI feasibility ](https://github.com/zhengleyi1988/YouTricot/wiki/AI-Sweater-Design-Manufacturability-Whitepaper) |
+| ◇ Transfer a style or approve its size range | [ Factory transfer ](https://github.com/zhengleyi1988/YouTricot/wiki/Sweater-Factory-Transfer-and-Requalification-Whitepaper) · [ Size-set approval ](https://github.com/zhengleyi1988/YouTricot/wiki/Sweater-Size-Grading-and-Size-Set-Approval-Whitepaper) |
 
 ## Find a PDF
 
-Open any article in the index and use the dated PDF link near the top.
+Existing PDF editions are linked near the top of their articles where available. The 16 whitepapers added on 30 November 2026 are published as full Wiki text; a PDF is not implied for those new editions.
 
 ---
 
 ## Complete Documentation Index
 
-The index below covers all 53 technical articles currently published in this Wiki. Each document appears once so that its primary decision role is clear.
+The index below covers all 69 technical articles currently published in this Wiki. Each document appears once so that its primary decision role is clear.
 
 ### ◇ 1. Program Architecture and Technical Handoff
 
@@ -41,6 +43,9 @@ The index below covers all 53 technical articles currently published in this Wik
 | [Knitwear Tech Pack Guide: From Design Brief to Factory-Ready Specification](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Tech-Pack-Guide%3A-From-Design-Brief-to-Factory%E2%80%90Ready-Specification) | Build the measurement, yarn, gauge, construction, labelling, packaging, and revision-control file. |
 | [Knitwear Tech Pack and RFQ Checklist](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Tech-Pack-and-RFQ-Checklist) | Submit the same quote-ready scope to every shortlisted supplier. |
 | [OEM Knitwear Manufacturer Workflow: Sample-to-Reorder Control](https://github.com/zhengleyi1988/YouTricot/wiki/OEM-Knitwear-Manufacturer-Workflow%3A-Sample%E2%80%90to%E2%80%90Reorder-Control-Whitepaper) | Control sample identity, bulk release, changes, shipment approval, and repeat orders. |
+| [ From Reference Photo to Sweater Specification: A Development Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/Photo-to-Sweater-Development-Whitepaper) | Convert authorised visual references into a defined brief, trial and sample-approval scope. |
+| [ Sweater Factory Transfer: Technical Handover and Requalification Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/Sweater-Factory-Transfer-and-Requalification-Whitepaper) | Transfer an established style through permission, continuity and new-site verification. |
+| [ Small Designer Knitwear Sourcing: First-Collection Execution Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/Small-Designer-First-Collection-Execution-Whitepaper) | Coordinate garment development, buyer-supplied trims and first-collection receipt. |
 
 ### ◇ 2. Supplier Qualification and Sourcing Strategy
 
@@ -58,6 +63,9 @@ The index below covers all 53 technical articles currently published in this Wik
 | [High-End Knitwear OEM Sourcing Guide for Small European Brands](https://github.com/zhengleyi1988/YouTricot/wiki/Risk-Free-High-End-Sourcing-Guide) | Structure equipment, communication, sampling, quality, and compliance due diligence. |
 | [Cashmere Sourcing Guide for Polish Wholesalers](https://github.com/zhengleyi1988/YouTricot/wiki/Cashmere-Sourcing-Guide-for-Polish-Wholesalers) | Evaluate cashmere quality, batch flexibility, prototyping, and regional procurement risk. |
 | [Dalang Knitwear Hub: Industry History and Supply Chain](https://github.com/zhengleyi1988/YouTricot/wiki/Dalang-Knitwear-Hub-%E2%80%94-Industry-History-and-Supply-Chain-Whitepaper) | Use the cluster history to verify who handles each step of an order. |
+| [ Overseas Sweater Orders: Team Responsibilities and Handoff Control Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/Overseas-Sweater-Order-Team-and-Handoff-Whitepaper) | Test responsibilities and change handoffs across an export-order team. |
+| [ Choosing a Dalang Knitwear Factory: Order-Route Verification Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/Dalang-Knitwear-Factory-Order-Route-Verification-Whitepaper) | Verify the actual operators, sites and handoffs for a proposed Dalang order. |
+| [ Factory, Trading Company or Sourcing Agent: Knitwear Responsibility Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/Factory-Trader-and-Sourcing-Agent-Responsibility-Whitepaper) | Compare manufacturing, trading and agency roles, entities, fees and authority. |
 
 ### ◇ 3. Yarn, Fibre, and Material Decisions
 
@@ -83,6 +91,10 @@ The index below covers all 53 technical articles currently published in this Wik
 | [Kids Knitwear Safety, Sizing, and Durability Whitepaper](https://github.com/zhengleyi1988/YouTricot/wiki/Kids%E2%80%90Knitwear%E2%80%90Safety%E2%80%90Sizing%E2%80%90Durability%E2%80%90Whitepaper) | Develop children's knitwear as a separate product, safety, sizing, and durability program. |
 | [Engineering the Feather Tassel Knit Dress](https://github.com/zhengleyi1988/YouTricot/wiki/Youtricot-Technical-Whitepaper%3A-Engineering-the-Feather-Tassel-Knit-Dress-%282026-Edition%29) | Control attachment, pattern making, needle drafting, yarn, pull-out resistance, and gauge calibration. |
 | [Stoll Machine Infrastructure and Seamless Knitting](https://github.com/zhengleyi1988/YouTricot/wiki/Stoll-Machine-Infrastructure-Seamless-Knitting) | Review the documented Stoll, Shima Seiki, gauge, seamless, and capacity context. |
+| [ Sweater Size Grading and Size-Set Approval: A Technical Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/Sweater-Size-Grading-and-Size-Set-Approval-Whitepaper) | Release a graded size range using controlled POM methods and finished size-set evidence. |
+| [ Intarsia, Jacquard and Print: A Sweater Artwork Engineering Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/Intarsia-Jacquard-and-Print-Engineering-Whitepaper) | Compare artwork routes by face, reverse, handle, cost and finished-product approval. |
+| [ AI Sweater Design: A Computerized Flat-Knitting Feasibility Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/AI-Sweater-Design-Manufacturability-Whitepaper) | Resolve generated design effects through knitting feasibility and physical trials. |
+| [ Sweater Labels, Hangtags and Packaging: Specification and Release Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/Sweater-Labels-Hangtags-and-Packaging-Control-Whitepaper) | Approve trim content, physical proofs, SKU mapping and the packed garment. |
 
 ### ◇ 5. Quality, Testing, Finishing, and Compliance
 
@@ -107,6 +119,8 @@ The index below covers all 53 technical articles currently published in this Wik
 | [Sampling Costs and German Market Guide](https://github.com/zhengleyi1988/YouTricot/wiki/Sampling-Costs-and-German-Market-Guide) | Review sample types, development cost, lead time, revision scope, and supplier checks. |
 | [Knitwear Production Lead Time](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Production-Lead-Time%3A-Technical-Planning-Whitepaper-for-Buyers) | Define Day 0, separate factory and buyer time, calculate the critical path, and set approval service levels. |
 | [Knitwear Bulk Order Release Control: Capacity, Yarn Booking and Approval Gates](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Bulk-Order-Release-Control%3A-Capacity%2C-Yarn-Booking-and-Approval-Gates) | Hold or release a bulk order against capacity, yarn booking, and documented approval gates. |
+| [ FOB vs DDP for Knitwear: Cost, Risk and Delivery Control Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/FOB-vs-DDP-Knitwear-Cost-and-Delivery-Whitepaper) | Compare equivalent warehouse costs, import arrangements and delivery responsibilities. |
+| [ Custom Sweater Sample Cost: USD 300 Scope and Approval Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/Custom-Sweater-Sample-Cost-and-Approval-Whitepaper) | Define the USD 300 sample baseline, one revision, development clock and fee-credit condition. |
 
 ### ◇ 7. Seasonal and Range Planning
 
@@ -114,6 +128,15 @@ The index below covers all 53 technical articles currently published in this Wik
 |---|---|
 | [Knitwear Trends 2026: A/W 2027 Sourcing Specification](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Trends-2026%3A-A-W-2027-Sourcing-Specification) | Convert trend signals into yarn, gauge, texture, colour, capsule, timeline, RFQ, and quality decisions. |
 | [Knitwear Trends 2027: Collection Development and Production Approval](https://github.com/zhengleyi1988/YouTricot/wiki/Knitwear-Trends-2027:-Collection-Development-and-Production-Approval-Whitepaper) | Translate seasonal direction into approved specifications, production decisions and replenishment plans. |
+| [ Wholesale Button Cardigans: Opening Buy and Reorder Decision Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/Wholesale-Button-Cardigan-Buy-and-Reorder-Whitepaper) | Plan style-colour-size commitments, closure approval and demand-based repeats. |
+
+### ◇ 8. Operating Examples and Company Context
+
+| Document | Decision supported |
+|---|---|
+| [ German Wholesaler Knitwear OEM: A Process-Case Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/German-Wholesaler-Knitwear-OEM-Process-Whitepaper) | Interpret an attributed German wholesale process without unverified timing or inventory results. |
+| [ A 200-Piece Merino Cardigan Order: Scope, Approvals and Milestones Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/Two-Hundred-Piece-Merino-Cardigan-Case-Whitepaper) | Keep the 200-piece order configuration, 40-per-colour exception and timing endpoints intact. |
+| [ From Prato to Dongguan: A Knitwear Operating-Model Whitepaper ](https://github.com/zhengleyi1988/YouTricot/wiki/Prato-to-Dongguan-Operating-Model-Whitepaper) | Translate an attributed founder story into current order-level product and operating checks. |
 
 ---
 
@@ -142,7 +165,7 @@ These statements describe documented operating context. They do not replace styl
 | Additional equipment | Shima Seiki seamless and fine-gauge equipment is available, with strategic Cixing equipment support. | Style-specific compatibility, programming requirements, swatch result, and bulk repeatability. |
 | Material focus | Programs include 100% premium Inner Mongolia raw cashmere fibres, superfine merino wool, and high-end silk blends. | Supplier and lot identity, composition, yarn count, colour reference, physical test scope, certificate scope, and transaction evidence. |
 | Responsible-material and chemical documentation | Eligible programs may use documentation associated with OEKO-TEX Standard 100, the Responsible Wool Standard, and the Good Cashmere Standard. | Certificate holder, facility or product scope, validity, material coverage, transaction coverage, and destination-market relevance. |
-| Sampling | Custom development uses a symbolic sampling fee that is fully deductible from later bulk production orders. | Included sample stage, revision allowance, premium yarn or custom-colour charges, external testing, and the deduction mechanism. |
+| Sampling | Custom development uses a symbolic sampling fee that is fully deductible from a later bulk production order of at least 500 pieces of the same approved style. | Included sample stage, revision allowance, premium yarn or custom-colour charges, external testing, and the deduction mechanism. |
 
 ## From Documentation to Project Review
 
